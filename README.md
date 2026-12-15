@@ -10,7 +10,10 @@ Bu klasör, projenin **baştan, planlı** kurulmuş halidir: önce rapor planı 
 sonuç dosyalarından otomatik üretildi.
 
 - **Rapor:** [RAPOR.md](RAPOR.md)
-- **Arayüz:** `streamlit run arayuz/uygulama.py`
+- **Arayüz:** `baslat.bat` dosyasına çift tıkla (Windows) ya da `streamlit run arayuz/uygulama.py`.
+  Masaüstü kısayolu için `baslat.bat`'a sağ tıkla → Gönder → Masaüstü (kısayol oluştur).
+  `baslat.bat` Python ortamını sırayla `FDM_VENV`, `C:\venvs\fdm`, `%USERPROFILE%\venvs\ysa` ve
+  `.venv` içinde arar.
 
 ## Kurulum
 
