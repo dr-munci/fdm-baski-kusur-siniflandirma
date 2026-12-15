@@ -1,0 +1,855 @@
+{
+ "ad": "gun",
+ "birim": "oturum",
+ "tohum": 42,
+ "katlamalar": [
+  {
+   "katlama": 1,
+   "gun": "20231128",
+   "ozet": {
+    "egitim": {
+     "kare": {
+      "Cracking": 312,
+      "Layer_shifting": 76,
+      "Off_platform": 69,
+      "Stringing": 364,
+      "Warping": 440,
+      "toplam": 1261
+     },
+     "oturum": {
+      "Cracking": 6,
+      "Layer_shifting": 1,
+      "Off_platform": 2,
+      "Stringing": 7,
+      "Warping": 13,
+      "toplam": 29
+     }
+    },
+    "dogrulama": {
+     "kare": {
+      "Cracking": 67,
+      "Layer_shifting": 62,
+      "Off_platform": 22,
+      "Stringing": 78,
+      "Warping": 94,
+      "toplam": 323
+     },
+     "oturum": {
+      "Cracking": 1,
+      "Layer_shifting": 1,
+      "Off_platform": 1,
+      "Stringing": 2,
+      "Warping": 2,
+      "toplam": 7
+     }
+    },
+    "test": {
+     "kare": {
+      "Cracking": 90,
+      "Layer_shifting": 221,
+      "Off_platform": 0,
+      "Stringing": 0,
+      "Warping": 0,
+      "toplam": 311
+     },
+     "oturum": {
+      "Cracking": 1,
+      "Layer_shifting": 3,
+      "Off_platform": 0,
+      "Stringing": 0,
+      "Warping": 0,
+      "toplam": 4
+     }
+    }
+   },
+   "egitim": [
+    "Cracking_02",
+    "Cracking_04",
+    "Cracking_05",
+    "Cracking_06",
+    "Cracking_07",
+    "Cracking_08",
+    "Layer_shifting_04",
+    "Off_platform_02",
+    "Off_platform_03",
+    "Stringing_03",
+    "Stringing_04",
+    "Stringing_05",
+    "Stringing_06",
+    "Stringing_07",
+    "Stringing_08",
+    "Stringing_09",
+    "Warping_01",
+    "Warping_03",
+    "Warping_05",
+    "Warping_06",
+    "Warping_07",
+    "Warping_08",
+    "Warping_09",
+    "Warping_10",
+    "Warping_11",
+    "Warping_12",
+    "Warping_13",
+    "Warping_14",
+    "Warping_15"
+   ],
+   "dogrulama": [
+    "Cracking_03",
+    "Layer_shifting_05",
+    "Off_platform_01",
+    "Stringing_01",
+    "Stringing_02",
+    "Warping_02",
+    "Warping_04"
+   ],
+   "test": [
+    "Cracking_01",
+    "Layer_shifting_01",
+    "Layer_shifting_02",
+    "Layer_shifting_03"
+   ]
+  },
+  {
+   "katlama": 2,
+   "gun": "20231130",
+   "ozet": {
+    "egitim": {
+     "kare": {
+      "Cracking": 248,
+      "Layer_shifting": 297,
+      "Off_platform": 69,
+      "Stringing": 364,
+      "Warping": 440,
+      "toplam": 1418
+     },
+     "oturum": {
+      "Cracking": 5,
+      "Layer_shifting": 4,
+      "Off_platform": 2,
+      "Stringing": 7,
+      "Warping": 13,
+      "toplam": 31
+     }
+    },
+    "dogrulama": {
+     "kare": {
+      "Cracking": 54,
+      "Layer_shifting": 62,
+      "Off_platform": 22,
+      "Stringing": 78,
+      "Warping": 94,
+      "toplam": 310
+     },
+     "oturum": {
+      "Cracking": 1,
+      "Layer_shifting": 1,
+      "Off_platform": 1,
+      "Stringing": 2,
+      "Warping": 2,
+      "toplam": 7
+     }
+    },
+    "test": {
+     "kare": {
+      "Cracking": 167,
+      "Layer_shifting": 0,
+      "Off_platform": 0,
+      "Stringing": 0,
+      "Warping": 0,
+      "toplam": 167
+     },
+     "oturum": {
+      "Cracking": 2,
+      "Layer_shifting": 0,
+      "Off_platform": 0,
+      "Stringing": 0,
+      "Warping": 0,
+      "toplam": 2
+     }
+    }
+   },
+   "egitim": [
+    "Cracking_01",
+    "Cracking_04",
+    "Cracking_05",
+    "Cracking_07",
+    "Cracking_08",
+    "Layer_shifting_01",
+    "Layer_shifting_02",
+    "Layer_shifting_03",
+    "Layer_shifting_04",
+    "Off_platform_02",
+    "Off_platform_03",
+    "Stringing_03",
+    "Stringing_04",
+    "Stringing_05",
+    "Stringing_06",
+    "Stringing_07",
+    "Stringing_08",
+    "Stringing_09",
+    "Warping_01",
+    "Warping_02",
+    "Warping_04",
+    "Warping_05",
+    "Warping_06",
+    "Warping_07",
+    "Warping_08",
+    "Warping_09",
+    "Warping_10",
+    "Warping_11",
+    "Warping_12",
+    "Warping_14",
+    "Warping_15"
+   ],
+   "dogrulama": [
+    "Cracking_06",
+    "Layer_shifting_05",
+    "Off_platform_01",
+    "Stringing_01",
+    "Stringing_02",
+    "Warping_03",
+    "Warping_13"
+   ],
+   "test": [
+    "Cracking_02",
+    "Cracking_03"
+   ]
+  },
+  {
+   "katlama": 3,
+   "gun": "20231228",
+   "ozet": {
+    "egitim": {
+     "kare": {
+      "Cracking": 384,
+      "Layer_shifting": 297,
+      "Off_platform": 66,
+      "Stringing": 342,
+      "Warping": 297,
+      "toplam": 1386
+     },
+     "oturum": {
+      "Cracking": 7,
+      "Layer_shifting": 4,
+      "Off_platform": 1,
+      "Stringing": 6,
+      "Warping": 8,
+      "toplam": 26
+     }
+    },
+    "dogrulama": {
+     "kare": {
+      "Cracking": 85,
+      "Layer_shifting": 62,
+      "Off_platform": 3,
+      "Stringing": 76,
+      "Warping": 64,
+      "toplam": 290
+     },
+     "oturum": {
+      "Cracking": 1,
+      "Layer_shifting": 1,
+      "Off_platform": 1,
+      "Stringing": 2,
+      "Warping": 3,
+      "toplam": 8
+     }
+    },
+    "test": {
+     "kare": {
+      "Cracking": 0,
+      "Layer_shifting": 0,
+      "Off_platform": 22,
+      "Stringing": 24,
+      "Warping": 173,
+      "toplam": 219
+     },
+     "oturum": {
+      "Cracking": 0,
+      "Layer_shifting": 0,
+      "Off_platform": 1,
+      "Stringing": 1,
+      "Warping": 4,
+      "toplam": 6
+     }
+    }
+   },
+   "egitim": [
+    "Cracking_01",
+    "Cracking_02",
+    "Cracking_03",
+    "Cracking_04",
+    "Cracking_06",
+    "Cracking_07",
+    "Cracking_08",
+    "Layer_shifting_01",
+    "Layer_shifting_02",
+    "Layer_shifting_03",
+    "Layer_shifting_04",
+    "Off_platform_03",
+    "Stringing_02",
+    "Stringing_03",
+    "Stringing_04",
+    "Stringing_06",
+    "Stringing_07",
+    "Stringing_08",
+    "Warping_06",
+    "Warping_07",
+    "Warping_08",
+    "Warping_09",
+    "Warping_10",
+    "Warping_11",
+    "Warping_12",
+    "Warping_15"
+   ],
+   "dogrulama": [
+    "Cracking_05",
+    "Layer_shifting_05",
+    "Off_platform_02",
+    "Stringing_05",
+    "Stringing_09",
+    "Warping_05",
+    "Warping_13",
+    "Warping_14"
+   ],
+   "test": [
+    "Off_platform_01",
+    "Stringing_01",
+    "Warping_01",
+    "Warping_02",
+    "Warping_03",
+    "Warping_04"
+   ]
+  },
+  {
+   "katlama": 4,
+   "gun": "20240102",
+   "ozet": {
+    "egitim": {
+     "kare": {
+      "Cracking": 384,
+      "Layer_shifting": 297,
+      "Off_platform": 22,
+      "Stringing": 364,
+      "Warping": 268,
+      "toplam": 1335
+     },
+     "oturum": {
+      "Cracking": 7,
+      "Layer_shifting": 4,
+      "Off_platform": 1,
+      "Stringing": 7,
+      "Warping": 7,
+      "toplam": 26
+     }
+    },
+    "dogrulama": {
+     "kare": {
+      "Cracking": 85,
+      "Layer_shifting": 62,
+      "Off_platform": 0,
+      "Stringing": 78,
+      "Warping": 57,
+      "toplam": 282
+     },
+     "oturum": {
+      "Cracking": 1,
+      "Layer_shifting": 1,
+      "Off_platform": 0,
+      "Stringing": 2,
+      "Warping": 3,
+      "toplam": 7
+     }
+    },
+    "test": {
+     "kare": {
+      "Cracking": 0,
+      "Layer_shifting": 0,
+      "Off_platform": 69,
+      "Stringing": 0,
+      "Warping": 209,
+      "toplam": 278
+     },
+     "oturum": {
+      "Cracking": 0,
+      "Layer_shifting": 0,
+      "Off_platform": 2,
+      "Stringing": 0,
+      "Warping": 5,
+      "toplam": 7
+     }
+    }
+   },
+   "egitim": [
+    "Cracking_01",
+    "Cracking_02",
+    "Cracking_03",
+    "Cracking_04",
+    "Cracking_06",
+    "Cracking_07",
+    "Cracking_08",
+    "Layer_shifting_01",
+    "Layer_shifting_02",
+    "Layer_shifting_03",
+    "Layer_shifting_04",
+    "Off_platform_01",
+    "Stringing_03",
+    "Stringing_04",
+    "Stringing_05",
+    "Stringing_06",
+    "Stringing_07",
+    "Stringing_08",
+    "Stringing_09",
+    "Warping_01",
+    "Warping_02",
+    "Warping_03",
+    "Warping_04",
+    "Warping_10",
+    "Warping_11",
+    "Warping_12"
+   ],
+   "dogrulama": [
+    "Cracking_05",
+    "Layer_shifting_05",
+    "Stringing_01",
+    "Stringing_02",
+    "Warping_13",
+    "Warping_14",
+    "Warping_15"
+   ],
+   "test": [
+    "Off_platform_02",
+    "Off_platform_03",
+    "Warping_05",
+    "Warping_06",
+    "Warping_07",
+    "Warping_08",
+    "Warping_09"
+   ]
+  },
+  {
+   "katlama": 5,
+   "gun": "20240103",
+   "ozet": {
+    "egitim": {
+     "kare": {
+      "Cracking": 384,
+      "Layer_shifting": 297,
+      "Off_platform": 69,
+      "Stringing": 211,
+      "Warping": 410,
+      "toplam": 1371
+     },
+     "oturum": {
+      "Cracking": 7,
+      "Layer_shifting": 4,
+      "Off_platform": 2,
+      "Stringing": 4,
+      "Warping": 11,
+      "toplam": 28
+     }
+    },
+    "dogrulama": {
+     "kare": {
+      "Cracking": 85,
+      "Layer_shifting": 62,
+      "Off_platform": 22,
+      "Stringing": 47,
+      "Warping": 88,
+      "toplam": 304
+     },
+     "oturum": {
+      "Cracking": 1,
+      "Layer_shifting": 1,
+      "Off_platform": 1,
+      "Stringing": 1,
+      "Warping": 3,
+      "toplam": 7
+     }
+    },
+    "test": {
+     "kare": {
+      "Cracking": 0,
+      "Layer_shifting": 0,
+      "Off_platform": 0,
+      "Stringing": 184,
+      "Warping": 36,
+      "toplam": 220
+     },
+     "oturum": {
+      "Cracking": 0,
+      "Layer_shifting": 0,
+      "Off_platform": 0,
+      "Stringing": 4,
+      "Warping": 1,
+      "toplam": 5
+     }
+    }
+   },
+   "egitim": [
+    "Cracking_01",
+    "Cracking_02",
+    "Cracking_03",
+    "Cracking_04",
+    "Cracking_06",
+    "Cracking_07",
+    "Cracking_08",
+    "Layer_shifting_01",
+    "Layer_shifting_02",
+    "Layer_shifting_03",
+    "Layer_shifting_04",
+    "Off_platform_02",
+    "Off_platform_03",
+    "Stringing_01",
+    "Stringing_07",
+    "Stringing_08",
+    "Stringing_09",
+    "Warping_01",
+    "Warping_02",
+    "Warping_03",
+    "Warping_04",
+    "Warping_06",
+    "Warping_07",
+    "Warping_08",
+    "Warping_11",
+    "Warping_12",
+    "Warping_13",
+    "Warping_15"
+   ],
+   "dogrulama": [
+    "Cracking_05",
+    "Layer_shifting_05",
+    "Off_platform_01",
+    "Stringing_06",
+    "Warping_05",
+    "Warping_09",
+    "Warping_14"
+   ],
+   "test": [
+    "Stringing_02",
+    "Stringing_03",
+    "Stringing_04",
+    "Stringing_05",
+    "Warping_10"
+   ]
+  },
+  {
+   "katlama": 6,
+   "gun": "20240117",
+   "ozet": {
+    "egitim": {
+     "kare": {
+      "Cracking": 384,
+      "Layer_shifting": 297,
+      "Off_platform": 69,
+      "Stringing": 364,
+      "Warping": 344,
+      "toplam": 1458
+     },
+     "oturum": {
+      "Cracking": 7,
+      "Layer_shifting": 4,
+      "Off_platform": 2,
+      "Stringing": 7,
+      "Warping": 7,
+      "toplam": 27
+     }
+    },
+    "dogrulama": {
+     "kare": {
+      "Cracking": 85,
+      "Layer_shifting": 62,
+      "Off_platform": 22,
+      "Stringing": 78,
+      "Warping": 74,
+      "toplam": 321
+     },
+     "oturum": {
+      "Cracking": 1,
+      "Layer_shifting": 1,
+      "Off_platform": 1,
+      "Stringing": 2,
+      "Warping": 3,
+      "toplam": 8
+     }
+    },
+    "test": {
+     "kare": {
+      "Cracking": 0,
+      "Layer_shifting": 0,
+      "Off_platform": 0,
+      "Stringing": 0,
+      "Warping": 116,
+      "toplam": 116
+     },
+     "oturum": {
+      "Cracking": 0,
+      "Layer_shifting": 0,
+      "Off_platform": 0,
+      "Stringing": 0,
+      "Warping": 5,
+      "toplam": 5
+     }
+    }
+   },
+   "egitim": [
+    "Cracking_01",
+    "Cracking_02",
+    "Cracking_03",
+    "Cracking_04",
+    "Cracking_06",
+    "Cracking_07",
+    "Cracking_08",
+    "Layer_shifting_01",
+    "Layer_shifting_02",
+    "Layer_shifting_03",
+    "Layer_shifting_04",
+    "Off_platform_02",
+    "Off_platform_03",
+    "Stringing_03",
+    "Stringing_04",
+    "Stringing_05",
+    "Stringing_06",
+    "Stringing_07",
+    "Stringing_08",
+    "Stringing_09",
+    "Warping_01",
+    "Warping_03",
+    "Warping_04",
+    "Warping_06",
+    "Warping_07",
+    "Warping_08",
+    "Warping_10"
+   ],
+   "dogrulama": [
+    "Cracking_05",
+    "Layer_shifting_05",
+    "Off_platform_01",
+    "Stringing_01",
+    "Stringing_02",
+    "Warping_02",
+    "Warping_05",
+    "Warping_09"
+   ],
+   "test": [
+    "Warping_11",
+    "Warping_12",
+    "Warping_13",
+    "Warping_14",
+    "Warping_15"
+   ]
+  },
+  {
+   "katlama": 7,
+   "gun": "20240118",
+   "ozet": {
+    "egitim": {
+     "kare": {
+      "Cracking": 296,
+      "Layer_shifting": 168,
+      "Off_platform": 69,
+      "Stringing": 205,
+      "Warping": 440,
+      "toplam": 1178
+     },
+     "oturum": {
+      "Cracking": 5,
+      "Layer_shifting": 2,
+      "Off_platform": 2,
+      "Stringing": 5,
+      "Warping": 12,
+      "toplam": 26
+     }
+    },
+    "dogrulama": {
+     "kare": {
+      "Cracking": 67,
+      "Layer_shifting": 53,
+      "Off_platform": 22,
+      "Stringing": 42,
+      "Warping": 94,
+      "toplam": 278
+     },
+     "oturum": {
+      "Cracking": 1,
+      "Layer_shifting": 1,
+      "Off_platform": 1,
+      "Stringing": 1,
+      "Warping": 3,
+      "toplam": 7
+     }
+    },
+    "test": {
+     "kare": {
+      "Cracking": 106,
+      "Layer_shifting": 138,
+      "Off_platform": 0,
+      "Stringing": 195,
+      "Warping": 0,
+      "toplam": 439
+     },
+     "oturum": {
+      "Cracking": 2,
+      "Layer_shifting": 2,
+      "Off_platform": 0,
+      "Stringing": 3,
+      "Warping": 0,
+      "toplam": 7
+     }
+    }
+   },
+   "egitim": [
+    "Cracking_01",
+    "Cracking_02",
+    "Cracking_06",
+    "Cracking_07",
+    "Cracking_08",
+    "Layer_shifting_01",
+    "Layer_shifting_02",
+    "Off_platform_02",
+    "Off_platform_03",
+    "Stringing_01",
+    "Stringing_02",
+    "Stringing_03",
+    "Stringing_05",
+    "Stringing_09",
+    "Warping_01",
+    "Warping_02",
+    "Warping_03",
+    "Warping_04",
+    "Warping_05",
+    "Warping_07",
+    "Warping_08",
+    "Warping_09",
+    "Warping_10",
+    "Warping_11",
+    "Warping_13",
+    "Warping_14"
+   ],
+   "dogrulama": [
+    "Cracking_03",
+    "Layer_shifting_03",
+    "Off_platform_01",
+    "Stringing_04",
+    "Warping_06",
+    "Warping_12",
+    "Warping_15"
+   ],
+   "test": [
+    "Cracking_04",
+    "Cracking_05",
+    "Layer_shifting_04",
+    "Layer_shifting_05",
+    "Stringing_06",
+    "Stringing_07",
+    "Stringing_08"
+   ]
+  },
+  {
+   "katlama": 8,
+   "gun": "20240124",
+   "ozet": {
+    "egitim": {
+     "kare": {
+      "Cracking": 296,
+      "Layer_shifting": 297,
+      "Off_platform": 69,
+      "Stringing": 332,
+      "Warping": 440,
+      "toplam": 1434
+     },
+     "oturum": {
+      "Cracking": 4,
+      "Layer_shifting": 4,
+      "Off_platform": 2,
+      "Stringing": 6,
+      "Warping": 11,
+      "toplam": 27
+     }
+    },
+    "dogrulama": {
+     "kare": {
+      "Cracking": 67,
+      "Layer_shifting": 62,
+      "Off_platform": 22,
+      "Stringing": 71,
+      "Warping": 94,
+      "toplam": 316
+     },
+     "oturum": {
+      "Cracking": 1,
+      "Layer_shifting": 1,
+      "Off_platform": 1,
+      "Stringing": 2,
+      "Warping": 4,
+      "toplam": 9
+     }
+    },
+    "test": {
+     "kare": {
+      "Cracking": 106,
+      "Layer_shifting": 0,
+      "Off_platform": 0,
+      "Stringing": 39,
+      "Warping": 0,
+      "toplam": 145
+     },
+     "oturum": {
+      "Cracking": 3,
+      "Layer_shifting": 0,
+      "Off_platform": 0,
+      "Stringing": 1,
+      "Warping": 0,
+      "toplam": 4
+     }
+    }
+   },
+   "egitim": [
+    "Cracking_01",
+    "Cracking_02",
+    "Cracking_04",
+    "Cracking_05",
+    "Layer_shifting_01",
+    "Layer_shifting_02",
+    "Layer_shifting_03",
+    "Layer_shifting_04",
+    "Off_platform_02",
+    "Off_platform_03",
+    "Stringing_02",
+    "Stringing_03",
+    "Stringing_04",
+    "Stringing_05",
+    "Stringing_07",
+    "Stringing_08",
+    "Warping_01",
+    "Warping_02",
+    "Warping_03",
+    "Warping_04",
+    "Warping_06",
+    "Warping_07",
+    "Warping_09",
+    "Warping_11",
+    "Warping_13",
+    "Warping_14",
+    "Warping_15"
+   ],
+   "dogrulama": [
+    "Cracking_03",
+    "Layer_shifting_05",
+    "Off_platform_01",
+    "Stringing_01",
+    "Stringing_06",
+    "Warping_05",
+    "Warping_08",
+    "Warping_10",
+    "Warping_12"
+   ],
+   "test": [
+    "Cracking_06",
+    "Cracking_07",
+    "Cracking_08",
+    "Stringing_09"
+   ]
+  }
+ ]
+}

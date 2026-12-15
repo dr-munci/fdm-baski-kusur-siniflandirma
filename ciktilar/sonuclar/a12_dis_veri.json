@@ -1,0 +1,337 @@
+{
+ "asama": "a12_dis_veri",
+ "tarih": "2026-12-14T22:35:40",
+ "sure_sn": 172.1,
+ "hizli": false,
+ "ayar": {
+  "dino": "facebook/dinov2-base",
+  "C": 0.1,
+  "bolme": "oturum",
+  "bizim_egitim_kare": 1598,
+  "bizim_test_kare": 297,
+  "bizim_egitim": "ana bölmenin test kümesi dışındaki kareleri (eğitim + doğrulama); sentetik kayma yok",
+  "skz": {
+   "klasor": "~/veri/skz_nozzle",
+   "giris": "tam",
+   "egitim_kare_bolum_basina": 100,
+   "kare": {
+    "Kusursuz": 150,
+    "Stringing": 150
+   },
+   "kamera_bizim_kare": 200
+  },
+  "nimbus": {
+   "klasor": "~/veri/nimbus",
+   "giris": "kirpik",
+   "kare": {
+    "Kusursuz_egitim": 300,
+    "Kusursuz_test": 300,
+    "Stringing_egitim": 300,
+    "Stringing_test": 300
+   },
+   "kamera_bizim_kare": 300,
+   "kamera_nimbus_kare_bolum_basina": 150
+  },
+  "ekleme": {
+   "ek_kare": 600,
+   "etiket": "Stringing",
+   "bootstrap_tekrar": 2000
+  }
+ },
+ "sonuc": {
+  "skz": {
+   "obje": {
+    "A_yalniz_iyi": {
+     "skz_iyi_kusursuz": 1.0,
+     "skz_stringing_kusursuz": 1.0,
+     "skz_stringing_stringing": 0.0,
+     "bizim_test_kusursuz": 0.0,
+     "bizim_test_dogruluk": 0.8148148148148148,
+     "skz_iyi_test_kare": 50,
+     "skz_stringing_test_kare": 150
+    },
+    "B_iyi_ve_stringing": {
+     "skz_iyi_kusursuz": 0.94,
+     "skz_stringing_stringing": 0.94,
+     "bizim_test_kusursuz": 0.0,
+     "bizim_test_dogruluk": 0.8148148148148148,
+     "skz_iyi_test_kare": 50,
+     "skz_stringing_test_kare": 50
+    },
+    "kamera_ayirt_dogrulugu": 0.9977628635346756
+   },
+   "tam": {
+    "A_yalniz_iyi": {
+     "skz_iyi_kusursuz": 1.0,
+     "skz_stringing_kusursuz": 1.0,
+     "skz_stringing_stringing": 0.0,
+     "bizim_test_kusursuz": 0.0,
+     "bizim_test_dogruluk": 0.8484848484848485,
+     "skz_iyi_test_kare": 50,
+     "skz_stringing_test_kare": 150
+    },
+    "B_iyi_ve_stringing": {
+     "skz_iyi_kusursuz": 0.94,
+     "skz_stringing_stringing": 0.94,
+     "bizim_test_kusursuz": 0.0,
+     "bizim_test_dogruluk": 0.8417508417508418,
+     "skz_iyi_test_kare": 50,
+     "skz_stringing_test_kare": 50
+    },
+    "kamera_ayirt_dogrulugu": 1.0
+   }
+  },
+  "nimbus": {
+   "obje": {
+    "A_yalniz_iyi": {
+     "nimbus_iyi_kusursuz": 1.0,
+     "nimbus_stringing_kusursuz": 0.99,
+     "nimbus_stringing_stringing": 0.01,
+     "bizim_test_kusursuz": 0.0,
+     "bizim_test_dogruluk": 0.8148148148148148
+    },
+    "B_iyi_ve_stringing": {
+     "nimbus_iyi_kusursuz": 0.9466666666666667,
+     "nimbus_stringing_stringing": 0.7933333333333333,
+     "nimbus_stringing_kusursuz": 0.20666666666666667,
+     "bizim_test_kusursuz": 0.0,
+     "bizim_test_dogruluk": 0.8148148148148148,
+     "bizim_stringing_stringing": 1.0
+    },
+    "C_yalniz_nimbus_ikili": {
+     "nimbus_test_dogruluk": 0.87,
+     "bizim_stringing_stringing_der": 0.6901408450704225,
+     "bizim_diger_kusurlar_stringing_der": 0.01327433628318584,
+     "bizim_stringing_kare": 71,
+     "bizim_diger_kare": 226
+    },
+    "kamera_ayirt_dogrulugu": 0.9710144927536232,
+    "bizim_test_dogruluk_eklemesiz": 0.8148148148148148
+   },
+   "tam": {
+    "A_yalniz_iyi": {
+     "nimbus_iyi_kusursuz": 1.0,
+     "nimbus_stringing_kusursuz": 1.0,
+     "nimbus_stringing_stringing": 0.0,
+     "bizim_test_kusursuz": 0.0,
+     "bizim_test_dogruluk": 0.8451178451178452
+    },
+    "B_iyi_ve_stringing": {
+     "nimbus_iyi_kusursuz": 0.94,
+     "nimbus_stringing_stringing": 0.77,
+     "nimbus_stringing_kusursuz": 0.23,
+     "bizim_test_kusursuz": 0.0,
+     "bizim_test_dogruluk": 0.8417508417508418,
+     "bizim_stringing_stringing": 1.0
+    },
+    "C_yalniz_nimbus_ikili": {
+     "nimbus_test_dogruluk": 0.87,
+     "bizim_stringing_stringing_der": 0.5352112676056338,
+     "bizim_diger_kusurlar_stringing_der": 0.0,
+     "bizim_stringing_kare": 71,
+     "bizim_diger_kare": 226
+    },
+    "kamera_ayirt_dogrulugu": 0.9843924191750278,
+    "bizim_test_dogruluk_eklemesiz": 0.8383838383838383
+   }
+  },
+  "nimbus_secim": {
+   "Kusursuz_egitim": {
+    "kayit": 29,
+    "kare_havuzu": 2407,
+    "secilen": 300
+   },
+   "Kusursuz_test": {
+    "kayit": 29,
+    "kare_havuzu": 2662,
+    "secilen": 300
+   },
+   "Stringing_egitim": {
+    "kayit": 12,
+    "kare_havuzu": 1334,
+    "secilen": 300
+   },
+   "Stringing_test": {
+    "kayit": 13,
+    "kare_havuzu": 1464,
+    "secilen": 300
+   }
+  },
+  "nimbus_ekleme": {
+   "ana": {
+    "tohum_sayisi": 1,
+    "kare": 1895,
+    "oturum_sayisi": 40,
+    "dogruluk": 0.729287598944591,
+    "macro_f1": 0.7647570935276813,
+    "macro_f1_std": 0.0,
+    "macro_f1_ga": [
+     0.5744760368683202,
+     0.8217117716290453
+    ],
+    "sinif_f1": {
+     "Cracking": 0.5235955056179775,
+     "Layer_shifting": 0.5516458569807038,
+     "Off_platform": 0.9560439560439561,
+     "Stringing": 0.9576470588235294,
+     "Warping": 0.8348530901722391
+    },
+    "sinif_duyarlilik": {
+     "Cracking": 0.4968017057569296,
+     "Layer_shifting": 0.6768802228412256,
+     "Off_platform": 0.9560439560439561,
+     "Stringing": 0.920814479638009,
+     "Warping": 0.7715355805243446
+    },
+    "karisiklik": [
+     [
+      233,
+      219,
+      0,
+      0,
+      17
+     ],
+     [
+      94,
+      243,
+      1,
+      0,
+      21
+     ],
+     [
+      0,
+      3,
+      87,
+      0,
+      1
+     ],
+     [
+      32,
+      1,
+      0,
+      407,
+      2
+     ],
+     [
+      62,
+      56,
+      3,
+      1,
+      412
+     ]
+    ],
+    "macro_f1_4": 0.909891531624132,
+    "macro_f1_4_ga": [
+     0.6739019040598294,
+     0.9464940718747624
+    ],
+    "oturum_dogrulugu": 0.8,
+    "oturum_dogrulugu_4": 0.975
+   },
+   "nimbus_ekli": {
+    "tohum_sayisi": 1,
+    "kare": 1895,
+    "oturum_sayisi": 40,
+    "dogruluk": 0.7440633245382586,
+    "macro_f1": 0.7773357470374122,
+    "macro_f1_std": 0.0,
+    "macro_f1_ga": [
+     0.583783655802915,
+     0.836187311432533
+    ],
+    "sinif_f1": {
+     "Cracking": 0.5467289719626168,
+     "Layer_shifting": 0.5679012345679012,
+     "Off_platform": 0.9666666666666667,
+     "Stringing": 0.9757225433526011,
+     "Warping": 0.8296593186372746
+    },
+    "sinif_duyarlilik": {
+     "Cracking": 0.4989339019189765,
+     "Layer_shifting": 0.7047353760445683,
+     "Off_platform": 0.9560439560439561,
+     "Stringing": 0.9547511312217195,
+     "Warping": 0.7752808988764045
+    },
+    "karisiklik": [
+     [
+      234,
+      217,
+      0,
+      0,
+      18
+     ],
+     [
+      82,
+      253,
+      0,
+      0,
+      24
+     ],
+     [
+      0,
+      3,
+      87,
+      0,
+      1
+     ],
+     [
+      11,
+      2,
+      0,
+      422,
+      7
+     ],
+     [
+      60,
+      57,
+      2,
+      1,
+      414
+     ]
+    ],
+    "macro_f1_4": 0.9179692014257269,
+    "macro_f1_4_ga": [
+     0.6786941323199697,
+     0.9510562971199068
+    ],
+    "oturum_dogrulugu": 0.825,
+    "oturum_dogrulugu_4": 0.975
+   },
+   "eslestirilmis": {
+    "5": {
+     "a": 0.7647570935276813,
+     "b": 0.7773357470374122,
+     "fark": 0.012578653509730864,
+     "alt": 0.00031419066382423766,
+     "ust": 0.041066877752845114,
+     "p": 0.044
+    },
+    "4": {
+     "a": 0.909891531624132,
+     "b": 0.9179692014257269,
+     "fark": 0.008077669801594856,
+     "alt": -0.003796734569260729,
+     "ust": 0.04277836844755048,
+     "p": 0.199
+    }
+   }
+  }
+ },
+ "rapor": {
+  "skz_tablosu": "|  | Nesne kırpma | Tam kare |\n| :--- | ---: | ---: |\n| Kamera kaynağını (biz / SKZ) ayırt etme doğruluğu | %99,8 | %100,0 |\n| **A.** Kusursuz yalnızca SKZ'den: SKZ **Stringing** karelerinin \"Kusursuz\" denme oranı | **%100,0** | **%100,0** |\n| A. Bizim test karelerimizin \"Kusursuz\" denme oranı | %0,0 | %0,0 |\n| **B.** SKZ Stringing de eğitimde: SKZ içinde iyi / Stringing doğruluğu | %94,0 / %94,0 | %94,0 / %94,0 |\n| B. Bizim test karelerimizin \"Kusursuz\" denme oranı | %0,0 | %0,0 |\n| B. Bizim test doğruluğumuz | %81,5 | %84,2 |",
+  "nimbus_secim_tablosu": "| Bölüm | Baskı sayısı | Kare havuzu | Seçilen kare |\n| :--- | ---: | ---: | ---: |\n| Kusursuz, eğitim | 29 | 2.407 | 300 |\n| Kusursuz, test | 29 | 2.662 | 300 |\n| İpliklenme, eğitim | 12 | 1.334 | 300 |\n| İpliklenme, test | 13 | 1.464 | 300 |",
+  "nimbus_tablosu": "|  | Nesne kırpma | Tam kare |\n| :--- | ---: | ---: |\n| Kamera kaynağını (biz / nimbus) ayırt etme doğruluğu | %97,1 | %98,4 |\n| **A.** Kusursuz yalnızca nimbus'tan: nimbus **İpliklenme** karelerine \"Kusursuz\" deme oranı | **%99,0** | **%100,0** |\n| **B.** nimbus İpliklenme de eğitimde, görülmemiş baskılarda: kusursuz / İpliklenme doğruluğu | %94,7 / %79,3 | %94,0 / %77,0 |\n| B. Bizim test karelerimize \"Kusursuz\" deme oranı | %0,0 | %0,0 |\n| B. Bizim test doğruluğumuz (nimbus eklenmeden) | %81,5 (%81,5) | %84,2 (%83,8) |\n| **C.** Yalnızca nimbus ile eğitilen kusursuz–İpliklenme ayırıcısı: nimbus test doğruluğu | %87,0 | %87,0 |\n| C. Aynı ayırıcı: **bizim** İpliklenme karelerimizi (71) yakalama oranı | **%69,0** | **%53,5** |\n| C. Aynı ayırıcı: bizim diğer kusurlu karelerimize İpliklenme deme oranı | %1,3 | %0,0 |",
+  "nimbus_ekleme_tablosu": "| Gün bazlı (8 gün) | Ana model | + nimbus İpliklenme (600 kare) |\n| :--- | ---: | ---: |\n| 5 sınıf macro-F1 [%95 GA] | 0,765 [0,574–0,822] | 0,777 [0,584–0,836] |\n| 4 sınıf macro-F1 [%95 GA] | 0,910 [0,674–0,946] | 0,918 [0,679–0,951] |\n| Doğruluk | %72,9 | %74,4 |\n| İpliklenme duyarlılığı (recall) | %92,1 | %95,5 |\n| Sınıf F1: Cracking / Layer_shifting / Off_platform / Stringing / Warping | 0,52 / 0,55 / 0,96 / 0,96 / 0,83 | 0,55 / 0,57 / 0,97 / 0,98 / 0,83 |\n\nEşleştirilmiş bootstrap farkı (+ nimbus − ana model; 2000 tekrar, oturumlar yeniden örneklenir): 5 sınıf +0,013 [+0,000, +0,041] (p = 0,044); 4 sınıf +0,008 [−0,004, +0,043] (p = 0,199).",
+  "skz_a_stringing_kusursuz": "%100",
+  "nimbus_a_stringing_kusursuz": "%99",
+  "nimbus_b_kusursuz": "%94,7",
+  "nimbus_b_ipliklenme": "%79,3",
+  "nimbus_c_bizim_ipliklenme": "%69",
+  "nimbus_c_bizim_diger": "%1,3",
+  "macro_f1_ana": "0,765",
+  "macro_f1_nimbus_ekli": "0,777",
+  "ekleme_farki": "+0,013",
+  "ekleme_p": "p = 0,044"
+ }
+}

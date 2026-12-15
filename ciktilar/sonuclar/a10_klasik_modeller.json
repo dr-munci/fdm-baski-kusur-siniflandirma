@@ -1,0 +1,641 @@
+{
+ "asama": "a10_klasik_modeller",
+ "tarih": "2026-12-14T22:19:34",
+ "sure_sn": 1194.1,
+ "hizli": false,
+ "ayar": {
+  "girdiler": {
+   "ozellik": "DINOv2 nesne kırpma (1536 boyut)",
+   "piksel": "32×32 gri ton nesne kırpması (1024 boyut)"
+  },
+  "ozellik_etiketi": "dinov2_obje",
+  "sentetik_etiketi": "sentetik_ana",
+  "sentetik_kare": 335,
+  "kare": 1895,
+  "oy_penceresi": 10,
+  "adaline_adaylari": [
+   0.001,
+   0.0001,
+   1e-05
+  ],
+  "adaline_secim": "eğitim günleri içinden doğrulama günü, dengeli doğruluk",
+  "ridge_alfa": 1.0,
+  "piksel_modelleri": [
+   "mlp",
+   "lojistik",
+   "svm_rbf",
+   "lvq1",
+   "random_forest"
+  ]
+ },
+ "sonuc": {
+  "modeller": [
+   {
+    "girdi": "ozellik",
+    "anahtar": "perceptron",
+    "model": "Perceptron",
+    "grup": "Klasik YSA",
+    "macro_f1": 0.6652215252646675,
+    "dogruluk": 0.6675461741424802,
+    "sinif_f1": {
+     "Cracking": 0.511520737327189,
+     "Layer_shifting": 0.41581632653061223,
+     "Off_platform": 0.7086614173228346,
+     "Stringing": 0.970917225950783,
+     "Warping": 0.7191919191919192
+    },
+    "macro_f1_4": 0.7997531733040355,
+    "oy10_macro_f1": 0.6824281229977078,
+    "sure_sn": 4.0
+   },
+   {
+    "girdi": "ozellik",
+    "anahtar": "adaline",
+    "model": "ADALINE (LMS)*",
+    "grup": "Klasik YSA",
+    "macro_f1": 0.7940044226623526,
+    "dogruluk": 0.7736147757255937,
+    "sinif_f1": {
+     "Cracking": 0.6054421768707483,
+     "Layer_shifting": 0.5793650793650794,
+     "Off_platform": 0.9550561797752809,
+     "Stringing": 0.9862385321100917,
+     "Warping": 0.8439201451905626
+    },
+    "macro_f1_4": 0.9209679389332084,
+    "oy10_macro_f1": 0.8173913658613754,
+    "sure_sn": 279.8,
+    "katlamalar": [
+     {
+      "test_gunu": "20231128",
+      "dogrulama_gunu": "20240118",
+      "secilen": 1e-05,
+      "dogrulama_skorlari": {
+       "0.001": 0.04589371980676329,
+       "0.0001": 0.42365116425821925,
+       "1e-05": 0.5046892857393268
+      }
+     },
+     {
+      "test_gunu": "20231130",
+      "dogrulama_gunu": "20240118",
+      "secilen": 1e-05,
+      "dogrulama_skorlari": {
+       "0.001": 0.3333333333333333,
+       "0.0001": 0.5653884717051247,
+       "1e-05": 0.6344194134185931
+      }
+     },
+     {
+      "test_gunu": "20231228",
+      "dogrulama_gunu": "20240118",
+      "secilen": 1e-05,
+      "dogrulama_skorlari": {
+       "0.001": 0.3333333333333333,
+       "0.0001": 0.5579604972550009,
+       "1e-05": 0.6336201033493897
+      }
+     },
+     {
+      "test_gunu": "20240102",
+      "dogrulama_gunu": "20240118",
+      "secilen": 1e-05,
+      "dogrulama_skorlari": {
+       "0.001": 0.18290598290598292,
+       "0.0001": 0.09827657530692806,
+       "1e-05": 0.6013321834486723
+      }
+     },
+     {
+      "test_gunu": "20240103",
+      "dogrulama_gunu": "20240118",
+      "secilen": 1e-05,
+      "dogrulama_skorlari": {
+       "0.001": 0.3333333333333333,
+       "0.0001": 0.44142810065697674,
+       "1e-05": 0.5821613624730934
+      }
+     },
+     {
+      "test_gunu": "20240117",
+      "dogrulama_gunu": "20240118",
+      "secilen": 1e-05,
+      "dogrulama_skorlari": {
+       "0.001": 0.3333333333333333,
+       "0.0001": 0.5937127952714499,
+       "1e-05": 0.6095110886743372
+      }
+     },
+     {
+      "test_gunu": "20240118",
+      "dogrulama_gunu": "20231228",
+      "secilen": 1e-05,
+      "dogrulama_skorlari": {
+       "0.001": 0.0,
+       "0.0001": 0.8372744788929761,
+       "1e-05": 0.8427920826764758
+      }
+     },
+     {
+      "test_gunu": "20240124",
+      "dogrulama_gunu": "20240118",
+      "secilen": 1e-05,
+      "dogrulama_skorlari": {
+       "0.001": 0.3333333333333333,
+       "0.0001": 0.4099451000189311,
+       "1e-05": 0.5283166109253066
+      }
+     }
+    ]
+   },
+   {
+    "girdi": "ozellik",
+    "anahtar": "mlp",
+    "model": "MLP (1 gizli katman, 256 nöron, geri yayılım)",
+    "grup": "Klasik YSA",
+    "macro_f1": 0.7187476573596946,
+    "dogruluk": 0.6812664907651715,
+    "sinif_f1": {
+     "Cracking": 0.4833906071019473,
+     "Layer_shifting": 0.4810126582278481,
+     "Off_platform": 0.9032258064516129,
+     "Stringing": 0.9761092150170648,
+     "Warping": 0.75
+    },
+    "macro_f1_4": 0.8764441342798548,
+    "oy10_macro_f1": 0.7482280780663084,
+    "sure_sn": 76.2
+   },
+   {
+    "girdi": "ozellik",
+    "anahtar": "rbf_agi",
+    "model": "RBF ağı (60 merkez)",
+    "grup": "Klasik YSA",
+    "macro_f1": 0.6904940768992882,
+    "dogruluk": 0.6321899736147757,
+    "sinif_f1": {
+     "Cracking": 0.49948400412796695,
+     "Layer_shifting": 0.3399122807017544,
+     "Off_platform": 0.9502762430939227,
+     "Stringing": 0.9387755102040817,
+     "Warping": 0.7240223463687151
+    },
+    "macro_f1_4": 0.8656555530931818,
+    "oy10_macro_f1": 0.6998674721444784,
+    "sure_sn": 5.9
+   },
+   {
+    "girdi": "ozellik",
+    "anahtar": "pnn",
+    "model": "PNN (olasılıksal sinir ağı)",
+    "grup": "Klasik YSA",
+    "macro_f1": 0.6165159395512269,
+    "dogruluk": 0.629023746701847,
+    "sinif_f1": {
+     "Cracking": 0.5641476274165202,
+     "Layer_shifting": 0.0594059405940594,
+     "Off_platform": 0.8380952380952381,
+     "Stringing": 0.9284848484848485,
+     "Warping": 0.6924460431654677
+    },
+    "macro_f1_4": 0.8159129536171554,
+    "oy10_macro_f1": 0.6005822392713032,
+    "sure_sn": 2.2
+   },
+   {
+    "girdi": "ozellik",
+    "anahtar": "lvq1",
+    "model": "LVQ1 (sınıf başına 6 prototip)",
+    "grup": "Klasik YSA",
+    "macro_f1": 0.6250037150487415,
+    "dogruluk": 0.58311345646438,
+    "sinif_f1": {
+     "Cracking": 0.4213709677419355,
+     "Layer_shifting": 0.12250332889480692,
+     "Off_platform": 0.9166666666666666,
+     "Stringing": 0.96,
+     "Warping": 0.7044776119402985
+    },
+    "macro_f1_4": 0.8546951344824929,
+    "oy10_macro_f1": 0.6358206342091595,
+    "sure_sn": 17.7
+   },
+   {
+    "girdi": "ozellik",
+    "anahtar": "som",
+    "model": "Kohonen SOM (12×12, denetimsiz)",
+    "grup": "Klasik YSA",
+    "macro_f1": 0.5960470778370741,
+    "dogruluk": 0.5614775725593667,
+    "sinif_f1": {
+     "Cracking": 0.43587270973963355,
+     "Layer_shifting": 0.045941807044410414,
+     "Off_platform": 0.9354838709677419,
+     "Stringing": 0.9316628701594533,
+     "Warping": 0.6312741312741312
+    },
+    "macro_f1_4": 0.8127708985737043,
+    "oy10_macro_f1": 0.6253089060117155,
+    "sure_sn": 57.9
+   },
+   {
+    "girdi": "ozellik",
+    "anahtar": "hopfield",
+    "model": "Hopfield (ilişkisel bellek)",
+    "grup": "Klasik YSA",
+    "macro_f1": 0.33678794236432597,
+    "dogruluk": 0.33509234828496043,
+    "sinif_f1": {
+     "Cracking": 0.2128205128205128,
+     "Layer_shifting": 0.48484848484848486,
+     "Off_platform": 0.3726027397260274,
+     "Stringing": 0.28699551569506726,
+     "Warping": 0.3266724587315378
+    },
+    "macro_f1_4": 0.3627670554851986,
+    "oy10_macro_f1": 0.3717819369392632,
+    "sure_sn": 10.6
+   },
+   {
+    "girdi": "ozellik",
+    "anahtar": "lojistik",
+    "model": "Lojistik regresyon (ana model)",
+    "grup": "YSA dışı",
+    "macro_f1": 0.7647570935276813,
+    "dogruluk": 0.729287598944591,
+    "sinif_f1": {
+     "Cracking": 0.5235955056179775,
+     "Layer_shifting": 0.5516458569807038,
+     "Off_platform": 0.9560439560439561,
+     "Stringing": 0.9576470588235294,
+     "Warping": 0.8348530901722391
+    },
+    "macro_f1_4": 0.909891531624132,
+    "oy10_macro_f1": 0.8136290122521019,
+    "sure_sn": 37.0
+   },
+   {
+    "girdi": "ozellik",
+    "anahtar": "svm_dogrusal",
+    "model": "SVM, doğrusal",
+    "grup": "YSA dışı",
+    "macro_f1": 0.7652495874206152,
+    "dogruluk": 0.7240105540897097,
+    "sinif_f1": {
+     "Cracking": 0.5333333333333333,
+     "Layer_shifting": 0.5854214123006833,
+     "Off_platform": 0.9613259668508287,
+     "Stringing": 0.9624413145539906,
+     "Warping": 0.7837259100642399
+    },
+    "macro_f1_4": 0.8951947460296346,
+    "oy10_macro_f1": 0.8020795230540196,
+    "sure_sn": 4.5
+   },
+   {
+    "girdi": "ozellik",
+    "anahtar": "svm_rbf",
+    "model": "SVM, RBF çekirdek",
+    "grup": "YSA dışı",
+    "macro_f1": 0.7022313706742744,
+    "dogruluk": 0.6633245382585752,
+    "sinif_f1": {
+     "Cracking": 0.40846824408468246,
+     "Layer_shifting": 0.4709418837675351,
+     "Off_platform": 0.9036144578313253,
+     "Stringing": 0.9413145539906104,
+     "Warping": 0.7868177136972193
+    },
+    "macro_f1_4": 0.8764264093087171,
+    "oy10_macro_f1": 0.7305309807508452,
+    "sure_sn": 17.9
+   },
+   {
+    "girdi": "ozellik",
+    "anahtar": "knn",
+    "model": "k-en yakın komşu (k=15)",
+    "grup": "YSA dışı",
+    "macro_f1": 0.6085347873860653,
+    "dogruluk": 0.5472295514511873,
+    "sinif_f1": {
+     "Cracking": 0.3853028798411122,
+     "Layer_shifting": 0.09635416666666667,
+     "Off_platform": 0.9659090909090909,
+     "Stringing": 0.9310761789600968,
+     "Warping": 0.6640316205533597
+    },
+    "macro_f1_4": 0.8377190113380312,
+    "oy10_macro_f1": 0.6225408929552656,
+    "sure_sn": 1.2
+   },
+   {
+    "girdi": "ozellik",
+    "anahtar": "random_forest",
+    "model": "Random Forest",
+    "grup": "YSA dışı",
+    "macro_f1": 0.6557500892551757,
+    "dogruluk": 0.5963060686015831,
+    "sinif_f1": {
+     "Cracking": 0.31550068587105623,
+     "Layer_shifting": 0.40210711150131695,
+     "Off_platform": 0.9425287356321839,
+     "Stringing": 0.9482352941176471,
+     "Warping": 0.6703786191536748
+    },
+    "macro_f1_4": 0.8474591097633497,
+    "oy10_macro_f1": 0.6706337809590206,
+    "sure_sn": 24.8
+   },
+   {
+    "girdi": "ozellik",
+    "anahtar": "naive_bayes",
+    "model": "Gauss Naive Bayes",
+    "grup": "YSA dışı",
+    "macro_f1": 0.6290585883619179,
+    "dogruluk": 0.5794195250659631,
+    "sinif_f1": {
+     "Cracking": 0.37209302325581395,
+     "Layer_shifting": 0.3051643192488263,
+     "Off_platform": 0.9058823529411765,
+     "Stringing": 0.9239766081871345,
+     "Warping": 0.6381766381766382
+    },
+    "macro_f1_4": 0.8144388063682934,
+    "oy10_macro_f1": 0.6391419780252214,
+    "sure_sn": 2.2
+   },
+   {
+    "girdi": "ozellik",
+    "anahtar": "adaline_sabit_0.001",
+    "model": "ADALINE, sabit öğrenme oranı 1e-3",
+    "grup": "Klasik YSA",
+    "macro_f1": 0.20620615399277983,
+    "dogruluk": 0.30765171503957783,
+    "sinif_f1": {
+     "Cracking": 0.44966442953020136,
+     "Layer_shifting": 0.0,
+     "Off_platform": 0.42592592592592593,
+     "Stringing": 0.0,
+     "Warping": 0.15544041450777202
+    },
+    "macro_f1_4": 0.3146667384826576,
+    "oy10_macro_f1": 0.19706722123131748,
+    "sure_sn": 3.4,
+    "iraksayan_katlama": 7
+   },
+   {
+    "girdi": "ozellik",
+    "anahtar": "adaline_sabit_0.0001",
+    "model": "ADALINE, sabit öğrenme oranı 1e-4",
+    "grup": "Klasik YSA",
+    "macro_f1": 0.5675866736983389,
+    "dogruluk": 0.6179419525065963,
+    "sinif_f1": {
+     "Cracking": 0.6184834123222749,
+     "Layer_shifting": 0.49236641221374045,
+     "Off_platform": 0.2706766917293233,
+     "Stringing": 0.95260663507109,
+     "Warping": 0.503800217155266
+    },
+    "macro_f1_4": 0.6151746914857485,
+    "oy10_macro_f1": 0.6024896581633475,
+    "sure_sn": 84.4
+   },
+   {
+    "girdi": "ozellik",
+    "anahtar": "adaline_sabit_1e-05",
+    "model": "ADALINE, sabit öğrenme oranı 1e-5",
+    "grup": "Klasik YSA",
+    "macro_f1": 0.7940044226623526,
+    "dogruluk": 0.7736147757255937,
+    "sinif_f1": {
+     "Cracking": 0.6054421768707483,
+     "Layer_shifting": 0.5793650793650794,
+     "Off_platform": 0.9550561797752809,
+     "Stringing": 0.9862385321100917,
+     "Warping": 0.8439201451905626
+    },
+    "macro_f1_4": 0.9209679389332084,
+    "oy10_macro_f1": 0.8173913658613754,
+    "sure_sn": 106.3
+   },
+   {
+    "girdi": "ozellik",
+    "anahtar": "adaline_kapali",
+    "model": "En küçük kareler, kapalı çözüm (ridge)",
+    "grup": "YSA dışı",
+    "macro_f1": 0.7134219914069019,
+    "dogruluk": 0.6817941952506597,
+    "sinif_f1": {
+     "Cracking": 0.5564610011641443,
+     "Layer_shifting": 0.6186440677966102,
+     "Off_platform": 0.8481012658227848,
+     "Stringing": 0.8564036222509702,
+     "Warping": 0.6875
+    },
+    "macro_f1_4": 0.7926767627838297,
+    "oy10_macro_f1": 0.7576533717514746,
+    "sure_sn": 3.4
+   },
+   {
+    "girdi": "piksel",
+    "anahtar": "mlp",
+    "model": "MLP (1 gizli katman, 256 nöron, geri yayılım)",
+    "grup": "Klasik YSA",
+    "macro_f1": 0.3384529981222889,
+    "dogruluk": 0.40052770448548813,
+    "sinif_f1": {
+     "Cracking": 0.4073226544622426,
+     "Layer_shifting": 0.3588235294117647,
+     "Off_platform": 0.023952095808383235,
+     "Stringing": 0.5931642778390298,
+     "Warping": 0.30900243309002434
+    },
+    "macro_f1_4": 0.3907166077033667,
+    "oy10_macro_f1": 0.354504265620876,
+    "sure_sn": 207.7
+   },
+   {
+    "girdi": "piksel",
+    "anahtar": "lvq1",
+    "model": "LVQ1 (sınıf başına 6 prototip)",
+    "grup": "Klasik YSA",
+    "macro_f1": 0.3402536031374004,
+    "dogruluk": 0.38891820580474934,
+    "sinif_f1": {
+     "Cracking": 0.42532146389713155,
+     "Layer_shifting": 0.3988439306358382,
+     "Off_platform": 0.0730593607305936,
+     "Stringing": 0.39895697522816165,
+     "Warping": 0.405086285195277
+    },
+    "macro_f1_4": 0.3839849917535697,
+    "oy10_macro_f1": 0.361316019053638,
+    "sure_sn": 17.7
+   },
+   {
+    "girdi": "piksel",
+    "anahtar": "lojistik",
+    "model": "Lojistik regresyon",
+    "grup": "YSA dışı",
+    "macro_f1": 0.3647804773839085,
+    "dogruluk": 0.42955145118733506,
+    "sinif_f1": {
+     "Cracking": 0.5269978401727862,
+     "Layer_shifting": 0.34963325183374083,
+     "Off_platform": 0.018691588785046728,
+     "Stringing": 0.4707233065442021,
+     "Warping": 0.4578563995837669
+    },
+    "macro_f1_4": 0.3818866310677035,
+    "oy10_macro_f1": 0.3743570589749684,
+    "sure_sn": 165.6
+   },
+   {
+    "girdi": "piksel",
+    "anahtar": "svm_rbf",
+    "model": "SVM, RBF çekirdek",
+    "grup": "YSA dışı",
+    "macro_f1": 0.3435008187335418,
+    "dogruluk": 0.40422163588390503,
+    "sinif_f1": {
+     "Cracking": 0.4528301886792453,
+     "Layer_shifting": 0.34872979214780603,
+     "Off_platform": 0.02030456852791878,
+     "Stringing": 0.44368600682593856,
+     "Warping": 0.45195353748680045
+    },
+    "macro_f1_4": 0.39055931626902124,
+    "oy10_macro_f1": 0.35217338922626873,
+    "sure_sn": 13.1
+   },
+   {
+    "girdi": "piksel",
+    "anahtar": "random_forest",
+    "model": "Random Forest",
+    "grup": "YSA dışı",
+    "macro_f1": 0.3886536254623033,
+    "dogruluk": 0.46174142480211083,
+    "sinif_f1": {
+     "Cracking": 0.48513674197384066,
+     "Layer_shifting": 0.42648490749756574,
+     "Off_platform": 0.03305785123966942,
+     "Stringing": 0.5201305767138193,
+     "Warping": 0.47845804988662133
+    },
+    "macro_f1_4": 0.43724780789685835,
+    "oy10_macro_f1": 0.4147247280285363,
+    "sure_sn": 17.5
+   }
+  ],
+  "adaline": {
+   "girdi": "ozellik",
+   "anahtar": "adaline",
+   "model": "ADALINE (LMS)*",
+   "grup": "Klasik YSA",
+   "macro_f1": 0.7940044226623526,
+   "dogruluk": 0.7736147757255937,
+   "sinif_f1": {
+    "Cracking": 0.6054421768707483,
+    "Layer_shifting": 0.5793650793650794,
+    "Off_platform": 0.9550561797752809,
+    "Stringing": 0.9862385321100917,
+    "Warping": 0.8439201451905626
+   },
+   "macro_f1_4": 0.9209679389332084,
+   "oy10_macro_f1": 0.8173913658613754,
+   "sure_sn": 279.8,
+   "katlamalar": [
+    {
+     "test_gunu": "20231128",
+     "dogrulama_gunu": "20240118",
+     "secilen": 1e-05,
+     "dogrulama_skorlari": {
+      "0.001": 0.04589371980676329,
+      "0.0001": 0.42365116425821925,
+      "1e-05": 0.5046892857393268
+     }
+    },
+    {
+     "test_gunu": "20231130",
+     "dogrulama_gunu": "20240118",
+     "secilen": 1e-05,
+     "dogrulama_skorlari": {
+      "0.001": 0.3333333333333333,
+      "0.0001": 0.5653884717051247,
+      "1e-05": 0.6344194134185931
+     }
+    },
+    {
+     "test_gunu": "20231228",
+     "dogrulama_gunu": "20240118",
+     "secilen": 1e-05,
+     "dogrulama_skorlari": {
+      "0.001": 0.3333333333333333,
+      "0.0001": 0.5579604972550009,
+      "1e-05": 0.6336201033493897
+     }
+    },
+    {
+     "test_gunu": "20240102",
+     "dogrulama_gunu": "20240118",
+     "secilen": 1e-05,
+     "dogrulama_skorlari": {
+      "0.001": 0.18290598290598292,
+      "0.0001": 0.09827657530692806,
+      "1e-05": 0.6013321834486723
+     }
+    },
+    {
+     "test_gunu": "20240103",
+     "dogrulama_gunu": "20240118",
+     "secilen": 1e-05,
+     "dogrulama_skorlari": {
+      "0.001": 0.3333333333333333,
+      "0.0001": 0.44142810065697674,
+      "1e-05": 0.5821613624730934
+     }
+    },
+    {
+     "test_gunu": "20240117",
+     "dogrulama_gunu": "20240118",
+     "secilen": 1e-05,
+     "dogrulama_skorlari": {
+      "0.001": 0.3333333333333333,
+      "0.0001": 0.5937127952714499,
+      "1e-05": 0.6095110886743372
+     }
+    },
+    {
+     "test_gunu": "20240118",
+     "dogrulama_gunu": "20231228",
+     "secilen": 1e-05,
+     "dogrulama_skorlari": {
+      "0.001": 0.0,
+      "0.0001": 0.8372744788929761,
+      "1e-05": 0.8427920826764758
+     }
+    },
+    {
+     "test_gunu": "20240124",
+     "dogrulama_gunu": "20240118",
+     "secilen": 1e-05,
+     "dogrulama_skorlari": {
+      "0.001": 0.3333333333333333,
+      "0.0001": 0.4099451000189311,
+      "1e-05": 0.5283166109253066
+     }
+    }
+   ]
+  }
+ },
+ "rapor": {
+  "tablo": "| Model | Grup | Macro-F1 | Doğruluk | 10 kare oy F1 | Cracking | Layer_shifting | Off_platform | Stringing | Warping |\n| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |\n| ADALINE (LMS)* | Klasik YSA | **0,794** | %77,4 | 0,817 | 0,61 | 0,58 | 0,96 | 0,99 | 0,84 |\n| SVM, doğrusal | YSA dışı | 0,765 | %72,4 | 0,802 | 0,53 | 0,59 | 0,96 | 0,96 | 0,78 |\n| Lojistik regresyon (ana model) | YSA dışı | 0,765 | %72,9 | 0,814 | 0,52 | 0,55 | 0,96 | 0,96 | 0,83 |\n| MLP (1 gizli katman, 256 nöron, geri yayılım) | Klasik YSA | 0,719 | %68,1 | 0,748 | 0,48 | 0,48 | 0,90 | 0,98 | 0,75 |\n| SVM, RBF çekirdek | YSA dışı | 0,702 | %66,3 | 0,731 | 0,41 | 0,47 | 0,90 | 0,94 | 0,79 |\n| RBF ağı (60 merkez) | Klasik YSA | 0,690 | %63,2 | 0,700 | 0,50 | 0,34 | 0,95 | 0,94 | 0,72 |\n| Perceptron | Klasik YSA | 0,665 | %66,8 | 0,682 | 0,51 | 0,42 | 0,71 | 0,97 | 0,72 |\n| Random Forest | YSA dışı | 0,656 | %59,6 | 0,671 | 0,32 | 0,40 | 0,94 | 0,95 | 0,67 |\n| Gauss Naive Bayes | YSA dışı | 0,629 | %57,9 | 0,639 | 0,37 | 0,31 | 0,91 | 0,92 | 0,64 |\n| LVQ1 (sınıf başına 6 prototip) | Klasik YSA | 0,625 | %58,3 | 0,636 | 0,42 | 0,12 | 0,92 | 0,96 | 0,70 |\n| PNN (olasılıksal sinir ağı) | Klasik YSA | 0,617 | %62,9 | 0,601 | 0,56 | 0,06 | 0,84 | 0,93 | 0,69 |\n| k-en yakın komşu (k=15) | YSA dışı | 0,609 | %54,7 | 0,623 | 0,39 | 0,10 | 0,97 | 0,93 | 0,66 |\n| Kohonen SOM (12×12, denetimsiz) | Klasik YSA | 0,596 | %56,1 | 0,625 | 0,44 | 0,05 | 0,94 | 0,93 | 0,63 |\n| Hopfield (ilişkisel bellek) | Klasik YSA | 0,337 | %33,5 | 0,372 | 0,21 | 0,48 | 0,37 | 0,29 | 0,33 |",
+  "piksel_tablosu": "| Model | Grup | Macro-F1 | Doğruluk | 10 kare oy F1 |\n| :--- | :--- | ---: | ---: | ---: |\n| Random Forest | YSA dışı | **0,389** | %46,2 | 0,415 |\n| Lojistik regresyon | YSA dışı | 0,365 | %43,0 | 0,374 |\n| SVM, RBF çekirdek | YSA dışı | 0,344 | %40,4 | 0,352 |\n| LVQ1 (sınıf başına 6 prototip) | Klasik YSA | 0,340 | %38,9 | 0,361 |\n| MLP (1 gizli katman, 256 nöron, geri yayılım) | Klasik YSA | 0,338 | %40,1 | 0,355 |",
+  "adaline_notu": "\\* ADALINE öğrenme oranı her katlamada {1e-3, 1e-4, 1e-5} ızgarasından, eğitim günleri içinden ayrılan bir doğrulama günündeki (en çok sınıf içeren eğitim günü) dengeli doğruluğa göre seçildi; test gününe bakılmadı. Seçilen değerler: 1e-5 (8 katlama); gün bazlı macro-F1 **0,794**. Karşılaştırma için, seçim yapılmadan tüm katlamalarda sabit öğrenme oranıyla: 1e-3 → 0,206 (ıraksadı), 1e-4 → 0,568, 1e-5 → 0,794. Aynı kayıp fonksiyonunun kapalı çözümü (ridge en küçük kareler, α = 1, önceden sabit): 0,713.",
+  "macro_f1_lojistik": "0,765",
+  "macro_f1_adaline": "0,794",
+  "ozellik_araligi": "0,34–0,79",
+  "piksel_araligi": "0,34–0,39"
+ }
+}

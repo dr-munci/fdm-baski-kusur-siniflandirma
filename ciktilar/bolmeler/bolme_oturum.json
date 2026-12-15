@@ -1,0 +1,114 @@
+{
+ "ad": "oturum",
+ "birim": "oturum",
+ "tohum": 42,
+ "oranlar": [
+  0.7,
+  0.15,
+  0.15
+ ],
+ "ozet": {
+  "egitim": {
+   "kare": {
+    "Cracking": 329,
+    "Layer_shifting": 244,
+    "Off_platform": 66,
+    "Stringing": 311,
+    "Warping": 372,
+    "toplam": 1322
+   },
+   "oturum": {
+    "Cracking": 4,
+    "Layer_shifting": 3,
+    "Off_platform": 1,
+    "Stringing": 6,
+    "Warping": 8,
+    "toplam": 22
+   }
+  },
+  "dogrulama": {
+   "kare": {
+    "Cracking": 71,
+    "Layer_shifting": 62,
+    "Off_platform": 3,
+    "Stringing": 60,
+    "Warping": 80,
+    "toplam": 276
+   },
+   "oturum": {
+    "Cracking": 2,
+    "Layer_shifting": 1,
+    "Off_platform": 1,
+    "Stringing": 1,
+    "Warping": 3,
+    "toplam": 8
+   }
+  },
+  "test": {
+   "kare": {
+    "Cracking": 69,
+    "Layer_shifting": 53,
+    "Off_platform": 22,
+    "Stringing": 71,
+    "Warping": 82,
+    "toplam": 297
+   },
+   "oturum": {
+    "Cracking": 2,
+    "Layer_shifting": 1,
+    "Off_platform": 1,
+    "Stringing": 2,
+    "Warping": 4,
+    "toplam": 10
+   }
+  }
+ },
+ "parcalar": {
+  "egitim": [
+   "Cracking_01",
+   "Cracking_02",
+   "Cracking_05",
+   "Cracking_06",
+   "Layer_shifting_01",
+   "Layer_shifting_02",
+   "Layer_shifting_04",
+   "Off_platform_03",
+   "Stringing_02",
+   "Stringing_03",
+   "Stringing_04",
+   "Stringing_05",
+   "Stringing_07",
+   "Stringing_09",
+   "Warping_03",
+   "Warping_04",
+   "Warping_05",
+   "Warping_07",
+   "Warping_09",
+   "Warping_10",
+   "Warping_12",
+   "Warping_15"
+  ],
+  "dogrulama": [
+   "Cracking_04",
+   "Cracking_08",
+   "Layer_shifting_05",
+   "Off_platform_02",
+   "Stringing_08",
+   "Warping_02",
+   "Warping_06",
+   "Warping_08"
+  ],
+  "test": [
+   "Cracking_03",
+   "Cracking_07",
+   "Layer_shifting_03",
+   "Off_platform_01",
+   "Stringing_01",
+   "Stringing_06",
+   "Warping_01",
+   "Warping_11",
+   "Warping_13",
+   "Warping_14"
+  ]
+ }
+}

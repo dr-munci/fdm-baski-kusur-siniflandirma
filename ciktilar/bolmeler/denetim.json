@@ -1,0 +1,140 @@
+{
+ "veri_klasoru": "FDM-3D-Printing-Defect-Dataset/data",
+ "tam_cozuldu": true,
+ "dosya_sayisi": 1912,
+ "veri_karti_toplam": 1912,
+ "veri_karti_sinif_toplami": 1867,
+ "siniflar": [
+  {
+   "sinif": "Cracking",
+   "dosya_sayisi": 472,
+   "veri_karti": 427,
+   "fark": 45
+  },
+  {
+   "sinif": "Layer_shifting",
+   "dosya_sayisi": 364,
+   "veri_karti": 364,
+   "fark": 0
+  },
+  {
+   "sinif": "Off_platform",
+   "dosya_sayisi": 91,
+   "veri_karti": 91,
+   "fark": 0
+  },
+  {
+   "sinif": "Stringing",
+   "dosya_sayisi": 447,
+   "veri_karti": 447,
+   "fark": 0
+  },
+  {
+   "sinif": "Warping",
+   "dosya_sayisi": 538,
+   "veri_karti": 538,
+   "fark": 0
+  }
+ ],
+ "gorsel_olmayan_dosyalar": [],
+ "bozuk_goruntuler": [],
+ "yinelenen_grup_sayisi": 17,
+ "yinelenenler": [
+  [
+   "Cracking/Image_20231128201037000_aug.jpg",
+   "Cracking/Image_20231128201037000_original.jpg"
+  ],
+  [
+   "Cracking/Image_20231130103801735_aug.jpg",
+   "Cracking/Image_20231130103801735_original.jpg"
+  ],
+  [
+   "Cracking/Image_20231130114001723_aug.jpg",
+   "Cracking/Image_20231130114001723_original.jpg"
+  ],
+  [
+   "Layer_shifting/Image_20231128160036961_aug.jpg",
+   "Layer_shifting/Image_20231128160036961_original.jpg"
+  ],
+  [
+   "Layer_shifting/Image_20231128165306962_aug.jpg",
+   "Layer_shifting/Image_20231128165306962_original.jpg"
+  ],
+  [
+   "Layer_shifting/Image_20231128170807016_aug.jpg",
+   "Layer_shifting/Image_20231128170807016_original.jpg"
+  ],
+  [
+   "Layer_shifting/Image_20231128171806982_aug.jpg",
+   "Layer_shifting/Image_20231128171806982_original.jpg"
+  ],
+  [
+   "Layer_shifting/Image_20231128181036980_aug.jpg",
+   "Layer_shifting/Image_20231128181036980_original.jpg"
+  ],
+  [
+   "Stringing/Image_20240103121946641_aug.jpg",
+   "Stringing/Image_20240103121946641_original.jpg"
+  ],
+  [
+   "Stringing/Image_20240103123446678_aug.jpg",
+   "Stringing/Image_20240103123446678_original.jpg"
+  ],
+  [
+   "Stringing/Image_20240103134416626_aug.jpg",
+   "Stringing/Image_20240103134416626_original.jpg"
+  ],
+  [
+   "Stringing/Image_20240103134916647_aug.jpg",
+   "Stringing/Image_20240103134916647_original.jpg"
+  ],
+  [
+   "Stringing/Image_20240103135916664_aug.jpg",
+   "Stringing/Image_20240103135916664_original.jpg"
+  ],
+  [
+   "Warping/Image_20240102150850090_aug.jpg",
+   "Warping/Image_20240102150850090_original.jpg"
+  ],
+  [
+   "Warping/Image_20240102161320087_aug.jpg",
+   "Warping/Image_20240102161320087_original.jpg"
+  ],
+  [
+   "Warping/Image_20240102182020103_aug.jpg",
+   "Warping/Image_20240102182020103_original.jpg"
+  ],
+  [
+   "Warping/Image_20240103114339643_aug.jpg",
+   "Warping/Image_20240103114339643_original.jpg"
+  ]
+ ],
+ "ayiklanan_dosyalar": [
+  "Cracking/Image_20231128201037000_aug.jpg",
+  "Cracking/Image_20231130103801735_aug.jpg",
+  "Cracking/Image_20231130114001723_aug.jpg",
+  "Layer_shifting/Image_20231128160036961_aug.jpg",
+  "Layer_shifting/Image_20231128165306962_aug.jpg",
+  "Layer_shifting/Image_20231128170807016_aug.jpg",
+  "Layer_shifting/Image_20231128171806982_aug.jpg",
+  "Layer_shifting/Image_20231128181036980_aug.jpg",
+  "Stringing/Image_20240103121946641_aug.jpg",
+  "Stringing/Image_20240103123446678_aug.jpg",
+  "Stringing/Image_20240103134416626_aug.jpg",
+  "Stringing/Image_20240103134916647_aug.jpg",
+  "Stringing/Image_20240103135916664_aug.jpg",
+  "Warping/Image_20240102150850090_aug.jpg",
+  "Warping/Image_20240102161320087_aug.jpg",
+  "Warping/Image_20240102182020103_aug.jpg",
+  "Warping/Image_20240103114339643_aug.jpg"
+ ],
+ "kullanilabilir_kare": 1895,
+ "genislik": [
+  3072,
+  3072
+ ],
+ "yukseklik": [
+  2048,
+  2048
+ ]
+}

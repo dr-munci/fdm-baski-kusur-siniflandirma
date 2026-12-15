@@ -1,0 +1,1297 @@
+{
+ "asama": "a01_veri_denetimi",
+ "tarih": "2026-12-14T20:59:47",
+ "sure_sn": 46.8,
+ "hizli": false,
+ "ayar": {
+  "tohum": 42,
+  "oturum_bosluk_dk": 10,
+  "oranlar": [
+   0.7,
+   0.15,
+   0.15
+  ],
+  "katlama_sayisi": 3,
+  "goruntuler_tam_cozuldu": true
+ },
+ "sonuc": {
+  "denetim": {
+   "dosya_sayisi": 1912,
+   "veri_karti_toplam": 1912,
+   "veri_karti_sinif_toplami": 1867,
+   "siniflar": [
+    {
+     "sinif": "Cracking",
+     "dosya_sayisi": 472,
+     "veri_karti": 427,
+     "fark": 45
+    },
+    {
+     "sinif": "Layer_shifting",
+     "dosya_sayisi": 364,
+     "veri_karti": 364,
+     "fark": 0
+    },
+    {
+     "sinif": "Off_platform",
+     "dosya_sayisi": 91,
+     "veri_karti": 91,
+     "fark": 0
+    },
+    {
+     "sinif": "Stringing",
+     "dosya_sayisi": 447,
+     "veri_karti": 447,
+     "fark": 0
+    },
+    {
+     "sinif": "Warping",
+     "dosya_sayisi": 538,
+     "veri_karti": 538,
+     "fark": 0
+    }
+   ],
+   "gorsel_olmayan_dosyalar": [],
+   "bozuk_goruntuler": [],
+   "yinelenen_grup_sayisi": 17,
+   "ayiklanan_dosyalar": [
+    "Cracking/Image_20231128201037000_aug.jpg",
+    "Cracking/Image_20231130103801735_aug.jpg",
+    "Cracking/Image_20231130114001723_aug.jpg",
+    "Layer_shifting/Image_20231128160036961_aug.jpg",
+    "Layer_shifting/Image_20231128165306962_aug.jpg",
+    "Layer_shifting/Image_20231128170807016_aug.jpg",
+    "Layer_shifting/Image_20231128171806982_aug.jpg",
+    "Layer_shifting/Image_20231128181036980_aug.jpg",
+    "Stringing/Image_20240103121946641_aug.jpg",
+    "Stringing/Image_20240103123446678_aug.jpg",
+    "Stringing/Image_20240103134416626_aug.jpg",
+    "Stringing/Image_20240103134916647_aug.jpg",
+    "Stringing/Image_20240103135916664_aug.jpg",
+    "Warping/Image_20240102150850090_aug.jpg",
+    "Warping/Image_20240102161320087_aug.jpg",
+    "Warping/Image_20240102182020103_aug.jpg",
+    "Warping/Image_20240103114339643_aug.jpg"
+   ],
+   "kullanilabilir_kare": 1895,
+   "genislik": [
+    3072,
+    3072
+   ],
+   "yukseklik": [
+    2048,
+    2048
+   ]
+  },
+  "siniflar": {
+   "Cracking": {
+    "dosya": 472,
+    "kullanilabilir": 469,
+    "oturum": 8,
+    "gun": 4
+   },
+   "Layer_shifting": {
+    "dosya": 364,
+    "kullanilabilir": 359,
+    "oturum": 5,
+    "gun": 2
+   },
+   "Off_platform": {
+    "dosya": 91,
+    "kullanilabilir": 91,
+    "oturum": 3,
+    "gun": 2
+   },
+   "Stringing": {
+    "dosya": 447,
+    "kullanilabilir": 442,
+    "oturum": 9,
+    "gun": 4
+   },
+   "Warping": {
+    "dosya": 538,
+    "kullanilabilir": 534,
+    "oturum": 15,
+    "gun": 4
+   }
+  },
+  "oturumlar": [
+   {
+    "oturum": "Cracking_01",
+    "sinif": "Cracking",
+    "gun": "20231128",
+    "kare": 90,
+    "baslangic": "2023-11-28T19:53:36.980000",
+    "sure_dk": 37.0
+   },
+   {
+    "oturum": "Cracking_02",
+    "sinif": "Cracking",
+    "gun": "20231130",
+    "kare": 100,
+    "baslangic": "2023-11-30T10:13:01.723000",
+    "sure_dk": 42.0
+   },
+   {
+    "oturum": "Cracking_03",
+    "sinif": "Cracking",
+    "gun": "20231130",
+    "kare": 67,
+    "baslangic": "2023-11-30T11:19:01.702000",
+    "sure_dk": 28.5
+   },
+   {
+    "oturum": "Cracking_04",
+    "sinif": "Cracking",
+    "gun": "20240118",
+    "kare": 21,
+    "baslangic": "2024-01-18T16:43:55.147000",
+    "sure_dk": 10.0
+   },
+   {
+    "oturum": "Cracking_05",
+    "sinif": "Cracking",
+    "gun": "20240118",
+    "kare": 85,
+    "baslangic": "2024-01-18T17:37:55.200000",
+    "sure_dk": 42.0
+   },
+   {
+    "oturum": "Cracking_06",
+    "sinif": "Cracking",
+    "gun": "20240124",
+    "kare": 54,
+    "baslangic": "2024-01-24T14:32:58.923000",
+    "sure_dk": 26.5
+   },
+   {
+    "oturum": "Cracking_07",
+    "sinif": "Cracking",
+    "gun": "20240124",
+    "kare": 2,
+    "baslangic": "2024-01-24T15:28:58.932000",
+    "sure_dk": 0.5
+   },
+   {
+    "oturum": "Cracking_08",
+    "sinif": "Cracking",
+    "gun": "20240124",
+    "kare": 50,
+    "baslangic": "2024-01-24T15:50:58.966000",
+    "sure_dk": 24.5
+   },
+   {
+    "oturum": "Layer_shifting_01",
+    "sinif": "Layer_shifting",
+    "gun": "20231128",
+    "kare": 76,
+    "baslangic": "2023-11-28T15:55:37.009000",
+    "sure_dk": 32.0
+   },
+   {
+    "oturum": "Layer_shifting_02",
+    "sinif": "Layer_shifting",
+    "gun": "20231128",
+    "kare": 92,
+    "baslangic": "2023-11-28T16:49:36.977000",
+    "sure_dk": 39.0
+   },
+   {
+    "oturum": "Layer_shifting_03",
+    "sinif": "Layer_shifting",
+    "gun": "20231128",
+    "kare": 53,
+    "baslangic": "2023-11-28T17:55:36.993000",
+    "sure_dk": 23.0
+   },
+   {
+    "oturum": "Layer_shifting_04",
+    "sinif": "Layer_shifting",
+    "gun": "20240118",
+    "kare": 76,
+    "baslangic": "2024-01-18T14:41:55.178000",
+    "sure_dk": 37.5
+   },
+   {
+    "oturum": "Layer_shifting_05",
+    "sinif": "Layer_shifting",
+    "gun": "20240118",
+    "kare": 62,
+    "baslangic": "2024-01-18T15:47:55.176000",
+    "sure_dk": 30.5
+   },
+   {
+    "oturum": "Off_platform_01",
+    "sinif": "Off_platform",
+    "gun": "20231228",
+    "kare": 22,
+    "baslangic": "2023-12-28T11:28:02.894000",
+    "sure_dk": 10.5
+   },
+   {
+    "oturum": "Off_platform_02",
+    "sinif": "Off_platform",
+    "gun": "20240102",
+    "kare": 3,
+    "baslangic": "2024-01-02T14:40:20.143000",
+    "sure_dk": 1.0
+   },
+   {
+    "oturum": "Off_platform_03",
+    "sinif": "Off_platform",
+    "gun": "20240102",
+    "kare": 66,
+    "baslangic": "2024-01-02T17:16:20.104000",
+    "sure_dk": 32.5
+   },
+   {
+    "oturum": "Stringing_01",
+    "sinif": "Stringing",
+    "gun": "20231228",
+    "kare": 24,
+    "baslangic": "2023-12-28T20:43:19.982000",
+    "sure_dk": 11.5
+   },
+   {
+    "oturum": "Stringing_02",
+    "sinif": "Stringing",
+    "gun": "20240103",
+    "kare": 54,
+    "baslangic": "2024-01-03T12:14:46.622000",
+    "sure_dk": 23.5
+   },
+   {
+    "oturum": "Stringing_03",
+    "sinif": "Stringing",
+    "gun": "20240103",
+    "kare": 51,
+    "baslangic": "2024-01-03T13:39:16.675000",
+    "sure_dk": 21.5
+   },
+   {
+    "oturum": "Stringing_04",
+    "sinif": "Stringing",
+    "gun": "20240103",
+    "kare": 42,
+    "baslangic": "2024-01-03T14:24:46.640000",
+    "sure_dk": 17.5
+   },
+   {
+    "oturum": "Stringing_05",
+    "sinif": "Stringing",
+    "gun": "20240103",
+    "kare": 37,
+    "baslangic": "2024-01-03T17:41:23.177000",
+    "sure_dk": 16.0
+   },
+   {
+    "oturum": "Stringing_06",
+    "sinif": "Stringing",
+    "gun": "20240118",
+    "kare": 47,
+    "baslangic": "2024-01-18T11:23:55.139000",
+    "sure_dk": 23.0
+   },
+   {
+    "oturum": "Stringing_07",
+    "sinif": "Stringing",
+    "gun": "20240118",
+    "kare": 88,
+    "baslangic": "2024-01-18T12:15:55.170000",
+    "sure_dk": 43.5
+   },
+   {
+    "oturum": "Stringing_08",
+    "sinif": "Stringing",
+    "gun": "20240118",
+    "kare": 60,
+    "baslangic": "2024-01-18T13:19:55.140000",
+    "sure_dk": 29.5
+   },
+   {
+    "oturum": "Stringing_09",
+    "sinif": "Stringing",
+    "gun": "20240124",
+    "kare": 39,
+    "baslangic": "2024-01-24T20:03:56.871000",
+    "sure_dk": 19.0
+   },
+   {
+    "oturum": "Warping_01",
+    "sinif": "Warping",
+    "gun": "20231228",
+    "kare": 3,
+    "baslangic": "2023-12-28T11:25:32.914000",
+    "sure_dk": 0.0
+   },
+   {
+    "oturum": "Warping_02",
+    "sinif": "Warping",
+    "gun": "20231228",
+    "kare": 9,
+    "baslangic": "2023-12-28T11:52:02.886000",
+    "sure_dk": 4.0
+   },
+   {
+    "oturum": "Warping_03",
+    "sinif": "Warping",
+    "gun": "20231228",
+    "kare": 76,
+    "baslangic": "2023-12-28T14:33:27.496000",
+    "sure_dk": 33.5
+   },
+   {
+    "oturum": "Warping_04",
+    "sinif": "Warping",
+    "gun": "20231228",
+    "kare": 85,
+    "baslangic": "2023-12-28T15:41:27.450000",
+    "sure_dk": 37.0
+   },
+   {
+    "oturum": "Warping_05",
+    "sinif": "Warping",
+    "gun": "20240102",
+    "kare": 23,
+    "baslangic": "2024-01-02T14:29:50.103000",
+    "sure_dk": 10.0
+   },
+   {
+    "oturum": "Warping_06",
+    "sinif": "Warping",
+    "gun": "20240102",
+    "kare": 57,
+    "baslangic": "2024-01-02T15:08:50.090000",
+    "sure_dk": 24.0
+   },
+   {
+    "oturum": "Warping_07",
+    "sinif": "Warping",
+    "gun": "20240102",
+    "kare": 73,
+    "baslangic": "2024-01-02T15:55:50.123000",
+    "sure_dk": 31.5
+   },
+   {
+    "oturum": "Warping_08",
+    "sinif": "Warping",
+    "gun": "20240102",
+    "kare": 14,
+    "baslangic": "2024-01-02T17:09:50.136000",
+    "sure_dk": 5.5
+   },
+   {
+    "oturum": "Warping_09",
+    "sinif": "Warping",
+    "gun": "20240102",
+    "kare": 42,
+    "baslangic": "2024-01-02T18:17:50.123000",
+    "sure_dk": 18.0
+   },
+   {
+    "oturum": "Warping_10",
+    "sinif": "Warping",
+    "gun": "20240103",
+    "kare": 36,
+    "baslangic": "2024-01-03T11:31:09.635000",
+    "sure_dk": 22.0
+   },
+   {
+    "oturum": "Warping_11",
+    "sinif": "Warping",
+    "gun": "20240117",
+    "kare": 38,
+    "baslangic": "2024-01-17T11:45:49.997000",
+    "sure_dk": 18.5
+   },
+   {
+    "oturum": "Warping_12",
+    "sinif": "Warping",
+    "gun": "20240117",
+    "kare": 21,
+    "baslangic": "2024-01-17T12:21:49.991000",
+    "sure_dk": 10.0
+   },
+   {
+    "oturum": "Warping_13",
+    "sinif": "Warping",
+    "gun": "20240117",
+    "kare": 18,
+    "baslangic": "2024-01-17T13:27:19.529000",
+    "sure_dk": 8.5
+   },
+   {
+    "oturum": "Warping_14",
+    "sinif": "Warping",
+    "gun": "20240117",
+    "kare": 23,
+    "baslangic": "2024-01-17T14:21:19.524000",
+    "sure_dk": 11.0
+   },
+   {
+    "oturum": "Warping_15",
+    "sinif": "Warping",
+    "gun": "20240117",
+    "kare": 16,
+    "baslangic": "2024-01-17T14:49:19.520000",
+    "sure_dk": 7.5
+   }
+  ],
+  "gunler": [
+   "20231128",
+   "20231130",
+   "20231228",
+   "20240102",
+   "20240103",
+   "20240117",
+   "20240118",
+   "20240124"
+  ],
+  "gun_sinif": [
+   [
+    90,
+    221,
+    0,
+    0,
+    0
+   ],
+   [
+    167,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    22,
+    24,
+    173
+   ],
+   [
+    0,
+    0,
+    69,
+    0,
+    209
+   ],
+   [
+    0,
+    0,
+    0,
+    184,
+    36
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    116
+   ],
+   [
+    106,
+    138,
+    0,
+    195,
+    0
+   ],
+   [
+    106,
+    0,
+    0,
+    39,
+    0
+   ]
+  ],
+  "gun_oturum": [
+   4,
+   2,
+   6,
+   7,
+   5,
+   5,
+   7,
+   4
+  ],
+  "bolme_oturum": {
+   "egitim": {
+    "kare": {
+     "Cracking": 329,
+     "Layer_shifting": 244,
+     "Off_platform": 66,
+     "Stringing": 311,
+     "Warping": 372,
+     "toplam": 1322
+    },
+    "oturum": {
+     "Cracking": 4,
+     "Layer_shifting": 3,
+     "Off_platform": 1,
+     "Stringing": 6,
+     "Warping": 8,
+     "toplam": 22
+    }
+   },
+   "dogrulama": {
+    "kare": {
+     "Cracking": 71,
+     "Layer_shifting": 62,
+     "Off_platform": 3,
+     "Stringing": 60,
+     "Warping": 80,
+     "toplam": 276
+    },
+    "oturum": {
+     "Cracking": 2,
+     "Layer_shifting": 1,
+     "Off_platform": 1,
+     "Stringing": 1,
+     "Warping": 3,
+     "toplam": 8
+    }
+   },
+   "test": {
+    "kare": {
+     "Cracking": 69,
+     "Layer_shifting": 53,
+     "Off_platform": 22,
+     "Stringing": 71,
+     "Warping": 82,
+     "toplam": 297
+    },
+    "oturum": {
+     "Cracking": 2,
+     "Layer_shifting": 1,
+     "Off_platform": 1,
+     "Stringing": 2,
+     "Warping": 4,
+     "toplam": 10
+    }
+   }
+  },
+  "bolme_rastgele": {
+   "egitim": {
+    "kare": {
+     "Cracking": 328,
+     "Layer_shifting": 251,
+     "Off_platform": 64,
+     "Stringing": 309,
+     "Warping": 374,
+     "toplam": 1326
+    },
+    "oturum": {
+     "Cracking": 8,
+     "Layer_shifting": 5,
+     "Off_platform": 3,
+     "Stringing": 9,
+     "Warping": 15,
+     "toplam": 40
+    }
+   },
+   "dogrulama": {
+    "kare": {
+     "Cracking": 70,
+     "Layer_shifting": 54,
+     "Off_platform": 14,
+     "Stringing": 66,
+     "Warping": 80,
+     "toplam": 284
+    },
+    "oturum": {
+     "Cracking": 7,
+     "Layer_shifting": 5,
+     "Off_platform": 2,
+     "Stringing": 9,
+     "Warping": 15,
+     "toplam": 38
+    }
+   },
+   "test": {
+    "kare": {
+     "Cracking": 71,
+     "Layer_shifting": 54,
+     "Off_platform": 13,
+     "Stringing": 67,
+     "Warping": 80,
+     "toplam": 285
+    },
+    "oturum": {
+     "Cracking": 7,
+     "Layer_shifting": 5,
+     "Off_platform": 2,
+     "Stringing": 9,
+     "Warping": 13,
+     "toplam": 36
+    }
+   }
+  },
+  "katlamalar_oturum": [
+   {
+    "katlama": 1,
+    "egitim": {
+     "kare": {
+      "Cracking": 263,
+      "Layer_shifting": 168,
+      "Off_platform": 66,
+      "Stringing": 244,
+      "Warping": 293,
+      "toplam": 1034
+     },
+     "oturum": {
+      "Cracking": 4,
+      "Layer_shifting": 2,
+      "Off_platform": 1,
+      "Stringing": 4,
+      "Warping": 7,
+      "toplam": 18
+     }
+    },
+    "dogrulama": {
+     "kare": {
+      "Cracking": 50,
+      "Layer_shifting": 62,
+      "Off_platform": 3,
+      "Stringing": 51,
+      "Warping": 63,
+      "toplam": 229
+     },
+     "oturum": {
+      "Cracking": 1,
+      "Layer_shifting": 1,
+      "Off_platform": 1,
+      "Stringing": 1,
+      "Warping": 3,
+      "toplam": 7
+     }
+    },
+    "test": {
+     "kare": {
+      "Cracking": 156,
+      "Layer_shifting": 129,
+      "Off_platform": 22,
+      "Stringing": 147,
+      "Warping": 178,
+      "toplam": 632
+     },
+     "oturum": {
+      "Cracking": 3,
+      "Layer_shifting": 2,
+      "Off_platform": 1,
+      "Stringing": 4,
+      "Warping": 5,
+      "toplam": 15
+     }
+    }
+   },
+   {
+    "katlama": 2,
+    "egitim": {
+     "kare": {
+      "Cracking": 257,
+      "Layer_shifting": 214,
+      "Off_platform": 66,
+      "Stringing": 248,
+      "Warping": 293,
+      "toplam": 1078
+     },
+     "oturum": {
+      "Cracking": 3,
+      "Layer_shifting": 3,
+      "Off_platform": 1,
+      "Stringing": 5,
+      "Warping": 8,
+      "toplam": 20
+     }
+    },
+    "dogrulama": {
+     "kare": {
+      "Cracking": 56,
+      "Layer_shifting": 53,
+      "Off_platform": 22,
+      "Stringing": 47,
+      "Warping": 63,
+      "toplam": 241
+     },
+     "oturum": {
+      "Cracking": 2,
+      "Layer_shifting": 1,
+      "Off_platform": 1,
+      "Stringing": 1,
+      "Warping": 2,
+      "toplam": 7
+     }
+    },
+    "test": {
+     "kare": {
+      "Cracking": 156,
+      "Layer_shifting": 92,
+      "Off_platform": 3,
+      "Stringing": 147,
+      "Warping": 178,
+      "toplam": 576
+     },
+     "oturum": {
+      "Cracking": 3,
+      "Layer_shifting": 1,
+      "Off_platform": 1,
+      "Stringing": 3,
+      "Warping": 5,
+      "toplam": 13
+     }
+    }
+   },
+   {
+    "katlama": 3,
+    "egitim": {
+     "kare": {
+      "Cracking": 256,
+      "Layer_shifting": 168,
+      "Off_platform": 22,
+      "Stringing": 243,
+      "Warping": 293,
+      "toplam": 982
+     },
+     "oturum": {
+      "Cracking": 4,
+      "Layer_shifting": 2,
+      "Off_platform": 1,
+      "Stringing": 6,
+      "Warping": 8,
+      "toplam": 21
+     }
+    },
+    "dogrulama": {
+     "kare": {
+      "Cracking": 56,
+      "Layer_shifting": 53,
+      "Off_platform": 3,
+      "Stringing": 51,
+      "Warping": 63,
+      "toplam": 226
+     },
+     "oturum": {
+      "Cracking": 2,
+      "Layer_shifting": 1,
+      "Off_platform": 1,
+      "Stringing": 1,
+      "Warping": 2,
+      "toplam": 7
+     }
+    },
+    "test": {
+     "kare": {
+      "Cracking": 157,
+      "Layer_shifting": 138,
+      "Off_platform": 66,
+      "Stringing": 148,
+      "Warping": 178,
+      "toplam": 687
+     },
+     "oturum": {
+      "Cracking": 2,
+      "Layer_shifting": 2,
+      "Off_platform": 1,
+      "Stringing": 2,
+      "Warping": 5,
+      "toplam": 12
+     }
+    }
+   }
+  ],
+  "katlamalar_gun": [
+   {
+    "katlama": 1,
+    "gun": "20231128",
+    "egitim": {
+     "kare": {
+      "Cracking": 312,
+      "Layer_shifting": 76,
+      "Off_platform": 69,
+      "Stringing": 364,
+      "Warping": 440,
+      "toplam": 1261
+     },
+     "oturum": {
+      "Cracking": 6,
+      "Layer_shifting": 1,
+      "Off_platform": 2,
+      "Stringing": 7,
+      "Warping": 13,
+      "toplam": 29
+     }
+    },
+    "dogrulama": {
+     "kare": {
+      "Cracking": 67,
+      "Layer_shifting": 62,
+      "Off_platform": 22,
+      "Stringing": 78,
+      "Warping": 94,
+      "toplam": 323
+     },
+     "oturum": {
+      "Cracking": 1,
+      "Layer_shifting": 1,
+      "Off_platform": 1,
+      "Stringing": 2,
+      "Warping": 2,
+      "toplam": 7
+     }
+    },
+    "test": {
+     "kare": {
+      "Cracking": 90,
+      "Layer_shifting": 221,
+      "Off_platform": 0,
+      "Stringing": 0,
+      "Warping": 0,
+      "toplam": 311
+     },
+     "oturum": {
+      "Cracking": 1,
+      "Layer_shifting": 3,
+      "Off_platform": 0,
+      "Stringing": 0,
+      "Warping": 0,
+      "toplam": 4
+     }
+    }
+   },
+   {
+    "katlama": 2,
+    "gun": "20231130",
+    "egitim": {
+     "kare": {
+      "Cracking": 248,
+      "Layer_shifting": 297,
+      "Off_platform": 69,
+      "Stringing": 364,
+      "Warping": 440,
+      "toplam": 1418
+     },
+     "oturum": {
+      "Cracking": 5,
+      "Layer_shifting": 4,
+      "Off_platform": 2,
+      "Stringing": 7,
+      "Warping": 13,
+      "toplam": 31
+     }
+    },
+    "dogrulama": {
+     "kare": {
+      "Cracking": 54,
+      "Layer_shifting": 62,
+      "Off_platform": 22,
+      "Stringing": 78,
+      "Warping": 94,
+      "toplam": 310
+     },
+     "oturum": {
+      "Cracking": 1,
+      "Layer_shifting": 1,
+      "Off_platform": 1,
+      "Stringing": 2,
+      "Warping": 2,
+      "toplam": 7
+     }
+    },
+    "test": {
+     "kare": {
+      "Cracking": 167,
+      "Layer_shifting": 0,
+      "Off_platform": 0,
+      "Stringing": 0,
+      "Warping": 0,
+      "toplam": 167
+     },
+     "oturum": {
+      "Cracking": 2,
+      "Layer_shifting": 0,
+      "Off_platform": 0,
+      "Stringing": 0,
+      "Warping": 0,
+      "toplam": 2
+     }
+    }
+   },
+   {
+    "katlama": 3,
+    "gun": "20231228",
+    "egitim": {
+     "kare": {
+      "Cracking": 384,
+      "Layer_shifting": 297,
+      "Off_platform": 66,
+      "Stringing": 342,
+      "Warping": 297,
+      "toplam": 1386
+     },
+     "oturum": {
+      "Cracking": 7,
+      "Layer_shifting": 4,
+      "Off_platform": 1,
+      "Stringing": 6,
+      "Warping": 8,
+      "toplam": 26
+     }
+    },
+    "dogrulama": {
+     "kare": {
+      "Cracking": 85,
+      "Layer_shifting": 62,
+      "Off_platform": 3,
+      "Stringing": 76,
+      "Warping": 64,
+      "toplam": 290
+     },
+     "oturum": {
+      "Cracking": 1,
+      "Layer_shifting": 1,
+      "Off_platform": 1,
+      "Stringing": 2,
+      "Warping": 3,
+      "toplam": 8
+     }
+    },
+    "test": {
+     "kare": {
+      "Cracking": 0,
+      "Layer_shifting": 0,
+      "Off_platform": 22,
+      "Stringing": 24,
+      "Warping": 173,
+      "toplam": 219
+     },
+     "oturum": {
+      "Cracking": 0,
+      "Layer_shifting": 0,
+      "Off_platform": 1,
+      "Stringing": 1,
+      "Warping": 4,
+      "toplam": 6
+     }
+    }
+   },
+   {
+    "katlama": 4,
+    "gun": "20240102",
+    "egitim": {
+     "kare": {
+      "Cracking": 384,
+      "Layer_shifting": 297,
+      "Off_platform": 22,
+      "Stringing": 364,
+      "Warping": 268,
+      "toplam": 1335
+     },
+     "oturum": {
+      "Cracking": 7,
+      "Layer_shifting": 4,
+      "Off_platform": 1,
+      "Stringing": 7,
+      "Warping": 7,
+      "toplam": 26
+     }
+    },
+    "dogrulama": {
+     "kare": {
+      "Cracking": 85,
+      "Layer_shifting": 62,
+      "Off_platform": 0,
+      "Stringing": 78,
+      "Warping": 57,
+      "toplam": 282
+     },
+     "oturum": {
+      "Cracking": 1,
+      "Layer_shifting": 1,
+      "Off_platform": 0,
+      "Stringing": 2,
+      "Warping": 3,
+      "toplam": 7
+     }
+    },
+    "test": {
+     "kare": {
+      "Cracking": 0,
+      "Layer_shifting": 0,
+      "Off_platform": 69,
+      "Stringing": 0,
+      "Warping": 209,
+      "toplam": 278
+     },
+     "oturum": {
+      "Cracking": 0,
+      "Layer_shifting": 0,
+      "Off_platform": 2,
+      "Stringing": 0,
+      "Warping": 5,
+      "toplam": 7
+     }
+    }
+   },
+   {
+    "katlama": 5,
+    "gun": "20240103",
+    "egitim": {
+     "kare": {
+      "Cracking": 384,
+      "Layer_shifting": 297,
+      "Off_platform": 69,
+      "Stringing": 211,
+      "Warping": 410,
+      "toplam": 1371
+     },
+     "oturum": {
+      "Cracking": 7,
+      "Layer_shifting": 4,
+      "Off_platform": 2,
+      "Stringing": 4,
+      "Warping": 11,
+      "toplam": 28
+     }
+    },
+    "dogrulama": {
+     "kare": {
+      "Cracking": 85,
+      "Layer_shifting": 62,
+      "Off_platform": 22,
+      "Stringing": 47,
+      "Warping": 88,
+      "toplam": 304
+     },
+     "oturum": {
+      "Cracking": 1,
+      "Layer_shifting": 1,
+      "Off_platform": 1,
+      "Stringing": 1,
+      "Warping": 3,
+      "toplam": 7
+     }
+    },
+    "test": {
+     "kare": {
+      "Cracking": 0,
+      "Layer_shifting": 0,
+      "Off_platform": 0,
+      "Stringing": 184,
+      "Warping": 36,
+      "toplam": 220
+     },
+     "oturum": {
+      "Cracking": 0,
+      "Layer_shifting": 0,
+      "Off_platform": 0,
+      "Stringing": 4,
+      "Warping": 1,
+      "toplam": 5
+     }
+    }
+   },
+   {
+    "katlama": 6,
+    "gun": "20240117",
+    "egitim": {
+     "kare": {
+      "Cracking": 384,
+      "Layer_shifting": 297,
+      "Off_platform": 69,
+      "Stringing": 364,
+      "Warping": 344,
+      "toplam": 1458
+     },
+     "oturum": {
+      "Cracking": 7,
+      "Layer_shifting": 4,
+      "Off_platform": 2,
+      "Stringing": 7,
+      "Warping": 7,
+      "toplam": 27
+     }
+    },
+    "dogrulama": {
+     "kare": {
+      "Cracking": 85,
+      "Layer_shifting": 62,
+      "Off_platform": 22,
+      "Stringing": 78,
+      "Warping": 74,
+      "toplam": 321
+     },
+     "oturum": {
+      "Cracking": 1,
+      "Layer_shifting": 1,
+      "Off_platform": 1,
+      "Stringing": 2,
+      "Warping": 3,
+      "toplam": 8
+     }
+    },
+    "test": {
+     "kare": {
+      "Cracking": 0,
+      "Layer_shifting": 0,
+      "Off_platform": 0,
+      "Stringing": 0,
+      "Warping": 116,
+      "toplam": 116
+     },
+     "oturum": {
+      "Cracking": 0,
+      "Layer_shifting": 0,
+      "Off_platform": 0,
+      "Stringing": 0,
+      "Warping": 5,
+      "toplam": 5
+     }
+    }
+   },
+   {
+    "katlama": 7,
+    "gun": "20240118",
+    "egitim": {
+     "kare": {
+      "Cracking": 296,
+      "Layer_shifting": 168,
+      "Off_platform": 69,
+      "Stringing": 205,
+      "Warping": 440,
+      "toplam": 1178
+     },
+     "oturum": {
+      "Cracking": 5,
+      "Layer_shifting": 2,
+      "Off_platform": 2,
+      "Stringing": 5,
+      "Warping": 12,
+      "toplam": 26
+     }
+    },
+    "dogrulama": {
+     "kare": {
+      "Cracking": 67,
+      "Layer_shifting": 53,
+      "Off_platform": 22,
+      "Stringing": 42,
+      "Warping": 94,
+      "toplam": 278
+     },
+     "oturum": {
+      "Cracking": 1,
+      "Layer_shifting": 1,
+      "Off_platform": 1,
+      "Stringing": 1,
+      "Warping": 3,
+      "toplam": 7
+     }
+    },
+    "test": {
+     "kare": {
+      "Cracking": 106,
+      "Layer_shifting": 138,
+      "Off_platform": 0,
+      "Stringing": 195,
+      "Warping": 0,
+      "toplam": 439
+     },
+     "oturum": {
+      "Cracking": 2,
+      "Layer_shifting": 2,
+      "Off_platform": 0,
+      "Stringing": 3,
+      "Warping": 0,
+      "toplam": 7
+     }
+    }
+   },
+   {
+    "katlama": 8,
+    "gun": "20240124",
+    "egitim": {
+     "kare": {
+      "Cracking": 296,
+      "Layer_shifting": 297,
+      "Off_platform": 69,
+      "Stringing": 332,
+      "Warping": 440,
+      "toplam": 1434
+     },
+     "oturum": {
+      "Cracking": 4,
+      "Layer_shifting": 4,
+      "Off_platform": 2,
+      "Stringing": 6,
+      "Warping": 11,
+      "toplam": 27
+     }
+    },
+    "dogrulama": {
+     "kare": {
+      "Cracking": 67,
+      "Layer_shifting": 62,
+      "Off_platform": 22,
+      "Stringing": 71,
+      "Warping": 94,
+      "toplam": 316
+     },
+     "oturum": {
+      "Cracking": 1,
+      "Layer_shifting": 1,
+      "Off_platform": 1,
+      "Stringing": 2,
+      "Warping": 4,
+      "toplam": 9
+     }
+    },
+    "test": {
+     "kare": {
+      "Cracking": 106,
+      "Layer_shifting": 0,
+      "Off_platform": 0,
+      "Stringing": 39,
+      "Warping": 0,
+      "toplam": 145
+     },
+     "oturum": {
+      "Cracking": 3,
+      "Layer_shifting": 0,
+      "Off_platform": 0,
+      "Stringing": 1,
+      "Warping": 0,
+      "toplam": 4
+     }
+    }
+   }
+  ],
+  "komsu_60sn_orani": 0.9778364116094986,
+  "rastgele_test_oturumu_egitimde_orani": 1.0,
+  "sekiller": [
+   "a01_gun_sinif.png",
+   "a01_ornek_kareler.png"
+  ]
+ },
+ "rapor": {
+  "sinif_tablosu": "| Sınıf | Türkçe ad | Kare | Kullanılabilir kare | Oturum | Gün |\n| :--- | :--- | ---: | ---: | ---: | ---: |\n| Cracking | Çatlama | 472 | 469 | 8 | 4 |\n| Layer_shifting | Katman kayması | 364 | 359 | 5 | 2 |\n| Off_platform | Platform dışı | 91 | 91 | 3 | 2 |\n| Stringing | İpliklenme | 447 | 442 | 9 | 4 |\n| Warping | Eğilme | 538 | 534 | 15 | 4 |\n| **Toplam** |  | **1.912** | **1.895** | **40** | **8** |",
+  "gun_sinif_tablosu": "| Gün | Cracking | Layer_shifting | Off_platform | Stringing | Warping | Toplam | Oturum |\n| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |\n| 2023-11-28 | 90 | 221 | – | – | – | 311 | 4 |\n| 2023-11-30 | 167 | – | – | – | – | 167 | 2 |\n| 2023-12-28 | – | – | 22 | 24 | 173 | 219 | 6 |\n| 2024-01-02 | – | – | 69 | – | 209 | 278 | 7 |\n| 2024-01-03 | – | – | – | 184 | 36 | 220 | 5 |\n| 2024-01-17 | – | – | – | – | 116 | 116 | 5 |\n| 2024-01-18 | 106 | 138 | – | 195 | – | 439 | 7 |\n| 2024-01-24 | 106 | – | – | 39 | – | 145 | 4 |\n| **Toplam** | **469** | **359** | **91** | **442** | **534** | **1.895** | **40** |",
+  "bolme_tablosu": "| Sınıf | Eğitim kare (oturum) | Doğrulama kare (oturum) | Test kare (oturum) |\n| :--- | ---: | ---: | ---: |\n| Cracking | 329 (4) | 71 (2) | 69 (2) |\n| Layer_shifting | 244 (3) | 62 (1) | 53 (1) |\n| Off_platform | 66 (1) | 3 (1) | 22 (1) |\n| Stringing | 311 (6) | 60 (1) | 71 (2) |\n| Warping | 372 (8) | 80 (3) | 82 (4) |\n| **Toplam** | **1.322 (22)** | **276 (8)** | **297 (10)** |",
+  "rastgele_bolme_tablosu": "| Sınıf | Eğitim kare (oturum) | Doğrulama kare (oturum) | Test kare (oturum) |\n| :--- | ---: | ---: | ---: |\n| Cracking | 328 (8) | 70 (7) | 71 (7) |\n| Layer_shifting | 251 (5) | 54 (5) | 54 (5) |\n| Off_platform | 64 (3) | 14 (2) | 13 (2) |\n| Stringing | 309 (9) | 66 (9) | 67 (9) |\n| Warping | 374 (15) | 80 (15) | 80 (13) |\n| **Toplam** | **1.326 (40)** | **284 (38)** | **285 (36)** |",
+  "oturum_katlama_tablosu": "| Katlama | Eğitim kare (oturum) | Doğrulama kare (oturum) | Test kare (oturum) | Testteki sınıflar |\n| :--- | ---: | ---: | ---: | :--- |\n| 1 | 1.034 (18) | 229 (7) | 632 (15) | Cracking, Layer_shifting, Off_platform, Stringing, Warping |\n| 2 | 1.078 (20) | 241 (7) | 576 (13) | Cracking, Layer_shifting, Off_platform, Stringing, Warping |\n| 3 | 982 (21) | 226 (7) | 687 (12) | Cracking, Layer_shifting, Off_platform, Stringing, Warping |",
+  "gun_katlama_tablosu": "| Katlama | Eğitim kare (oturum) | Doğrulama kare (oturum) | Test kare (oturum) | Testteki sınıflar |\n| :--- | ---: | ---: | ---: | :--- |\n| 1 (2023-11-28) | 1.261 (29) | 323 (7) | 311 (4) | Cracking, Layer_shifting |\n| 2 (2023-11-30) | 1.418 (31) | 310 (7) | 167 (2) | Cracking |\n| 3 (2023-12-28) | 1.386 (26) | 290 (8) | 219 (6) | Off_platform, Stringing, Warping |\n| 4 (2024-01-02) | 1.335 (26) | 282 (7) | 278 (7) | Off_platform, Warping |\n| 5 (2024-01-03) | 1.371 (28) | 304 (7) | 220 (5) | Stringing, Warping |\n| 6 (2024-01-17) | 1.458 (27) | 321 (8) | 116 (5) | Warping |\n| 7 (2024-01-18) | 1.178 (26) | 278 (7) | 439 (7) | Cracking, Layer_shifting, Stringing |\n| 8 (2024-01-24) | 1.434 (27) | 316 (9) | 145 (4) | Cracking, Stringing |",
+  "toplam_dosya": 1912,
+  "toplam_kare": 1895,
+  "toplam_oturum": 40,
+  "toplam_gun": 8,
+  "ayiklanan_kopya": 17,
+  "bozuk_dosya": 0,
+  "cozunurluk": "3072×2048",
+  "komsu_60sn_orani": 0.9778364116094986,
+  "komsu_60sn_yuzde": "%97,8",
+  "rastgele_test_oturumu_egitimde_yuzde": "%100,0",
+  "egitim_kare": 1322,
+  "dogrulama_kare": 276,
+  "test_kare": 297
+ }
+}

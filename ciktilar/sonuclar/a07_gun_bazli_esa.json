@@ -1,0 +1,849 @@
+{
+ "asama": "a07_gun_bazli_esa",
+ "tarih": "2026-12-15T10:10:25",
+ "sure_sn": 6044.4,
+ "hizli": false,
+ "ayar": {
+  "model": "efficientnet_b0",
+  "tohumlar": [
+   42,
+   1042
+  ],
+  "katlama_sayisi": 8,
+  "gunler": [
+   "20231128",
+   "20231130",
+   "20231228",
+   "20240102",
+   "20240103",
+   "20240117",
+   "20240118",
+   "20240124"
+  ],
+  "bootstrap_tekrar": 2000,
+  "yapilandirmalar": {
+   "tam": {
+    "ad": "ESA: EfficientNet-B0, tam kare",
+    "onisleme": {
+     "kirpma": null,
+     "boyut": [
+      224,
+      224
+     ],
+     "kafa_maskesi": false,
+     "nesne_maskesi": false
+    },
+    "dann": false
+   },
+   "dann": {
+    "ad": "ESA: EfficientNet-B0, tam kare + DANN",
+    "onisleme": {
+     "kirpma": null,
+     "boyut": [
+      224,
+      224
+     ],
+     "kafa_maskesi": false,
+     "nesne_maskesi": false
+    },
+    "dann": true
+   },
+   "nesne": {
+    "ad": "ESA: EfficientNet-B0, nesne maskesi",
+    "onisleme": {
+     "kirpma": [
+      0.0,
+      0.3,
+      1.0,
+      0.9
+     ],
+     "boyut": [
+      224,
+      560
+     ],
+     "kafa_maskesi": false,
+     "nesne_maskesi": true
+    },
+    "dann": false
+   }
+  },
+  "dann_lambda": 0.5,
+  "not": "Katlama N'in eğitim tohumu tohum + N. Değerler iki tohumun ortalaması; GA oturum bootstrap'ı."
+ },
+ "sonuc": {
+  "model": "efficientnet_b0",
+  "katlama_etiketleri": {
+   "tam": [
+    "gun_tam_t42",
+    "gun_tam_t1042"
+   ],
+   "dann": [
+    "gun_dann_t42",
+    "gun_dann_t1042"
+   ],
+   "nesne": [
+    "gun_nesne_t42",
+    "gun_nesne_t1042"
+   ]
+  },
+  "etiketler": {
+   "gun_tam_t42": {
+    "yapilandirma": "tam",
+    "tohum": 42,
+    "onisleme": "tam_224",
+    "dann": false
+   },
+   "gun_tam_t1042": {
+    "yapilandirma": "tam",
+    "tohum": 1042,
+    "onisleme": "tam_224",
+    "dann": false
+   },
+   "gun_dann_t42": {
+    "yapilandirma": "dann",
+    "tohum": 42,
+    "onisleme": "tam_224",
+    "dann": true
+   },
+   "gun_dann_t1042": {
+    "yapilandirma": "dann",
+    "tohum": 1042,
+    "onisleme": "tam_224",
+    "dann": true
+   },
+   "gun_nesne_t42": {
+    "yapilandirma": "nesne",
+    "tohum": 42,
+    "onisleme": "bant_nesne_224x560",
+    "dann": false
+   },
+   "gun_nesne_t1042": {
+    "yapilandirma": "nesne",
+    "tohum": 1042,
+    "onisleme": "bant_nesne_224x560",
+    "dann": false
+   }
+  },
+  "ozet": {
+   "tam": {
+    "tohum_sayisi": 2,
+    "kare": 1895,
+    "oturum_sayisi": 40,
+    "dogruluk": 0.6002638522427441,
+    "macro_f1": 0.5776727557892858,
+    "macro_f1_std": 0.03462833476102084,
+    "macro_f1_ga": [
+     0.42168999406775326,
+     0.6720802698933217
+    ],
+    "sinif_f1": {
+     "Cracking": 0.5366436827223573,
+     "Layer_shifting": 0.2685185466222717,
+     "Off_platform": 0.5684326710816777,
+     "Stringing": 0.8676102196884593,
+     "Warping": 0.6471586588316627
+    },
+    "sinif_duyarlilik": {
+     "Cracking": 0.6023454157782516,
+     "Layer_shifting": 0.21448467966573814,
+     "Off_platform": 0.8296703296703296,
+     "Stringing": 0.8009049773755657,
+     "Warping": 0.6526217228464419
+    },
+    "karisiklik": [
+     [
+      279,
+      58,
+      24,
+      2,
+      106
+     ],
+     [
+      193,
+      89,
+      1,
+      1,
+      75
+     ],
+     [
+      0,
+      0,
+      80,
+      11,
+      0
+     ],
+     [
+      35,
+      1,
+      31,
+      361,
+      14
+     ],
+     [
+      85,
+      64,
+      13,
+      1,
+      371
+     ]
+    ],
+    "macro_f1_4": 0.7138039490285537,
+    "macro_f1_4_ga": [
+     0.5487083421082448,
+     0.8033803972753076
+    ],
+    "oturum_dogrulugu": 0.625,
+    "oturum_dogrulugu_4": 0.725
+   },
+   "dann": {
+    "tohum_sayisi": 2,
+    "kare": 1895,
+    "oturum_sayisi": 40,
+    "dogruluk": 0.5744063324538258,
+    "macro_f1": 0.5757944911867694,
+    "macro_f1_std": 0.008837228276334042,
+    "macro_f1_ga": [
+     0.4146655089957524,
+     0.6677642169569179
+    ],
+    "sinif_f1": {
+     "Cracking": 0.4908715446040442,
+     "Layer_shifting": 0.24322317467478757,
+     "Off_platform": 0.6544338513778243,
+     "Stringing": 0.8717409749507026,
+     "Warping": 0.6187029103264884
+    },
+    "sinif_duyarlilik": {
+     "Cracking": 0.55863539445629,
+     "Layer_shifting": 0.2214484679665738,
+     "Off_platform": 0.8296703296703296,
+     "Stringing": 0.8110859728506787,
+     "Warping": 0.5861423220973783
+    },
+    "karisiklik": [
+     [
+      229,
+      86,
+      0,
+      0,
+      154
+     ],
+     [
+      218,
+      74,
+      1,
+      1,
+      65
+     ],
+     [
+      0,
+      0,
+      77,
+      14,
+      0
+     ],
+     [
+      37,
+      1,
+      33,
+      364,
+      7
+     ],
+     [
+      110,
+      104,
+      15,
+      1,
+      304
+     ]
+    ],
+    "macro_f1_4": 0.7285679054608205,
+    "macro_f1_4_ga": [
+     0.5459714947959178,
+     0.8174870659451254
+    ],
+    "oturum_dogrulugu": 0.65,
+    "oturum_dogrulugu_4": 0.7875000000000001
+   },
+   "nesne": {
+    "tohum_sayisi": 2,
+    "kare": 1895,
+    "oturum_sayisi": 40,
+    "dogruluk": 0.5928759894459104,
+    "macro_f1": 0.558520632299083,
+    "macro_f1_std": 0.00628037544078458,
+    "macro_f1_ga": [
+     0.40982173821233536,
+     0.6458595495636622
+    ],
+    "sinif_f1": {
+     "Cracking": 0.6275302554469588,
+     "Layer_shifting": 0.22062813810444565,
+     "Off_platform": 0.5532449137265001,
+     "Stringing": 0.8051079269243306,
+     "Warping": 0.5860919272931798
+    },
+    "sinif_duyarlilik": {
+     "Cracking": 0.7409381663113006,
+     "Layer_shifting": 0.15459610027855153,
+     "Off_platform": 1.0,
+     "Stringing": 0.7262443438914027,
+     "Warping": 0.5777153558052435
+    },
+    "karisiklik": [
+     [
+      359,
+      57,
+      8,
+      3,
+      42
+     ],
+     [
+      148,
+      47,
+      3,
+      0,
+      161
+     ],
+     [
+      0,
+      0,
+      91,
+      0,
+      0
+     ],
+     [
+      53,
+      0,
+      19,
+      336,
+      34
+     ],
+     [
+      79,
+      26,
+      96,
+      30,
+      303
+     ]
+    ],
+    "macro_f1_4": 0.6829313981328612,
+    "macro_f1_4_ga": [
+     0.5156673266892174,
+     0.7790559716714942
+    ],
+    "oturum_dogrulugu": 0.6625000000000001,
+    "oturum_dogrulugu_4": 0.775
+   }
+  },
+  "tohum_ozetleri": {
+   "tam": {
+    "42": {
+     "tohum_sayisi": 1,
+     "kare": 1895,
+     "oturum_sayisi": 40,
+     "dogruluk": 0.6226912928759895,
+     "macro_f1": 0.6123010905503066,
+     "macro_f1_std": 0.0,
+     "macro_f1_ga": [
+      0.44017897769099446,
+      0.7156979891294101
+     ],
+     "sinif_f1": {
+      "Cracking": 0.525918944392083,
+      "Layer_shifting": 0.3117338003502627,
+      "Off_platform": 0.6666666666666666,
+      "Stringing": 0.882640586797066,
+      "Warping": 0.6745454545454546
+     },
+     "sinif_duyarlilik": {
+      "Cracking": 0.5948827292110874,
+      "Layer_shifting": 0.2479108635097493,
+      "Off_platform": 0.8791208791208791,
+      "Stringing": 0.8167420814479638,
+      "Warping": 0.6947565543071161
+     },
+     "karisiklik": [
+      [
+       279,
+       58,
+       24,
+       2,
+       106
+      ],
+      [
+       193,
+       89,
+       1,
+       1,
+       75
+      ],
+      [
+       0,
+       0,
+       80,
+       11,
+       0
+      ],
+      [
+       35,
+       1,
+       31,
+       361,
+       14
+      ],
+      [
+       85,
+       64,
+       13,
+       1,
+       371
+      ]
+     ],
+     "macro_f1_4": 0.7456077848454341,
+     "macro_f1_4_ga": [
+      0.5585178287252897,
+      0.8351477738122137
+     ],
+     "oturum_dogrulugu": 0.65,
+     "oturum_dogrulugu_4": 0.75
+    },
+    "1042": {
+     "tohum_sayisi": 1,
+     "kare": 1895,
+     "oturum_sayisi": 40,
+     "dogruluk": 0.5778364116094987,
+     "macro_f1": 0.5430444210282649,
+     "macro_f1_std": 0.0,
+     "macro_f1_ga": [
+      0.4022935384692877,
+      0.6353679502993229
+     ],
+     "sinif_f1": {
+      "Cracking": 0.5473684210526316,
+      "Layer_shifting": 0.22530329289428075,
+      "Off_platform": 0.47019867549668876,
+      "Stringing": 0.8525798525798526,
+      "Warping": 0.6197718631178707
+     },
+     "sinif_duyarlilik": {
+      "Cracking": 0.6098081023454158,
+      "Layer_shifting": 0.181058495821727,
+      "Off_platform": 0.7802197802197802,
+      "Stringing": 0.7850678733031674,
+      "Warping": 0.6104868913857678
+     },
+     "karisiklik": [
+      [
+       286,
+       79,
+       8,
+       0,
+       96
+      ],
+      [
+       207,
+       65,
+       3,
+       5,
+       79
+      ],
+      [
+       0,
+       0,
+       71,
+       20,
+       0
+      ],
+      [
+       21,
+       0,
+       57,
+       347,
+       17
+      ],
+      [
+       62,
+       74,
+       72,
+       0,
+       326
+      ]
+     ],
+     "macro_f1_4": 0.6820001132116733,
+     "macro_f1_4_ga": [
+      0.5368826193230901,
+      0.7755547838064466
+     ],
+     "oturum_dogrulugu": 0.6,
+     "oturum_dogrulugu_4": 0.7
+    }
+   },
+   "dann": {
+    "42": {
+     "tohum_sayisi": 1,
+     "kare": 1895,
+     "oturum_sayisi": 40,
+     "dogruluk": 0.5530343007915567,
+     "macro_f1": 0.5669572629104354,
+     "macro_f1_std": 0.0,
+     "macro_f1_ga": [
+      0.398247190678898,
+      0.6592754901381311
+     ],
+     "sinif_f1": {
+      "Cracking": 0.4308560677328316,
+      "Layer_shifting": 0.23717948717948717,
+      "Off_platform": 0.7096774193548387,
+      "Stringing": 0.8856447688564477,
+      "Warping": 0.5714285714285714
+     },
+     "sinif_duyarlilik": {
+      "Cracking": 0.488272921108742,
+      "Layer_shifting": 0.20612813370473537,
+      "Off_platform": 0.8461538461538461,
+      "Stringing": 0.8235294117647058,
+      "Warping": 0.5692883895131086
+     },
+     "karisiklik": [
+      [
+       229,
+       86,
+       0,
+       0,
+       154
+      ],
+      [
+       218,
+       74,
+       1,
+       1,
+       65
+      ],
+      [
+       0,
+       0,
+       77,
+       14,
+       0
+      ],
+      [
+       37,
+       1,
+       33,
+       364,
+       7
+      ],
+      [
+       110,
+       104,
+       15,
+       1,
+       304
+      ]
+     ],
+     "macro_f1_4": 0.7215928469935446,
+     "macro_f1_4_ga": [
+      0.528416228241415,
+      0.8126474642836946
+     ],
+     "oturum_dogrulugu": 0.65,
+     "oturum_dogrulugu_4": 0.775
+    },
+    "1042": {
+     "tohum_sayisi": 1,
+     "kare": 1895,
+     "oturum_sayisi": 40,
+     "dogruluk": 0.595778364116095,
+     "macro_f1": 0.5846317194631034,
+     "macro_f1_std": 0.0,
+     "macro_f1_ga": [
+      0.42876340224203296,
+      0.679196578973228
+     ],
+     "sinif_f1": {
+      "Cracking": 0.5508870214752568,
+      "Layer_shifting": 0.24926686217008798,
+      "Off_platform": 0.5991902834008097,
+      "Stringing": 0.8578371810449574,
+      "Warping": 0.6659772492244054
+     },
+     "sinif_duyarlilik": {
+      "Cracking": 0.6289978678038379,
+      "Layer_shifting": 0.23676880222841226,
+      "Off_platform": 0.8131868131868132,
+      "Stringing": 0.7986425339366516,
+      "Warping": 0.602996254681648
+     },
+     "karisiklik": [
+      [
+       295,
+       143,
+       0,
+       0,
+       31
+      ],
+      [
+       195,
+       85,
+       1,
+       8,
+       70
+      ],
+      [
+       0,
+       0,
+       74,
+       17,
+       0
+      ],
+      [
+       24,
+       0,
+       55,
+       353,
+       10
+      ],
+      [
+       88,
+       95,
+       26,
+       3,
+       322
+      ]
+     ],
+     "macro_f1_4": 0.7355429639280964,
+     "macro_f1_4_ga": [
+      0.5596085477363049,
+      0.8260410498009148
+     ],
+     "oturum_dogrulugu": 0.65,
+     "oturum_dogrulugu_4": 0.8
+    }
+   },
+   "nesne": {
+    "42": {
+     "tohum_sayisi": 1,
+     "kare": 1895,
+     "oturum_sayisi": 40,
+     "dogruluk": 0.5994722955145119,
+     "macro_f1": 0.5648010077398676,
+     "macro_f1_std": 0.0,
+     "macro_f1_ga": [
+      0.4139307567575785,
+      0.6474648529109708
+     ],
+     "sinif_f1": {
+      "Cracking": 0.648014440433213,
+      "Layer_shifting": 0.19222903885480572,
+      "Off_platform": 0.5909090909090909,
+      "Stringing": 0.8286066584463625,
+      "Warping": 0.5642458100558659
+     },
+     "sinif_duyarlilik": {
+      "Cracking": 0.7654584221748401,
+      "Layer_shifting": 0.1309192200557103,
+      "Off_platform": 1.0,
+      "Stringing": 0.7601809954751131,
+      "Warping": 0.5674157303370787
+     },
+     "karisiklik": [
+      [
+       359,
+       57,
+       8,
+       3,
+       42
+      ],
+      [
+       148,
+       47,
+       3,
+       0,
+       161
+      ],
+      [
+       0,
+       0,
+       91,
+       0,
+       0
+      ],
+      [
+       53,
+       0,
+       19,
+       336,
+       34
+      ],
+      [
+       79,
+       26,
+       96,
+       30,
+       303
+      ]
+     ],
+     "macro_f1_4": 0.6872365701909638,
+     "macro_f1_4_ga": [
+      0.5055354748154307,
+      0.7874119215460346
+     ],
+     "oturum_dogrulugu": 0.65,
+     "oturum_dogrulugu_4": 0.75
+    },
+    "1042": {
+     "tohum_sayisi": 1,
+     "kare": 1895,
+     "oturum_sayisi": 40,
+     "dogruluk": 0.5862796833773087,
+     "macro_f1": 0.5522402568582985,
+     "macro_f1_std": 0.0,
+     "macro_f1_ga": [
+      0.39777551321056726,
+      0.6551623581501235
+     ],
+     "sinif_f1": {
+      "Cracking": 0.6070460704607046,
+      "Layer_shifting": 0.2490272373540856,
+      "Off_platform": 0.5155807365439093,
+      "Stringing": 0.7816091954022989,
+      "Warping": 0.6079380445304937
+     },
+     "sinif_duyarlilik": {
+      "Cracking": 0.7164179104477612,
+      "Layer_shifting": 0.17827298050139276,
+      "Off_platform": 1.0,
+      "Stringing": 0.6923076923076923,
+      "Warping": 0.5880149812734082
+     },
+     "karisiklik": [
+      [
+       336,
+       78,
+       15,
+       1,
+       39
+      ],
+      [
+       178,
+       64,
+       3,
+       1,
+       113
+      ],
+      [
+       0,
+       0,
+       91,
+       0,
+       0
+      ],
+      [
+       56,
+       3,
+       44,
+       306,
+       33
+      ],
+      [
+       68,
+       10,
+       109,
+       33,
+       314
+      ]
+     ],
+     "macro_f1_4": 0.6786262260747585,
+     "macro_f1_4_ga": [
+      0.5226114450157198,
+      0.7750998165777384
+     ],
+     "oturum_dogrulugu": 0.675,
+     "oturum_dogrulugu_4": 0.8
+    }
+   }
+  },
+  "eslestirilmis": {
+   "dann": {
+    "temel": "tam",
+    "bes_sinif": {
+     "a": 0.5776727557892858,
+     "b": 0.5757944911867694,
+     "fark": -0.0018782646025163885,
+     "alt": -0.03345404131666491,
+     "ust": 0.030748703797378905,
+     "p": 0.888
+    },
+    "dort_sinif": {
+     "a": 0.7138039490285537,
+     "b": 0.7285679054608205,
+     "fark": 0.0147639564322668,
+     "alt": -0.030240145030801115,
+     "ust": 0.06124717751768767,
+     "p": 0.58
+    }
+   },
+   "nesne": {
+    "temel": "tam",
+    "bes_sinif": {
+     "a": 0.5776727557892858,
+     "b": 0.558520632299083,
+     "fark": -0.019152123490202788,
+     "alt": -0.09964588208043226,
+     "ust": 0.06483190408601805,
+     "p": 0.655
+    },
+    "dort_sinif": {
+     "a": 0.7138039490285537,
+     "b": 0.6829313981328612,
+     "fark": -0.03087255089569252,
+     "alt": -0.13420921811387218,
+     "ust": 0.0648018310974473,
+     "p": 0.503
+    }
+   }
+  }
+ },
+ "rapor": {
+  "tablo": "| Yapılandırma | Tohum | Macro-F1, 5 sınıf [%95 GA] | Macro-F1, 4 sınıf [%95 GA] | Layer_shifting F1 | Oturum doğruluğu (5 / 4) | Doğruluk | Tohum başına macro-F1 |\n| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |\n| ESA: EfficientNet-B0, tam kare | 2 | 0,578 [0,422–0,672] | 0,714 [0,549–0,803] | 0,27 | %62,5 / %72,5 | %60,0 | 0,612 / 0,543 |\n| ESA: EfficientNet-B0, tam kare + DANN | 2 | 0,576 [0,415–0,668] | 0,729 [0,546–0,817] | 0,24 | %65,0 / %78,8 | %57,4 | 0,567 / 0,585 |\n| ESA: EfficientNet-B0, nesne maskesi | 2 | 0,559 [0,410–0,646] | 0,683 [0,516–0,779] | 0,22 | %66,3 / %77,5 | %59,3 | 0,565 / 0,552 |",
+  "baslik_satirlari": [
+   [
+    "ESA: EfficientNet-B0, tam kare",
+    "2",
+    "0,578 [0,422–0,672]",
+    "0,714 [0,549–0,803]",
+    "0,27",
+    "%62,5 / %72,5"
+   ],
+   [
+    "ESA: EfficientNet-B0, tam kare + DANN",
+    "2",
+    "0,576 [0,415–0,668]",
+    "0,729 [0,546–0,817]",
+    "0,24",
+    "%65,0 / %78,8"
+   ],
+   [
+    "ESA: EfficientNet-B0, nesne maskesi",
+    "2",
+    "0,559 [0,410–0,646]",
+    "0,683 [0,516–0,779]",
+    "0,22",
+    "%66,3 / %77,5"
+   ]
+  ],
+  "eslestirilmis": "- **ESA: EfficientNet-B0, tam kare + DANN** − ESA: EfficientNet-B0, tam kare: 5 sınıf macro-F1 farkı −0,002 (%95 GA −0,033 … +0,031; p = 0,888); 4 sınıf macro-F1 farkı +0,015 (%95 GA −0,030 … +0,061; p = 0,580).\n- **ESA: EfficientNet-B0, nesne maskesi** − ESA: EfficientNet-B0, tam kare: 5 sınıf macro-F1 farkı −0,019 (%95 GA −0,100 … +0,065; p = 0,655); 4 sınıf macro-F1 farkı −0,031 (%95 GA −0,134 … +0,065; p = 0,503).",
+  "kare": 1895,
+  "oturum_sayisi": 40,
+  "tam_macro_f1": "0,578",
+  "tam_macro_f1_ga": "0,422–0,672",
+  "tam_macro_f1_4": "0,714",
+  "dann_macro_f1": "0,576",
+  "dann_macro_f1_ga": "0,415–0,668",
+  "dann_macro_f1_4": "0,729",
+  "nesne_macro_f1": "0,559",
+  "nesne_macro_f1_ga": "0,410–0,646",
+  "nesne_macro_f1_4": "0,683"
+ }
+}

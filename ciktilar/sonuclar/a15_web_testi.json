@@ -1,0 +1,240 @@
+{
+ "asama": "a15_web_testi",
+ "tarih": "2026-12-14T22:49:24",
+ "sure_sn": 2.4,
+ "hizli": false,
+ "ayar": {
+  "etiket_dosyasi": "veri_ek/web_etiketleri.csv",
+  "gorsel_klasoru": "~/veri/web_test/gorseller",
+  "esik": 0.7,
+  "modeller": {
+   "ana": {
+    "dosya": "ana_model.joblib",
+    "tarih": "2026-12-14T22:43:20",
+    "ood_esigi": 0.3398574471473694
+   },
+   "kusursuz": {
+    "dosya": "kusursuz_model.joblib",
+    "tarih": "2026-12-14T22:43:20",
+    "ood_esigi": 0.3384358406066894
+   }
+  },
+  "kume": "durum = kullanildi ve etiketi olan görseller; inceleme sütunu süzgeç değildir",
+  "sonuc_dosyasi": "ciktilar/web_testi/sonuclar.csv"
+ },
+ "sonuc": {
+  "toplanan": 532,
+  "elenen": 337,
+  "incelenen": 454,
+  "kullanilan": 195,
+  "kullanilan_incelenen": 194,
+  "tahmin_yazilan": 532,
+  "eksik_dosya": [],
+  "gruplar": {
+   "tum": {
+    "gorsel": 195,
+    "kusurlu": 172,
+    "kusursuz": 23,
+    "incelenen": 194,
+    "benzemiyor": 182,
+    "benzemiyor_orani": 0.9333333333333333,
+    "m5_ham_dogru": 93,
+    "m5_ham_dogruluk": 0.5406976744186046,
+    "dedektor_kabul": 13,
+    "dedektor_kabul_dogru": 13,
+    "dedektor_kabul_dogruluk": 1.0,
+    "m5_karar_verilen": 13,
+    "m5_karar_verilen_dogru": 13,
+    "m5_karar_verilende_dogruluk": 1.0,
+    "m6_ham_dogruluk_kusurlu": 0.3953488372093023,
+    "m6_kusurluya_kusursuz": 77,
+    "m6_kusurluya_kusursuz_orani": 0.4476744186046512,
+    "m6_kusursuza_kusursuz": 15,
+    "m6_benzemiyor_orani": 0.9333333333333333
+   },
+   "yazicida": {
+    "gorsel": 120,
+    "kusurlu": 110,
+    "kusursuz": 10,
+    "incelenen": 119,
+    "benzemiyor": 111,
+    "benzemiyor_orani": 0.925,
+    "m5_ham_dogru": 62,
+    "m5_ham_dogruluk": 0.5636363636363636,
+    "dedektor_kabul": 9,
+    "dedektor_kabul_dogru": 9,
+    "dedektor_kabul_dogruluk": 1.0,
+    "m5_karar_verilen": 9,
+    "m5_karar_verilen_dogru": 9,
+    "m5_karar_verilende_dogruluk": 1.0,
+    "m6_ham_dogruluk_kusurlu": 0.4090909090909091,
+    "m6_kusurluya_kusursuz": 53,
+    "m6_kusurluya_kusursuz_orani": 0.4818181818181818,
+    "m6_kusursuza_kusursuz": 5,
+    "m6_benzemiyor_orani": 0.925
+   },
+   "masada": {
+    "gorsel": 75,
+    "kusurlu": 62,
+    "kusursuz": 13,
+    "incelenen": 75,
+    "benzemiyor": 71,
+    "benzemiyor_orani": 0.9466666666666667,
+    "m5_ham_dogru": 31,
+    "m5_ham_dogruluk": 0.5,
+    "dedektor_kabul": 4,
+    "dedektor_kabul_dogru": 4,
+    "dedektor_kabul_dogruluk": 1.0,
+    "m5_karar_verilen": 4,
+    "m5_karar_verilen_dogru": 4,
+    "m5_karar_verilende_dogruluk": 1.0,
+    "m6_ham_dogruluk_kusurlu": 0.3709677419354839,
+    "m6_kusurluya_kusursuz": 24,
+    "m6_kusurluya_kusursuz_orani": 0.3870967741935484,
+    "m6_kusursuza_kusursuz": 10,
+    "m6_benzemiyor_orani": 0.9466666666666667
+   }
+  },
+  "sinif_bazinda": {
+   "Cracking": {
+    "gorsel": 31,
+    "m5_dogru": 15,
+    "m6_dogru": 10,
+    "m6_kusursuz": 15,
+    "benzemiyor": 31,
+    "yazicida": 15,
+    "masada": 16,
+    "m5_tahminleri": {
+     "Cracking": 15,
+     "Stringing": 6,
+     "Layer_shifting": 5,
+     "Warping": 5
+    }
+   },
+   "Layer_shifting": {
+    "gorsel": 24,
+    "m5_dogru": 10,
+    "m6_dogru": 1,
+    "m6_kusursuz": 19,
+    "benzemiyor": 24,
+    "yazicida": 12,
+    "masada": 12,
+    "m5_tahminleri": {
+     "Layer_shifting": 10,
+     "Cracking": 7,
+     "Warping": 4,
+     "Stringing": 3
+    }
+   },
+   "Off_platform": {
+    "gorsel": 42,
+    "m5_dogru": 27,
+    "m6_dogru": 24,
+    "m6_kusursuz": 13,
+    "benzemiyor": 35,
+    "yazicida": 38,
+    "masada": 4,
+    "m5_tahminleri": {
+     "Off_platform": 27,
+     "Stringing": 12,
+     "Warping": 1,
+     "Layer_shifting": 1,
+     "Cracking": 1
+    }
+   },
+   "Stringing": {
+    "gorsel": 39,
+    "m5_dogru": 32,
+    "m6_dogru": 27,
+    "m6_kusursuz": 10,
+    "benzemiyor": 33,
+    "yazicida": 19,
+    "masada": 20,
+    "m5_tahminleri": {
+     "Stringing": 32,
+     "Warping": 4,
+     "Cracking": 2,
+     "Off_platform": 1
+    }
+   },
+   "Warping": {
+    "gorsel": 36,
+    "m5_dogru": 9,
+    "m6_dogru": 6,
+    "m6_kusursuz": 20,
+    "benzemiyor": 36,
+    "yazicida": 26,
+    "masada": 10,
+    "m5_tahminleri": {
+     "Cracking": 15,
+     "Layer_shifting": 9,
+     "Warping": 9,
+     "Stringing": 3
+    }
+   },
+   "Kusursuz": {
+    "gorsel": 23,
+    "m5_dogru": 0,
+    "m6_dogru": 15,
+    "m6_kusursuz": 15,
+    "benzemiyor": 23,
+    "yazicida": 10,
+    "masada": 13,
+    "m5_tahminleri": {
+     "Stringing": 9,
+     "Layer_shifting": 6,
+     "Cracking": 5,
+     "Warping": 3
+    }
+   }
+  },
+  "esik_duyarliligi": {
+   "esik": 0.4353986620903015,
+   "aciklama": "yalnızca eğitim + doğrulama kareleriyle hesaplanan eşik",
+   "benzemiyor_orani": 0.6871794871794872,
+   "dedektor_kabul": 59,
+   "dedektor_kabul_dogru": 44
+  },
+  "sonuc_sutunlari": [
+   "kaynak",
+   "dosya",
+   "arama_sinifi",
+   "etiket",
+   "cekim",
+   "durum",
+   "adres",
+   "not",
+   "inceleme",
+   "m5_tahmin",
+   "m5_olasilik",
+   "m5_ikinci",
+   "m5_ikinci_olasilik",
+   "m5_karar",
+   "ood_uzaklik",
+   "ood_esigi",
+   "benzemiyor",
+   "m5_p_Cracking",
+   "m5_p_Layer_shifting",
+   "m5_p_Off_platform",
+   "m5_p_Stringing",
+   "m5_p_Warping",
+   "m6_tahmin",
+   "m6_olasilik",
+   "m6_karar",
+   "m6_ood_uzaklik",
+   "m6_ood_esigi",
+   "m6_benzemiyor"
+  ]
+ },
+ "rapor": {
+  "tablo": "|  | Görsel | Dedektör \"benzemiyor\" | 5 sınıf ham doğruluk (kusurlu görseller) | Dedektörün kabul ettiği kusurlu görseller | Bunlardan kesin karar (eşik 0,70) |\n| :--- | ---: | ---: | ---: | ---: | ---: |\n| Tümü | 195 | %93 | %54 (93 / 172) | 13 görsel, 13 doğru | 13 görsel, 13 doğru |\n| Yazıcıda / tablada | 120 | %92 | %56 (62 / 110) | 9 görsel, 9 doğru | 9 görsel, 9 doğru |\n| Masada / elde | 75 | %95 | %50 (31 / 62) | 4 görsel, 4 doğru | 4 görsel, 4 doğru |\n\nDedektör eşiği 0,340 (14. bölümdeki hesap). Eşik yalnızca eğitim + doğrulama kareleriyle hesaplansaydı (0,435): \"benzemiyor\" oranı %69, dedektörün kabul ettiği kusurlu görsel 59, bunların 44 tanesi doğru.",
+  "sinif_tablosu": "| Etiket | Görsel | 5 sınıf ham tahmin doğru | En sık karışan (5 sınıf) | Dedektör \"benzemiyor\" | Deneysel 6 sınıflı model \"Kusursuz\" dedi |\n| :--- | ---: | ---: | :--- | ---: | ---: |\n| Çatlama | 31 | 15 / 31 | İpliklenme (6) | 31 / 31 | 15 / 31 |\n| Katman kayması | 24 | 10 / 24 | Çatlama (7) | 24 / 24 | 19 / 24 |\n| Platform dışı | 42 | 27 / 42 | İpliklenme (12) | 35 / 42 | 13 / 42 |\n| İpliklenme | 39 | 32 / 39 | Eğilme (4) | 33 / 39 | 10 / 39 |\n| Eğilme | 36 | 9 / 36 | Çatlama (15) | 36 / 36 | 20 / 36 |\n| Kusursuz | 23 | – (sınıf modelde yok) | İpliklenme (9) | 23 / 23 | 15 / 23 |\n| **Kusurlu görseller toplamı** | 172 | 93 / 172 (%54) |  |  | **77 / 172 (%45)** |",
+  "toplanan": "532",
+  "kullanilan": "195",
+  "benzemiyor_orani": "%93",
+  "ham_dogruluk": "%54",
+  "dedektor_kabul": "13 / 13",
+  "m6_kusurluya_kusursuz": "%45",
+  "m6_kusursuza_kusursuz": "15 / 23"
+ }
+}

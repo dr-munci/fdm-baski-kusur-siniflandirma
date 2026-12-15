@@ -1,0 +1,835 @@
+{
+ "asama": "a09_sentetik_kayma",
+ "tarih": "2026-12-15T10:11:52",
+ "sure_sn": 47.5,
+ "hizli": false,
+ "ayar": {
+  "dino": "facebook/dinov2-base",
+  "dino_buyuk": "facebook/dinov2-large",
+  "C": 0.1,
+  "ana_ayar": {
+   "kaynak_siniflar": [
+    "Cracking",
+    "Warping"
+   ],
+   "her_kac": 3,
+   "kayma_araligi": [
+    0.06,
+    0.14
+   ]
+  },
+  "varyantlar": {
+   "ana": {
+    "kaynak_siniflar": [
+     "Cracking",
+     "Warping"
+    ],
+    "her_kac": 3,
+    "kayma_araligi": [
+     0.06,
+     0.14
+    ]
+   },
+   "yalniz_warping": {
+    "kaynak_siniflar": [
+     "Warping"
+    ],
+    "her_kac": 3,
+    "kayma_araligi": [
+     0.06,
+     0.14
+    ]
+   },
+   "yalniz_warping_hepsi": {
+    "kaynak_siniflar": [
+     "Warping"
+    ],
+    "her_kac": 1,
+    "kayma_araligi": [
+     0.06,
+     0.14
+    ]
+   },
+   "buyuk_kayma": {
+    "kaynak_siniflar": [
+     "Cracking",
+     "Warping"
+    ],
+    "her_kac": 3,
+    "kayma_araligi": [
+     0.12,
+     0.25
+    ]
+   },
+   "ls_disi_tum_siniflar": {
+    "kaynak_siniflar": [
+     "Cracking",
+     "Warping",
+     "Stringing",
+     "Off_platform"
+    ],
+    "her_kac": 3,
+    "kayma_araligi": [
+     0.06,
+     0.14
+    ]
+   }
+  },
+  "ozellik_etiketi": "dinov2_obje",
+  "sentetik_etiketi": "sentetik_ana",
+  "kare": 1895,
+  "bootstrap_tekrar": 2000
+ },
+ "sonuc": {
+  "ana": {
+   "tohum_sayisi": 1,
+   "kare": 1895,
+   "oturum_sayisi": 40,
+   "dogruluk": 0.729287598944591,
+   "macro_f1": 0.7647570935276813,
+   "macro_f1_std": 0.0,
+   "macro_f1_ga": [
+    0.5744760368683202,
+    0.8217117716290453
+   ],
+   "sinif_f1": {
+    "Cracking": 0.5235955056179775,
+    "Layer_shifting": 0.5516458569807038,
+    "Off_platform": 0.9560439560439561,
+    "Stringing": 0.9576470588235294,
+    "Warping": 0.8348530901722391
+   },
+   "sinif_duyarlilik": {
+    "Cracking": 0.4968017057569296,
+    "Layer_shifting": 0.6768802228412256,
+    "Off_platform": 0.9560439560439561,
+    "Stringing": 0.920814479638009,
+    "Warping": 0.7715355805243446
+   },
+   "karisiklik": [
+    [
+     233,
+     219,
+     0,
+     0,
+     17
+    ],
+    [
+     94,
+     243,
+     1,
+     0,
+     21
+    ],
+    [
+     0,
+     3,
+     87,
+     0,
+     1
+    ],
+    [
+     32,
+     1,
+     0,
+     407,
+     2
+    ],
+    [
+     62,
+     56,
+     3,
+     1,
+     412
+    ]
+   ],
+   "macro_f1_4": 0.909891531624132,
+   "macro_f1_4_ga": [
+    0.6739019040598294,
+    0.9464940718747624
+   ],
+   "oturum_dogrulugu": 0.8,
+   "oturum_dogrulugu_4": 0.975,
+   "cracking_ls": 219,
+   "ls_cracking": 94,
+   "sentetik_kare": 335,
+   "siniflar": [
+    "Cracking",
+    "Layer_shifting",
+    "Off_platform",
+    "Stringing",
+    "Warping"
+   ],
+   "katlama_dosyasi": "ana_model"
+  },
+  "varyantlar": {
+   "ana": {
+    "tohum_sayisi": 1,
+    "kare": 1895,
+    "oturum_sayisi": 40,
+    "dogruluk": 0.729287598944591,
+    "macro_f1": 0.7647570935276813,
+    "macro_f1_std": 0.0,
+    "macro_f1_ga": [
+     0.5744760368683202,
+     0.8217117716290453
+    ],
+    "sinif_f1": {
+     "Cracking": 0.5235955056179775,
+     "Layer_shifting": 0.5516458569807038,
+     "Off_platform": 0.9560439560439561,
+     "Stringing": 0.9576470588235294,
+     "Warping": 0.8348530901722391
+    },
+    "sinif_duyarlilik": {
+     "Cracking": 0.4968017057569296,
+     "Layer_shifting": 0.6768802228412256,
+     "Off_platform": 0.9560439560439561,
+     "Stringing": 0.920814479638009,
+     "Warping": 0.7715355805243446
+    },
+    "karisiklik": [
+     [
+      233,
+      219,
+      0,
+      0,
+      17
+     ],
+     [
+      94,
+      243,
+      1,
+      0,
+      21
+     ],
+     [
+      0,
+      3,
+      87,
+      0,
+      1
+     ],
+     [
+      32,
+      1,
+      0,
+      407,
+      2
+     ],
+     [
+      62,
+      56,
+      3,
+      1,
+      412
+     ]
+    ],
+    "macro_f1_4": 0.909891531624132,
+    "macro_f1_4_ga": [
+     0.6739019040598294,
+     0.9464940718747624
+    ],
+    "oturum_dogrulugu": 0.8,
+    "oturum_dogrulugu_4": 0.975,
+    "cracking_ls": 219,
+    "ls_cracking": 94,
+    "sentetik_kare": 335,
+    "ad": "Ana ayar — Cracking + Warping, 1/3, kayma %6–14 (335 sentetik kare)"
+   },
+   "yalniz_warping": {
+    "tohum_sayisi": 1,
+    "kare": 1895,
+    "oturum_sayisi": 40,
+    "dogruluk": 0.6649076517150396,
+    "macro_f1": 0.6950097116840046,
+    "macro_f1_std": 0.0,
+    "macro_f1_ga": [
+     0.510722567446127,
+     0.7485828754960691
+    ],
+    "sinif_f1": {
+     "Cracking": 0.5013525698827773,
+     "Layer_shifting": 0.18345864661654135,
+     "Off_platform": 0.967391304347826,
+     "Stringing": 0.9501187648456056,
+     "Warping": 0.8727272727272727
+    },
+    "sinif_duyarlilik": {
+     "Cracking": 0.5927505330490405,
+     "Layer_shifting": 0.16991643454038996,
+     "Off_platform": 0.978021978021978,
+     "Stringing": 0.9049773755656109,
+     "Warping": 0.8089887640449438
+    },
+    "karisiklik": [
+     [
+      278,
+      172,
+      0,
+      0,
+      19
+     ],
+     [
+      294,
+      61,
+      2,
+      0,
+      2
+     ],
+     [
+      0,
+      1,
+      89,
+      0,
+      1
+     ],
+     [
+      38,
+      2,
+      0,
+      400,
+      2
+     ],
+     [
+      30,
+      70,
+      2,
+      0,
+      432
+     ]
+    ],
+    "macro_f1_4": 0.9244477233043024,
+    "macro_f1_4_ga": [
+     0.6868815312139027,
+     0.9631399186313444
+    ],
+    "oturum_dogrulugu": 0.775,
+    "oturum_dogrulugu_4": 0.95,
+    "cracking_ls": 172,
+    "ls_cracking": 294,
+    "sentetik_kare": 178,
+    "ad": "Yalnız Warping, 1/3, kayma %6–14 (178 sentetik kare)"
+   },
+   "yalniz_warping_hepsi": {
+    "tohum_sayisi": 1,
+    "kare": 1895,
+    "oturum_sayisi": 40,
+    "dogruluk": 0.6617414248021108,
+    "macro_f1": 0.6871509705111658,
+    "macro_f1_std": 0.0,
+    "macro_f1_ga": [
+     0.5004761485665651,
+     0.729817957563908
+    ],
+    "sinif_f1": {
+     "Cracking": 0.5075421472937001,
+     "Layer_shifting": 0.13953488372093023,
+     "Off_platform": 0.9617486338797814,
+     "Stringing": 0.9587750294464076,
+     "Warping": 0.8681541582150102
+    },
+    "sinif_duyarlilik": {
+     "Cracking": 0.6098081023454158,
+     "Layer_shifting": 0.12534818941504178,
+     "Off_platform": 0.967032967032967,
+     "Stringing": 0.920814479638009,
+     "Warping": 0.8014981273408239
+    },
+    "karisiklik": [
+     [
+      286,
+      168,
+      0,
+      0,
+      15
+     ],
+     [
+      305,
+      45,
+      2,
+      0,
+      7
+     ],
+     [
+      0,
+      2,
+      88,
+      0,
+      1
+     ],
+     [
+      33,
+      1,
+      0,
+      407,
+      1
+     ],
+     [
+      34,
+      70,
+      2,
+      0,
+      428
+     ]
+    ],
+    "macro_f1_4": 0.9240317578683698,
+    "macro_f1_4_ga": [
+     0.6866025135945537,
+     0.9579736560347409
+    ],
+    "oturum_dogrulugu": 0.8,
+    "oturum_dogrulugu_4": 1.0,
+    "cracking_ls": 168,
+    "ls_cracking": 305,
+    "sentetik_kare": 534,
+    "ad": "Yalnız Warping, hepsi, kayma %6–14 (534 sentetik kare)"
+   },
+   "buyuk_kayma": {
+    "tohum_sayisi": 1,
+    "kare": 1895,
+    "oturum_sayisi": 40,
+    "dogruluk": 0.6923482849604221,
+    "macro_f1": 0.7301111436311262,
+    "macro_f1_std": 0.0,
+    "macro_f1_ga": [
+     0.5365218237463859,
+     0.7861967365490886
+    ],
+    "sinif_f1": {
+     "Cracking": 0.47875647668393784,
+     "Layer_shifting": 0.39644218551461247,
+     "Off_platform": 0.9617486338797814,
+     "Stringing": 0.9613130128956624,
+     "Warping": 0.8522954091816367
+    },
+    "sinif_duyarlilik": {
+     "Cracking": 0.4925373134328358,
+     "Layer_shifting": 0.43454038997214484,
+     "Off_platform": 0.967032967032967,
+     "Stringing": 0.9276018099547512,
+     "Warping": 0.799625468164794
+    },
+    "karisiklik": [
+     [
+      231,
+      224,
+      0,
+      0,
+      14
+     ],
+     [
+      178,
+      156,
+      1,
+      0,
+      24
+     ],
+     [
+      0,
+      2,
+      88,
+      0,
+      1
+     ],
+     [
+      29,
+      1,
+      0,
+      410,
+      2
+     ],
+     [
+      58,
+      45,
+      3,
+      1,
+      427
+     ]
+    ],
+    "macro_f1_4": 0.9190104968659825,
+    "macro_f1_4_ga": [
+     0.6814512407936203,
+     0.9511355101108948
+    ],
+    "oturum_dogrulugu": 0.775,
+    "oturum_dogrulugu_4": 0.975,
+    "cracking_ls": 224,
+    "ls_cracking": 178,
+    "sentetik_kare": 335,
+    "ad": "Cracking + Warping, 1/3, kayma %12–25 (335 sentetik kare)"
+   },
+   "ls_disi_tum_siniflar": {
+    "tohum_sayisi": 1,
+    "kare": 1895,
+    "oturum_sayisi": 40,
+    "dogruluk": 0.7018469656992085,
+    "macro_f1": 0.7394498978235198,
+    "macro_f1_std": 0.0,
+    "macro_f1_ga": [
+     0.5583022259906619,
+     0.7998341601465825
+    ],
+    "sinif_f1": {
+     "Cracking": 0.49667405764966743,
+     "Layer_shifting": 0.5016872890888638,
+     "Off_platform": 0.9325842696629213,
+     "Stringing": 0.9390681003584229,
+     "Warping": 0.8272357723577236
+    },
+    "sinif_duyarlilik": {
+     "Cracking": 0.47761194029850745,
+     "Layer_shifting": 0.6211699164345403,
+     "Off_platform": 0.9120879120879121,
+     "Stringing": 0.8891402714932126,
+     "Warping": 0.7621722846441947
+    },
+    "karisiklik": [
+     [
+      224,
+      221,
+      0,
+      1,
+      23
+     ],
+     [
+      118,
+      223,
+      2,
+      0,
+      16
+     ],
+     [
+      0,
+      6,
+      83,
+      0,
+      2
+     ],
+     [
+      37,
+      10,
+      0,
+      393,
+      2
+     ],
+     [
+      54,
+      70,
+      2,
+      1,
+      407
+     ]
+    ],
+    "macro_f1_4": 0.894152521356911,
+    "macro_f1_4_ga": [
+     0.6682393568761161,
+     0.9387358527577131
+    ],
+    "oturum_dogrulugu": 0.75,
+    "oturum_dogrulugu_4": 0.925,
+    "cracking_ls": 221,
+    "ls_cracking": 118,
+    "sentetik_kare": 512,
+    "ad": "Layer_shifting dışı tüm sınıflar, 1/3, kayma %6–14 (512 sentetik kare)"
+   },
+   "sentetik_yok": {
+    "tohum_sayisi": 1,
+    "kare": 1895,
+    "oturum_sayisi": 40,
+    "dogruluk": 0.6569920844327177,
+    "macro_f1": 0.659817196266036,
+    "macro_f1_std": 0.0,
+    "macro_f1_ga": [
+     0.4762764499289135,
+     0.7099989872048484
+    ],
+    "sinif_f1": {
+     "Cracking": 0.5064157399486741,
+     "Layer_shifting": 0.0,
+     "Off_platform": 0.9565217391304348,
+     "Stringing": 0.95260663507109,
+     "Warping": 0.8835418671799807
+    },
+    "sinif_duyarlilik": {
+     "Cracking": 0.6311300639658849,
+     "Layer_shifting": 0.0,
+     "Off_platform": 0.967032967032967,
+     "Stringing": 0.9095022624434389,
+     "Warping": 0.8595505617977528
+    },
+    "karisiklik": [
+     [
+      296,
+      160,
+      0,
+      0,
+      13
+     ],
+     [
+      329,
+      0,
+      2,
+      0,
+      28
+     ],
+     [
+      0,
+      0,
+      88,
+      0,
+      3
+     ],
+     [
+      38,
+      0,
+      0,
+      402,
+      2
+     ],
+     [
+      37,
+      35,
+      3,
+      0,
+      459
+     ]
+    ],
+    "macro_f1_4": 0.925967908575208,
+    "macro_f1_4_ga": [
+     0.6878930718343379,
+     0.9664613973484028
+    ],
+    "oturum_dogrulugu": 0.8,
+    "oturum_dogrulugu_4": 0.95,
+    "cracking_ls": 160,
+    "ls_cracking": 329,
+    "sentetik_kare": 0,
+    "ad": "Sentetik yok (A08, nesne kırpma)"
+   },
+   "ana_large": {
+    "tohum_sayisi": 1,
+    "kare": 1895,
+    "oturum_sayisi": 40,
+    "dogruluk": 0.7039577836411609,
+    "macro_f1": 0.7440572684004507,
+    "macro_f1_std": 0.0,
+    "macro_f1_ga": [
+     0.5463741273939422,
+     0.8162412431718229
+    ],
+    "sinif_f1": {
+     "Cracking": 0.450828729281768,
+     "Layer_shifting": 0.48642266824085006,
+     "Off_platform": 0.9726775956284153,
+     "Stringing": 0.9792147806004619,
+     "Warping": 0.8311425682507584
+    },
+    "sinif_duyarlilik": {
+     "Cracking": 0.4349680170575693,
+     "Layer_shifting": 0.5738161559888579,
+     "Off_platform": 0.978021978021978,
+     "Stringing": 0.9592760180995475,
+     "Warping": 0.7696629213483146
+    },
+    "karisiklik": [
+     [
+      204,
+      241,
+      0,
+      0,
+      24
+     ],
+     [
+      132,
+      206,
+      3,
+      0,
+      18
+     ],
+     [
+      0,
+      1,
+      89,
+      0,
+      1
+     ],
+     [
+      10,
+      7,
+      0,
+      424,
+      1
+     ],
+     [
+      90,
+      33,
+      0,
+      0,
+      411
+     ]
+    ],
+    "macro_f1_4": 0.9192176402294979,
+    "macro_f1_4_ga": [
+     0.6810903173440829,
+     0.9515477301860127
+    ],
+    "oturum_dogrulugu": 0.75,
+    "oturum_dogrulugu_4": 0.875,
+    "cracking_ls": 241,
+    "ls_cracking": 132,
+    "sentetik_kare": 335,
+    "ad": "DINOv2-large, ana ayar"
+   }
+  },
+  "eslestirilmis": {
+   "ana_sentetiksiz": {
+    "5": {
+     "a": 0.659817196266036,
+     "b": 0.7647570935276813,
+     "fark": 0.10493989726164532,
+     "alt": 0.014660544993708653,
+     "ust": 0.17216304344966019,
+     "p": 0.022
+    },
+    "4": {
+     "a": 0.925967908575208,
+     "b": 0.909891531624132,
+     "fark": -0.016076376951076,
+     "alt": -0.04146134759746214,
+     "ust": 0.015436851073499994,
+     "p": 0.359
+    }
+   },
+   "ana_large": {
+    "5": {
+     "a": 0.7647570935276813,
+     "b": 0.7440572684004507,
+     "fark": -0.020699825127230564,
+     "alt": -0.0847078149200113,
+     "ust": 0.03721551306715391,
+     "p": 0.492
+    },
+    "4": {
+     "a": 0.909891531624132,
+     "b": 0.9192176402294979,
+     "fark": 0.009326108605365868,
+     "alt": -0.03747004748373604,
+     "ust": 0.05572467546541217,
+     "p": 0.597
+    }
+   },
+   "ana_esa": {
+    "5": {
+     "a": 0.5776727557892858,
+     "b": 0.7647570935276813,
+     "fark": 0.1870843377383955,
+     "alt": 0.06857417352908785,
+     "ust": 0.30194571721571667,
+     "p": 0.003
+    },
+    "4": {
+     "a": 0.7138039490285537,
+     "b": 0.909891531624132,
+     "fark": 0.19608758259557835,
+     "alt": 0.0930371554785142,
+     "ust": 0.30421948929473996,
+     "p": 0.001
+    }
+   }
+  },
+  "esa_notu": "EfficientNet-B0 tam kare: A07, 2 tohum (gun_tam_t42, gun_tam_t1042)",
+  "gun_duzeni": [
+   {
+    "gun": "20231128",
+    "Cracking": 90,
+    "Layer_shifting": 221,
+    "diger": {}
+   },
+   {
+    "gun": "20231130",
+    "Cracking": 167,
+    "Layer_shifting": 0,
+    "diger": {}
+   },
+   {
+    "gun": "20231228",
+    "Cracking": 0,
+    "Layer_shifting": 0,
+    "diger": {
+     "Off_platform": 22,
+     "Stringing": 24,
+     "Warping": 173
+    }
+   },
+   {
+    "gun": "20240102",
+    "Cracking": 0,
+    "Layer_shifting": 0,
+    "diger": {
+     "Off_platform": 69,
+     "Warping": 209
+    }
+   },
+   {
+    "gun": "20240103",
+    "Cracking": 0,
+    "Layer_shifting": 0,
+    "diger": {
+     "Stringing": 184,
+     "Warping": 36
+    }
+   },
+   {
+    "gun": "20240117",
+    "Cracking": 0,
+    "Layer_shifting": 0,
+    "diger": {
+     "Warping": 116
+    }
+   },
+   {
+    "gun": "20240118",
+    "Cracking": 106,
+    "Layer_shifting": 138,
+    "diger": {
+     "Stringing": 195
+    }
+   },
+   {
+    "gun": "20240124",
+    "Cracking": 106,
+    "Layer_shifting": 0,
+    "diger": {
+     "Stringing": 39
+    }
+   }
+  ],
+  "sekiller": [
+   "a09_sentetik_ornek.png",
+   "a09_karisiklik.png"
+  ]
+ },
+ "rapor": {
+  "varyant_tablosu": "| Varyant | Macro-F1 | Cracking F1 | Layer_shifting F1 | Cracking→LS | LS→Cracking |\n| :--- | ---: | ---: | ---: | ---: | ---: |\n| **Ana ayar** — Cracking + Warping, 1/3, kayma %6–14 (335 sentetik kare) | **0,765** | 0,52 | 0,55 | 219 | 94 |\n| Yalnız Warping, 1/3, kayma %6–14 (178 sentetik kare) | 0,695 | 0,50 | 0,18 | 172 | 294 |\n| Yalnız Warping, hepsi, kayma %6–14 (534 sentetik kare) | 0,687 | 0,51 | 0,14 | 168 | 305 |\n| Cracking + Warping, 1/3, kayma %12–25 (335 sentetik kare) | 0,730 | 0,48 | 0,40 | 224 | 178 |\n| Layer_shifting dışı tüm sınıflar, 1/3, kayma %6–14 (512 sentetik kare) | 0,739 | 0,50 | 0,50 | 221 | 118 |\n| Sentetik yok (A08, nesne kırpma) | 0,660 | 0,51 | 0,00 | 160 | 329 |\n| DINOv2-**large**, ana ayar | 0,744 | 0,45 | 0,49 | 241 | 132 |",
+  "baslik_satirlari": [
+   [
+    "**DINOv2 (dondurulmuş) + nesne kırpma + sentetik kayma**",
+    "–",
+    "0,765 [0,574–0,822]",
+    "0,910 [0,674–0,946]",
+    "0,55",
+    "%80,0 / %97,5"
+   ]
+  ],
+  "eslestirilmis": "- **Ana ayar − sentetiksiz nesne kırpma:** 5 sınıf +0,105 [+0,015, +0,172] (0,660 → 0,765; p = 0,022); 4 sınıf −0,016 [−0,041, +0,015] (0,926 → 0,910; p = 0,359)\n- **Ana ayar − EfficientNet-B0 tam kare (2 tohum ortalaması):** 5 sınıf +0,187 [+0,069, +0,302] (0,578 → 0,765; p = 0,003); 4 sınıf +0,196 [+0,093, +0,304] (0,714 → 0,910; p = 0,001)\n- **DINOv2-large − DINOv2-base (ikisi de ana ayar):** 5 sınıf −0,021 [−0,085, +0,037] (0,765 → 0,744; p = 0,492); 4 sınıf +0,009 [−0,037, +0,056] (0,910 → 0,919; p = 0,597)\n- Fark = ikinci yöntem − birinci yöntem; köşeli parantez %95 eşleştirilmiş bootstrap aralığı (2000 tekrar, oturumlar yeniden örneklenir), p iki yönlü.",
+  "gun_duzeni_tablosu": "| Gün | Cracking | Layer_shifting | Diğer sınıflar |\n| :--- | ---: | ---: | :--- |\n| 28.11.2023 | 90 | 221 | – |\n| 30.11.2023 | 167 | – | – |\n| 18.01.2024 | 106 | 138 | Stringing 195 |\n| 24.01.2024 | 106 | – | Stringing 39 |\n| diğer 4 gün | – | – | Off_platform 91, Stringing 208, Warping 534 |",
+  "sentetik_kare": 335,
+  "macro_f1_ana": "0,765",
+  "macro_f1_4_ana": "0,910",
+  "macro_f1_sentetiksiz": "0,660",
+  "macro_f1_large": "0,744",
+  "ls_f1_ana": "0,55",
+  "ls_f1_sentetiksiz": "0,00"
+ }
+}

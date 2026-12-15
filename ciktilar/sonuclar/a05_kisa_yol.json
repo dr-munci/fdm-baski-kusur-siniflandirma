@@ -1,0 +1,330 @@
+{
+ "asama": "a05_kisa_yol",
+ "tarih": "2026-12-14T23:20:44",
+ "sure_sn": 59.5,
+ "hizli": false,
+ "ayar": {
+  "bolme": "oturum",
+  "onisleme": {
+   "kirpma": null,
+   "boyut": [
+    224,
+    224
+   ],
+   "kafa_maskesi": false,
+   "nesne_maskesi": false
+  },
+  "katlama_etiketi": "oturum_tam_224",
+  "ana_model": "efficientnet_b0",
+  "gri_modeller": [
+   "mobilenet_v2",
+   "efficientnet_b0"
+  ],
+  "ust_bant": 0.3,
+  "test_kare": 297,
+  "not": "Görülmüş gün: sınıfın aynı gün çekilmiş bir oturumu katlamanın eğitim + doğrulama verisinde var. Grad-CAM tahmin edilen sınıf için, son evrişim bloğunda hesaplanır."
+ },
+ "sonuc": {
+  "gun_etkisi": {
+   "basit_cnn": {
+    "gorulmus": {
+     "dogru": 654,
+     "toplam": 1440,
+     "dogruluk": 0.45416666666666666,
+     "sinif": {
+      "Cracking": {
+       "dogru": 111,
+       "toplam": 273
+      },
+      "Layer_shifting": {
+       "dogru": 21,
+       "toplam": 221
+      },
+      "Off_platform": {
+       "dogru": 13,
+       "toplam": 69
+      },
+      "Stringing": {
+       "dogru": 285,
+       "toplam": 379
+      },
+      "Warping": {
+       "dogru": 224,
+       "toplam": 498
+      }
+     }
+    },
+    "yeni": {
+     "dogru": 34,
+     "toplam": 455,
+     "dogruluk": 0.07472527472527472,
+     "sinif": {
+      "Cracking": {
+       "dogru": 1,
+       "toplam": 196
+      },
+      "Layer_shifting": {
+       "dogru": 0,
+       "toplam": 138
+      },
+      "Off_platform": {
+       "dogru": 0,
+       "toplam": 22
+      },
+      "Stringing": {
+       "dogru": 25,
+       "toplam": 63
+      },
+      "Warping": {
+       "dogru": 8,
+       "toplam": 36
+      }
+     }
+    }
+   },
+   "mobilenet_v2": {
+    "gorulmus": {
+     "dogru": 841,
+     "toplam": 1440,
+     "dogruluk": 0.5840277777777778,
+     "sinif": {
+      "Cracking": {
+       "dogru": 136,
+       "toplam": 273
+      },
+      "Layer_shifting": {
+       "dogru": 41,
+       "toplam": 221
+      },
+      "Off_platform": {
+       "dogru": 66,
+       "toplam": 69
+      },
+      "Stringing": {
+       "dogru": 246,
+       "toplam": 379
+      },
+      "Warping": {
+       "dogru": 352,
+       "toplam": 498
+      }
+     }
+    },
+    "yeni": {
+     "dogru": 127,
+     "toplam": 455,
+     "dogruluk": 0.27912087912087913,
+     "sinif": {
+      "Cracking": {
+       "dogru": 30,
+       "toplam": 196
+      },
+      "Layer_shifting": {
+       "dogru": 2,
+       "toplam": 138
+      },
+      "Off_platform": {
+       "dogru": 16,
+       "toplam": 22
+      },
+      "Stringing": {
+       "dogru": 59,
+       "toplam": 63
+      },
+      "Warping": {
+       "dogru": 20,
+       "toplam": 36
+      }
+     }
+    }
+   },
+   "efficientnet_b0": {
+    "gorulmus": {
+     "dogru": 954,
+     "toplam": 1440,
+     "dogruluk": 0.6625,
+     "sinif": {
+      "Cracking": {
+       "dogru": 136,
+       "toplam": 273
+      },
+      "Layer_shifting": {
+       "dogru": 55,
+       "toplam": 221
+      },
+      "Off_platform": {
+       "dogru": 66,
+       "toplam": 69
+      },
+      "Stringing": {
+       "dogru": 276,
+       "toplam": 379
+      },
+      "Warping": {
+       "dogru": 421,
+       "toplam": 498
+      }
+     }
+    },
+    "yeni": {
+     "dogru": 144,
+     "toplam": 455,
+     "dogruluk": 0.31648351648351647,
+     "sinif": {
+      "Cracking": {
+       "dogru": 73,
+       "toplam": 196
+      },
+      "Layer_shifting": {
+       "dogru": 9,
+       "toplam": 138
+      },
+      "Off_platform": {
+       "dogru": 5,
+       "toplam": 22
+      },
+      "Stringing": {
+       "dogru": 52,
+       "toplam": 63
+      },
+      "Warping": {
+       "dogru": 5,
+       "toplam": 36
+      }
+     }
+    }
+   }
+  },
+  "gri_ton": {
+   "mobilenet_v2": {
+    "renkli": {
+     "dogruluk": 0.8080808080808081,
+     "macro_f1": 0.7396264352629891,
+     "sinif_f1": {
+      "Cracking": 0.7333333333333333,
+      "Layer_shifting": 0.26229508196721313,
+      "Off_platform": 0.7777777777777778,
+      "Stringing": 0.9929078014184397,
+      "Warping": 0.9318181818181818
+     }
+    },
+    "gri": {
+     "dogruluk": 0.734006734006734,
+     "macro_f1": 0.5805178094079696,
+     "sinif_f1": {
+      "Cracking": 0.8513513513513513,
+      "Layer_shifting": 0.14035087719298245,
+      "Off_platform": 0.2222222222222222,
+      "Stringing": 0.9565217391304348,
+      "Warping": 0.7321428571428571
+     }
+    },
+    "macro_f1_farki": -0.1591086258550195
+   },
+   "efficientnet_b0": {
+    "renkli": {
+     "dogruluk": 0.7912457912457912,
+     "macro_f1": 0.705012484059709,
+     "sinif_f1": {
+      "Cracking": 0.7263157894736842,
+      "Layer_shifting": 0.03636363636363636,
+      "Off_platform": 0.8421052631578947,
+      "Stringing": 0.9784172661870504,
+      "Warping": 0.9418604651162791
+     }
+    },
+    "gri": {
+     "dogruluk": 0.7104377104377104,
+     "macro_f1": 0.5342358016097071,
+     "sinif_f1": {
+      "Cracking": 0.6781609195402298,
+      "Layer_shifting": 0.07272727272727272,
+      "Off_platform": 0.16,
+      "Stringing": 0.9361702127659575,
+      "Warping": 0.8241206030150754
+     }
+    },
+    "macro_f1_farki": -0.17077668245000188
+   }
+  },
+  "ust_bant_dikkat": {
+   "mobilenet_v2": {
+    "ortalama": 0.3065473232010649,
+    "medyan": 0.3168986141681671,
+    "kare": 297,
+    "alan_payi": 0.3,
+    "sinif": {
+     "Cracking": 0.3461442426710889,
+     "Layer_shifting": 0.3982948348945323,
+     "Off_platform": 0.11458836567842147,
+     "Stringing": 0.15684737290032733,
+     "Warping": 0.3950471765384441
+    }
+   },
+   "efficientnet_b0": {
+    "ortalama": 0.24469438901638318,
+    "medyan": 0.2223813384771347,
+    "kare": 297,
+    "alan_payi": 0.3,
+    "sinif": {
+     "Cracking": 0.18137613230425378,
+     "Layer_shifting": 0.2339031089026973,
+     "Off_platform": 0.14359707693273033,
+     "Stringing": 0.2012223253997279,
+     "Warping": 0.36971335172108033
+    }
+   }
+  },
+  "gradcam_ornekleri": [
+   {
+    "sinif": "Cracking",
+    "yol": "Cracking/Image_20231130113401747.jpg",
+    "tahmin": "Cracking",
+    "olasilik": 0.6636927723884583
+   },
+   {
+    "sinif": "Layer_shifting",
+    "yol": "Layer_shifting/Image_20231128180636984.jpg",
+    "tahmin": "Cracking",
+    "olasilik": 0.7327398657798767
+   },
+   {
+    "sinif": "Off_platform",
+    "yol": "Off_platform/Image_20231228113332862.jpg",
+    "tahmin": "Off_platform",
+    "olasilik": 0.7941798567771912
+   },
+   {
+    "sinif": "Stringing",
+    "yol": "Stringing/Image_20240118112925157.jpg",
+    "tahmin": "Stringing",
+    "olasilik": 0.9429067969322205
+   },
+   {
+    "sinif": "Warping",
+    "yol": "Warping/Image_20240117132719529.jpg",
+    "tahmin": "Warping",
+    "olasilik": 0.7071502804756165
+   }
+  ],
+  "sekiller": [
+   "a05_gradcam.png"
+  ]
+ },
+ "rapor": {
+  "gun_tablosu": "| Sınıf | Görülmüş gün: doğruluk (doğru/kare) | Yeni gün: doğruluk (doğru/kare) |\n| :--- | ---: | ---: |\n| Cracking | %49,8 (136/273) | %37,2 (73/196) |\n| Layer_shifting | %24,9 (55/221) | %6,5 (9/138) |\n| Off_platform | %95,7 (66/69) | %22,7 (5/22) |\n| Stringing | %72,8 (276/379) | %82,5 (52/63) |\n| Warping | %84,5 (421/498) | %13,9 (5/36) |\n| **Toplam** | **%66,2 (954/1440)** | **%31,6 (144/455)** |",
+  "gri_ton_tablosu": "| Model | Test girişi | Macro-F1 | Cracking | Layer_shifting | Off_platform | Stringing | Warping |\n| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |\n| MobileNetV2 | Renkli | 0,740 | 0,73 | 0,26 | 0,78 | 0,99 | 0,93 |\n|  | Gri ton | 0,581 | 0,85 | 0,14 | 0,22 | 0,96 | 0,73 |\n|  | Fark | −0,159 | +0,12 | −0,12 | −0,56 | −0,04 | −0,20 |\n| EfficientNet-B0 | Renkli | 0,705 | 0,73 | 0,04 | 0,84 | 0,98 | 0,94 |\n|  | Gri ton | 0,534 | 0,68 | 0,07 | 0,16 | 0,94 | 0,82 |\n|  | Fark | −0,171 | −0,05 | +0,04 | −0,68 | −0,04 | −0,12 |",
+  "ust_bant_dikkat_orani": "%24,5",
+  "ust_bant_dikkat_metni": "EfficientNet-B0 için Grad-CAM enerjisinin ortalama %24,5 kadarı karenin üst %30 bandına (yalnızca baskı kafası) düşer (297 test karesi; eşit dağılmış dikkat %30 verirdi).",
+  "ust_bant_dikkat_tablosu": "| Model | Üst bant dikkat oranı (ort.) | Cracking | Layer_shifting | Off_platform | Stringing | Warping |\n| :--- | ---: | ---: | ---: | ---: | ---: | ---: |\n| MobileNetV2 | %30,7 | %34,6 | %39,8 | %11,5 | %15,7 | %39,5 |\n| EfficientNet-B0 | %24,5 | %18,1 | %23,4 | %14,4 | %20,1 | %37,0 |",
+  "gorulmus_gun_dogruluk": "%66,2",
+  "yeni_gun_dogruluk": "%31,6",
+  "gun_farki_puan": "+34,6",
+  "gorulmus_gun_kare": 1440,
+  "yeni_gun_kare": 455,
+  "mobilenet_v2_renkli_macro_f1": "0,740",
+  "mobilenet_v2_gri_macro_f1": "0,581",
+  "efficientnet_b0_renkli_macro_f1": "0,705",
+  "efficientnet_b0_gri_macro_f1": "0,534"
+ }
+}

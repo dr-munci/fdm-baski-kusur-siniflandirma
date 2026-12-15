@@ -1,0 +1,361 @@
+{
+ "asama": "a16_son_model",
+ "tarih": "2026-12-14T22:43:27",
+ "sure_sn": 17.0,
+ "hizli": false,
+ "ayar": {
+  "dino": "facebook/dinov2-base",
+  "C": 0.1,
+  "esik": 0.7,
+  "ood_k": 10,
+  "ood_yuzdelik": 0.95,
+  "sentetik_varyant": "ana",
+  "bolme": "oturum",
+  "test_oturumlari": [
+   "Cracking_03",
+   "Cracking_07",
+   "Layer_shifting_03",
+   "Off_platform_01",
+   "Stringing_01",
+   "Stringing_06",
+   "Warping_01",
+   "Warping_11",
+   "Warping_13",
+   "Warping_14"
+  ],
+  "modeller": {
+   "ana": "ciktilar/agirliklar/ana_model.joblib",
+   "kusursuz": "ciktilar/agirliklar/kusursuz_model.joblib"
+  }
+ },
+ "sonuc": {
+  "modeller": {
+   "ana": {
+    "dosya": "ana_model.joblib",
+    "kunye": {
+     "tarih": "2026-12-14T22:43:20",
+     "hizli": false,
+     "dino": "facebook/dinov2-base",
+     "giris": "obje",
+     "dino_boyutu": [
+      336,
+      336
+     ],
+     "C": 0.1,
+     "test_haric": true,
+     "test_oturumlari": [
+      "Cracking_03",
+      "Cracking_07",
+      "Layer_shifting_03",
+      "Off_platform_01",
+      "Stringing_01",
+      "Stringing_06",
+      "Warping_01",
+      "Warping_11",
+      "Warping_13",
+      "Warping_14"
+     ],
+     "egitim_oturumlari": [
+      "Cracking_01",
+      "Cracking_02",
+      "Cracking_04",
+      "Cracking_05",
+      "Cracking_06",
+      "Cracking_08",
+      "Layer_shifting_01",
+      "Layer_shifting_02",
+      "Layer_shifting_04",
+      "Layer_shifting_05",
+      "Off_platform_02",
+      "Off_platform_03",
+      "Stringing_02",
+      "Stringing_03",
+      "Stringing_04",
+      "Stringing_05",
+      "Stringing_07",
+      "Stringing_08",
+      "Stringing_09",
+      "Warping_02",
+      "Warping_03",
+      "Warping_04",
+      "Warping_05",
+      "Warping_06",
+      "Warping_07",
+      "Warping_08",
+      "Warping_09",
+      "Warping_10",
+      "Warping_12",
+      "Warping_15"
+     ],
+     "gercek_kare": 1598,
+     "sentetik_kare": 285,
+     "sentetik_varyant": "ana",
+     "ood": "kosinüs kNN, k=10",
+     "ood_yuzdelik": 0.95,
+     "ood_esik_kaynagi": "bizim tüm karelerin gün bazlı katlama dışı uzaklıkları (A13 ile aynı; etiket kullanılmaz)",
+     "ad": "ana",
+     "baslik": "DINOv2 + nesne kırpma + sentetik kayma (5 sınıf)",
+     "deneysel": false,
+     "dis_kare": 0,
+     "egitim_ornegi": 1883,
+     "ood_referans_kare": 1598,
+     "ood_esigi_test_haric": 0.4353986620903015,
+     "sinif_dagilimi": {
+      "Cracking": 400,
+      "Layer_shifting": 591,
+      "Off_platform": 69,
+      "Stringing": 371,
+      "Warping": 452
+     },
+     "test": {
+      "kare": 297,
+      "macro_f1": 0.9192925592925592,
+      "dogruluk": 0.9225589225589226,
+      "esik_kapsama": 0.8855218855218855,
+      "esik_dogruluk": 0.9771863117870723,
+      "ood_red": 0.07407407407407407
+     }
+    },
+    "ood_esigi": 0.3398574471473694,
+    "ood_esigi_test_haric": 0.4353986620903015,
+    "test": {
+     "kare": 297,
+     "macro_f1": 0.9192925592925592,
+     "dogruluk": 0.9225589225589226,
+     "sinif_f1": {
+      "Cracking": 0.8811188811188811,
+      "Layer_shifting": 0.8,
+      "Off_platform": 0.9523809523809523,
+      "Stringing": 1.0,
+      "Warping": 0.9629629629629629
+     },
+     "sinif_duyarlilik": {
+      "Cracking": 0.9130434782608695,
+      "Layer_shifting": 0.7924528301886793,
+      "Off_platform": 0.9090909090909091,
+      "Stringing": 1.0,
+      "Warping": 0.9512195121951219
+     },
+     "karisiklik": [
+      [
+       63,
+       6,
+       0,
+       0,
+       0
+      ],
+      [
+       11,
+       42,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       20,
+       0,
+       2
+      ],
+      [
+       0,
+       0,
+       0,
+       71,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0,
+       78
+      ]
+     ],
+     "macro_f1_4": 0.9748037207714626,
+     "esik": 0.7,
+     "esik_kapsama": 0.8855218855218855,
+     "esik_dogruluk": 0.9771863117870723,
+     "ood_red": 0.07407407407407407,
+     "ood_uzaklik_ortanca": 0.22263872623443604,
+     "ood_uzaklik_en_buyuk": 0.36919164657592773,
+     "karar_kesin": 0.8114478114478114,
+     "karar_kesin_dogruluk": 0.975103734439834,
+     "karar_emin_degil": 0.11447811447811448,
+     "karar_benzemiyor": 0.07407407407407407,
+     "kusursuz_denen": 0.0,
+     "ood_red_test_haric_esikle": 0.0
+    }
+   },
+   "kusursuz": {
+    "dosya": "kusursuz_model.joblib",
+    "kunye": {
+     "tarih": "2026-12-14T22:43:20",
+     "hizli": false,
+     "dino": "facebook/dinov2-base",
+     "giris": "obje",
+     "dino_boyutu": [
+      336,
+      336
+     ],
+     "C": 0.1,
+     "test_haric": true,
+     "test_oturumlari": [
+      "Cracking_03",
+      "Cracking_07",
+      "Layer_shifting_03",
+      "Off_platform_01",
+      "Stringing_01",
+      "Stringing_06",
+      "Warping_01",
+      "Warping_11",
+      "Warping_13",
+      "Warping_14"
+     ],
+     "egitim_oturumlari": [
+      "Cracking_01",
+      "Cracking_02",
+      "Cracking_04",
+      "Cracking_05",
+      "Cracking_06",
+      "Cracking_08",
+      "Layer_shifting_01",
+      "Layer_shifting_02",
+      "Layer_shifting_04",
+      "Layer_shifting_05",
+      "Off_platform_02",
+      "Off_platform_03",
+      "Stringing_02",
+      "Stringing_03",
+      "Stringing_04",
+      "Stringing_05",
+      "Stringing_07",
+      "Stringing_08",
+      "Stringing_09",
+      "Warping_02",
+      "Warping_03",
+      "Warping_04",
+      "Warping_05",
+      "Warping_06",
+      "Warping_07",
+      "Warping_08",
+      "Warping_09",
+      "Warping_10",
+      "Warping_12",
+      "Warping_15"
+     ],
+     "gercek_kare": 1598,
+     "sentetik_kare": 285,
+     "sentetik_varyant": "ana",
+     "ood": "kosinüs kNN, k=10",
+     "ood_yuzdelik": 0.95,
+     "ood_esik_kaynagi": "bizim tüm karelerin gün bazlı katlama dışı uzaklıkları (A13 ile aynı; etiket kullanılmaz)",
+     "ad": "kusursuz",
+     "baslik": "DINOv2 + Kusursuz sınıfı (6 sınıf, deneysel)",
+     "deneysel": true,
+     "dis_kare": 600,
+     "egitim_ornegi": 2483,
+     "ood_referans_kare": 2198,
+     "ood_esigi_test_haric": 0.42867824733257276,
+     "sinif_dagilimi": {
+      "Cracking": 400,
+      "Layer_shifting": 591,
+      "Off_platform": 69,
+      "Stringing": 671,
+      "Warping": 452,
+      "Kusursuz": 300
+     },
+     "test": {
+      "kare": 297,
+      "macro_f1": 0.9238250855897915,
+      "dogruluk": 0.9259259259259259,
+      "esik_kapsama": 0.8619528619528619,
+      "esik_dogruluk": 0.9765625,
+      "ood_red": 0.07744107744107744
+     }
+    },
+    "ood_esigi": 0.3384358406066894,
+    "ood_esigi_test_haric": 0.42867824733257276,
+    "test": {
+     "kare": 297,
+     "macro_f1": 0.9238250855897915,
+     "dogruluk": 0.9259259259259259,
+     "sinif_f1": {
+      "Cracking": 0.8823529411764706,
+      "Layer_shifting": 0.8214285714285714,
+      "Off_platform": 0.9523809523809523,
+      "Stringing": 1.0,
+      "Warping": 0.9629629629629629
+     },
+     "sinif_duyarlilik": {
+      "Cracking": 0.8695652173913043,
+      "Layer_shifting": 0.8679245283018868,
+      "Off_platform": 0.9090909090909091,
+      "Stringing": 1.0,
+      "Warping": 0.9512195121951219
+     },
+     "karisiklik": [
+      [
+       60,
+       9,
+       0,
+       0,
+       0
+      ],
+      [
+       7,
+       46,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       20,
+       0,
+       2
+      ],
+      [
+       0,
+       0,
+       0,
+       71,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0,
+       78
+      ]
+     ],
+     "macro_f1_4": 0.9748037207714626,
+     "esik": 0.7,
+     "esik_kapsama": 0.8619528619528619,
+     "esik_dogruluk": 0.9765625,
+     "ood_red": 0.07744107744107744,
+     "ood_uzaklik_ortanca": 0.22263872623443604,
+     "ood_uzaklik_en_buyuk": 0.36919164657592773,
+     "karar_kesin": 0.7946127946127947,
+     "karar_kesin_dogruluk": 0.9745762711864406,
+     "karar_emin_degil": 0.12794612794612795,
+     "karar_benzemiyor": 0.07744107744107744,
+     "kusursuz_denen": 0.0,
+     "ood_red_test_haric_esikle": 0.0
+    }
+   }
+  }
+ },
+ "rapor": {
+  "ozet": "Arayüz ve canlı izleme tek bir tahmin yolunu kullanır (`fdm/tahmin.py`): fotoğraf → nesne kutusu → nesne kırpması → dondurulmuş DINOv2 özelliği → ölçekleyici + lojistik regresyon; yanında \"eğitim verisine benzemiyor\" dedektörü. Modeller ana bölmenin **eğitim + doğrulama** kareleriyle eğitildi; **ana test kümesi (10 baskı, 297 kare) eğitimde, sentetik kaynaklarda ve dedektörde yoktur**. Hiperparametreler gün bazlı değerlendirmedeki ana modelle aynıdır; burada seçim yapılmadı.\n\n|  | Ana model (5 sınıf) | Kusursuz modeli (6 sınıf, deneysel) |\n| :--- | ---: | ---: |\n| Dosya | `ciktilar/agirliklar/ana_model.joblib` | `ciktilar/agirliklar/kusursuz_model.joblib` |\n| Eğitim örneği | 1.883 | 2.483 |\n| – gerçek kare (eğitim + doğrulama) | 1.598 | 1.598 |\n| – sentetik katman kayması | 285 | 285 |\n| – dış kare (nimbus kusursuz + İpliklenme) | – | 600 |\n| Ana test kümesi: macro-F1 (5 sınıf) | 0,919 | 0,924 |\n| Ana test kümesi: doğruluk | %92,3 | %92,6 |\n| Eşik 0,70: karar verilen kare / bunlarda doğruluk | %88,6 / %97,7 | %86,2 / %97,7 |\n| Dedektör eşiği (kosinüs uzaklığı) | 0,340 | 0,338 |\n| Dedektörün test karelerinde red oranı | %7,4 | %7,7 |\n| Test karelerine \"Kusursuz\" deme oranı | – | %0,0 |\n\nSınıf bazında F1 (ana model, test kümesi): Çatlama 0,88, Katman kayması 0,80, Platform dışı 0,95, İpliklenme 1,00, Eğilme 0,96.\n\nDedektör: DINOv2 özellik uzayında en yakın 10 eğitim karesine ortalama kosinüs uzaklığı; referans kümesinde test kareleri yoktur. Eşik 14. bölümdekiyle aynı hesaptır: bizim tüm karelerin gün bazlı katlama dışı uzaklıklarının 95. yüzdeliği. Bu hesaba test karelerinin özellikleri de girer (etiketleri değil), dış veriler girmez; bu yüzden test karelerindeki red oranı bağımsız bir ölçüm sayılmamalıdır. Yalnızca eğitim + doğrulama kareleriyle aynı hesap 0,435 verir (daha gevşek bir dedektör; 16. bölümde iki eşikle de sayım var). Test kümesi tek bir bölmedir (az sayıda baskı); başlık metriği bu değil, gün bazlı değerlendirmedir.",
+  "test_macro_f1": "0,919",
+  "test_dogruluk": "%92,3",
+  "test_kapsama": "%88,6",
+  "test_ood_red": "%7,4",
+  "ood_esigi": "0,340",
+  "egitim_ornegi": "1.883"
+ }
+}

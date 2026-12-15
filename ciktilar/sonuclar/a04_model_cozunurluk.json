@@ -1,0 +1,402 @@
+{
+ "asama": "a04_model_cozunurluk",
+ "tarih": "2026-12-14T23:19:33",
+ "sure_sn": 1742.1,
+ "hizli": false,
+ "ayar": {
+  "bolme": "oturum",
+  "katlama_sayisi": 3,
+  "tohum": 42,
+  "egitilen": [
+   {
+    "model": "resnet50",
+    "onisleme": "tam_224",
+    "parti": 32,
+    "katlama_etiketi": "oturum_tam_224"
+   },
+   {
+    "model": "convnext_tiny",
+    "onisleme": "tam_224",
+    "parti": 32,
+    "katlama_etiketi": "oturum_tam_224"
+   },
+   {
+    "model": "efficientnet_b0",
+    "onisleme": "tam_384",
+    "parti": 32,
+    "katlama_etiketi": "oturum_tam_384"
+   }
+  ],
+  "okunan": [
+   {
+    "model": "mobilenet_v2",
+    "onisleme": "tam_224",
+    "katlama_etiketi": "oturum_tam_224"
+   },
+   {
+    "model": "efficientnet_b0",
+    "onisleme": "tam_224",
+    "katlama_etiketi": "oturum_tam_224"
+   }
+  ],
+  "not": "384 px'te parti boyutu 32; diğer hiperparametreler 224 px ile aynı. Std katlamalar arası (ddof=0)."
+ },
+ "sonuc": {
+  "modeller": {
+   "mobilenet_v2": {
+    "parametre_milyon": 2.230277,
+    "tam_224": {
+     "katlama_sayisi": 3,
+     "katlama_macro_f1": [
+      0.5630973088481616,
+      0.33613770689884603,
+      0.4607249790532901
+     ],
+     "macro_f1_ort": 0.4533199982667659,
+     "macro_f1_std": 0.09280370155902379,
+     "katlama_dogruluk": [
+      0.5822784810126582,
+      0.4479166666666667,
+      0.4978165938864629
+     ],
+     "dogruluk_ort": 0.509337247188596,
+     "dogruluk_std": 0.05545459631066142,
+     "birlesik": {
+      "dogruluk": 0.5108179419525066,
+      "macro_f1": 0.4787842083113035,
+      "sinif_f1": {
+       "Cracking": 0.38559814169570267,
+       "Layer_shifting": 0.12665684830633284,
+       "Off_platform": 0.3685393258426966,
+       "Stringing": 0.7984293193717278,
+       "Warping": 0.7146974063400576
+      },
+      "karisiklik": [
+       [
+        166,
+        198,
+        56,
+        13,
+        36
+       ],
+       [
+        199,
+        43,
+        47,
+        4,
+        66
+       ],
+       [
+        0,
+        0,
+        82,
+        0,
+        9
+       ],
+       [
+        8,
+        3,
+        102,
+        305,
+        24
+       ],
+       [
+        19,
+        76,
+        67,
+        0,
+        372
+       ]
+      ],
+      "kare": 1895
+     }
+    },
+    "tam_384": null
+   },
+   "efficientnet_b0": {
+    "parametre_milyon": 4.013953,
+    "tam_224": {
+     "katlama_sayisi": 3,
+     "katlama_macro_f1": [
+      0.47505062612933857,
+      0.41290868800927,
+      0.574930178297896
+     ],
+     "macro_f1_ort": 0.4876298308121682,
+     "macro_f1_std": 0.06674038318577556,
+     "katlama_dogruluk": [
+      0.5332278481012658,
+      0.5746527777777778,
+      0.6259097525473072
+     ],
+     "dogruluk_ort": 0.5779301261421169,
+     "dogruluk_std": 0.03790813116084916,
+     "birlesik": {
+      "dogruluk": 0.5794195250659631,
+      "macro_f1": 0.5489977639446961,
+      "sinif_f1": {
+       "Cracking": 0.4309278350515464,
+       "Layer_shifting": 0.208130081300813,
+       "Off_platform": 0.5278810408921933,
+       "Stringing": 0.841025641025641,
+       "Warping": 0.7370242214532872
+      },
+      "karisiklik": [
+       [
+        209,
+        175,
+        14,
+        7,
+        64
+       ],
+       [
+        197,
+        64,
+        12,
+        1,
+        85
+       ],
+       [
+        0,
+        0,
+        71,
+        0,
+        20
+       ],
+       [
+        30,
+        0,
+        57,
+        328,
+        27
+       ],
+       [
+        65,
+        17,
+        24,
+        2,
+        426
+       ]
+      ],
+      "kare": 1895
+     }
+    },
+    "tam_384": {
+     "katlama_sayisi": 3,
+     "katlama_macro_f1": [
+      0.654748775760049,
+      0.3406822775543576,
+      0.5384223110947631
+     ],
+     "macro_f1_ort": 0.5112844548030565,
+     "macro_f1_std": 0.12964512783460955,
+     "katlama_dogruluk": [
+      0.6503164556962026,
+      0.4496527777777778,
+      0.6098981077147017
+     ],
+     "dogruluk_ort": 0.5699557803962273,
+     "dogruluk_std": 0.08665264005460512,
+     "birlesik": {
+      "dogruluk": 0.5746701846965699,
+      "macro_f1": 0.5316914630221804,
+      "sinif_f1": {
+       "Cracking": 0.45336008024072216,
+       "Layer_shifting": 0.0670926517571885,
+       "Off_platform": 0.4857142857142857,
+       "Stringing": 0.7896174863387978,
+       "Warping": 0.8626728110599078
+      },
+      "karisiklik": [
+       [
+        226,
+        202,
+        15,
+        1,
+        25
+       ],
+       [
+        301,
+        21,
+        5,
+        0,
+        32
+       ],
+       [
+        0,
+        0,
+        85,
+        0,
+        6
+       ],
+       [
+        0,
+        4,
+        129,
+        289,
+        20
+       ],
+       [
+        1,
+        40,
+        25,
+        0,
+        468
+       ]
+      ],
+      "kare": 1895
+     },
+     "parti": 32
+    }
+   },
+   "resnet50": {
+    "parametre_milyon": 23.518277,
+    "tam_224": {
+     "katlama_sayisi": 3,
+     "katlama_macro_f1": [
+      0.6581790527832222,
+      0.4196760761649214,
+      0.3475220796559565
+     ],
+     "macro_f1_ort": 0.4751257362013668,
+     "macro_f1_std": 0.13274772398994691,
+     "katlama_dogruluk": [
+      0.6661392405063291,
+      0.6024305555555556,
+      0.42503639010189226
+     ],
+     "dogruluk_ort": 0.5645353953879256,
+     "dogruluk_std": 0.10201202050537576,
+     "birlesik": {
+      "dogruluk": 0.5593667546174143,
+      "macro_f1": 0.5130635302610346,
+      "sinif_f1": {
+       "Cracking": 0.46068660022148394,
+       "Layer_shifting": 0.17828200972447325,
+       "Off_platform": 0.3465553235908142,
+       "Stringing": 0.7538677918424754,
+       "Warping": 0.825925925925926
+      },
+      "karisiklik": [
+       [
+        208,
+        178,
+        48,
+        1,
+        34
+       ],
+       [
+        226,
+        55,
+        46,
+        0,
+        32
+       ],
+       [
+        0,
+        0,
+        83,
+        0,
+        8
+       ],
+       [
+        0,
+        0,
+        148,
+        268,
+        26
+       ],
+       [
+        0,
+        25,
+        63,
+        0,
+        446
+       ]
+      ],
+      "kare": 1895
+     },
+     "parti": 32
+    },
+    "tam_384": null
+   },
+   "convnext_tiny": {
+    "parametre_milyon": 27.823973,
+    "tam_224": {
+     "katlama_sayisi": 3,
+     "katlama_macro_f1": [
+      0.6446361935311413,
+      0.32071943696777216,
+      0.4152041463347393
+     ],
+     "macro_f1_ort": 0.4601865922778843,
+     "macro_f1_std": 0.13601000362204785,
+     "katlama_dogruluk": [
+      0.6107594936708861,
+      0.4947916666666667,
+      0.5531295487627366
+     ],
+     "dogruluk_ort": 0.5528935697000964,
+     "dogruluk_std": 0.047343961174991435,
+     "birlesik": {
+      "dogruluk": 0.5546174142480211,
+      "macro_f1": 0.4970119667159015,
+      "sinif_f1": {
+       "Cracking": 0.46788990825688076,
+       "Layer_shifting": 0.0,
+       "Off_platform": 0.46900269541778977,
+       "Stringing": 0.7262247838616714,
+       "Warping": 0.8219424460431655
+      },
+      "karisiklik": [
+       [
+        255,
+        155,
+        4,
+        0,
+        55
+       ],
+       [
+        313,
+        0,
+        21,
+        0,
+        25
+       ],
+       [
+        0,
+        0,
+        87,
+        0,
+        4
+       ],
+       [
+        2,
+        0,
+        151,
+        252,
+        37
+       ],
+       [
+        51,
+        9,
+        17,
+        0,
+        457
+       ]
+      ],
+      "kare": 1895
+     },
+     "parti": 32
+    },
+    "tam_384": null
+   }
+  }
+ },
+ "rapor": {
+  "tablo": "| Model | Parametre | 224 px: ÇD macro-F1 (ort ± std) | 384 px: ÇD macro-F1 (ort ± std) |\n| :--- | ---: | ---: | ---: |\n| MobileNetV2 | 2,2 M | 0,453 ± 0,093 | – |\n| EfficientNet-B0 | 4,0 M | 0,488 ± 0,067 | 0,511 ± 0,130 |\n| ResNet50 | 23,5 M | 0,475 ± 0,133 | – |\n| ConvNeXt-Tiny | 27,8 M | 0,460 ± 0,136 | – |",
+  "en_iyi": "EfficientNet-B0, Tam kare (384×384)",
+  "en_iyi_cd_macro_f1": "0,511 ± 0,130",
+  "parti_384": 32
+ }
+}

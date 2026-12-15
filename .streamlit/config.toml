@@ -1,0 +1,53 @@
+# Kalite kontrol istasyonu görünümü: boyalı çelik grisi zemin, beyaz ölçüm kartları,
+# koyu kumanda paneli (kenar çubuğu). Sınıf renkleri fdm/cizim.py ile aynıdır.
+
+[theme]
+base = "light"
+primaryColor = "#1F4E79"
+backgroundColor = "#EEF1F4"
+secondaryBackgroundColor = "#FFFFFF"
+codeBackgroundColor = "#E3E8EE"
+textColor = "#16202B"
+linkColor = "#1F4E79"
+codeTextColor = "#16202B"
+borderColor = "#CBD3DC"
+showWidgetBorder = true
+showSidebarBorder = false
+baseRadius = "4px"
+buttonRadius = "4px"
+font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap, sans-serif"
+headingFont = "'Barlow Semi Condensed':https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600&display=swap, 'IBM Plex Sans', sans-serif"
+codeFont = "'IBM Plex Mono':https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap, monospace"
+codeFontSize = "13px"
+baseFontSize = 15
+baseFontWeight = 400
+headingFontSizes = ["36px", "25px", "19px", "16px", "15px", "14px"]
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+linkUnderline = false
+# Sıra fdm.cizim.RENKLER ile aynı: beş sınıf, Kusursuz (gri), iki yedek.
+chartCategoricalColors = ["#3b6ea5", "#d98032", "#4f9d69", "#b8514e", "#7d62a8", "#8a8a8a", "#c2a23a", "#3fa3a3"]
+redColor = "#b8514e"
+orangeColor = "#B7791F"
+yellowColor = "#c2a23a"
+greenColor = "#2F7D4F"
+blueColor = "#1F4E79"
+violetColor = "#7d62a8"
+grayColor = "#5A6775"
+dataframeBorderColor = "#CBD3DC"
+dataframeHeaderBackgroundColor = "#E3E8EE"
+
+[theme.sidebar]
+backgroundColor = "#16202B"
+secondaryBackgroundColor = "#223040"
+textColor = "#E6EBF0"
+linkColor = "#9CC3E6"
+borderColor = "#34455A"
+codeBackgroundColor = "#223040"
+codeTextColor = "#E6EBF0"
+primaryColor = "#9CC3E6"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

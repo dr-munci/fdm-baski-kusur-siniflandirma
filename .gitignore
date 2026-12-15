@@ -1,0 +1,14 @@
+# ciktilar/ altında yalnızca sonuclar/ ve bolmeler/ izlenir;
+# önbellek, ağırlık, özellik, katlama ve hızlı kip çıktıları yeniden üretilebilir.
+ciktilar/*
+!ciktilar/sonuclar/
+!ciktilar/bolmeler/
+# Arayüzün kullandığı son modeller (A16) izlenir
+!ciktilar/agirliklar/
+ciktilar/agirliklar/*
+!ciktilar/agirliklar/ana_model.joblib
+!ciktilar/agirliklar/kusursuz_model.joblib
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
