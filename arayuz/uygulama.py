@@ -43,9 +43,19 @@ st.set_page_config(page_title="FDM baskı kusuru sınıflandırma", page_icon=":
                    initial_sidebar_state="expanded")
 temayi_yukle()
 
+# İlk çalıştırmada ortak -> fdm, PyTorch ve torchvision'ı yükler (~10-20 sn). Bu sürede sayfa yalnızca
+# gri zemin gösterirdi; bekleme mesajı koyuyoruz. Sonraki çalıştırmalarda modüller bellekte olduğu için atlanır.
+import sys  # noqa: E402
+
+_bekleme = st.empty()
+if "ortak" not in sys.modules:
+    _bekleme.info("Arayüz hazırlanıyor… İlk açılışta PyTorch yüklendiği için 10–20 saniye sürebilir.",
+                  icon=":material/hourglass_top:")
+
 import ortak  # noqa: E402  (fdm paketini yola ekler)
 import stil  # noqa: E402
 
+_bekleme.empty()
 stil.uygula()
 
 SAYFALAR = {
