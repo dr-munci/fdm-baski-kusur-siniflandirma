@@ -8,8 +8,8 @@ import hikaye
 import ortak
 from ortak import SINIFLAR
 
-ortak.sayfa_basligi("2. İlk testler: ne bulduk?", "Önce ölçümün birimini seçtik, sonra en bilinen yöntemle başladık. Her adım "
-                    "bir öncekinin açtığı soruyu cevaplar.")
+ortak.sayfa_basligi("2. İlk testler: ne bulduk?", "Önce ölçümün birimini seçtik, sonra en bilinen yöntemle başladık. On halkalı "
+                    "zincirin ilk üçü burada; her halka bir öncekinin açtığı soruyu cevaplar.")
 
 with st.expander("Nasıl ölçtük? Eğitim, doğrulama ve test kümeleri"):
     st.markdown("Ağırlıklar **eğitim** (%70) ile öğrenilir, **doğrulama** (%15) eğitimi ne zaman durduracağımızı söyler, **test** (%15) "

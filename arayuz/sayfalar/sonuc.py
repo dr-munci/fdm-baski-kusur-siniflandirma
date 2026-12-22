@@ -106,6 +106,13 @@ ortak.metrik_karti("Baskı sonunda doğru karar", f"{canli['son_karari_dogru']} 
                    f"{canli['son_karari_emin_degilim']} emin değil, {canli['son_karari_yanlis']} yanlış" if canli else "",
                    hedef=kartlar[4])
 
+st.subheader("On halkalı zincir: her deney bir öncekinin sorusunu cevapladı")
+for perde, satirlar in hikaye.zincir():
+    st.markdown(f"**{perde}**")
+    st.table(pd.DataFrame(satirlar).set_index("Halka"))
+st.caption("Ölçüt yolda sertleşiyor: 1. halka rastgele, 2–5 oturum bazlı, 6–10 gün bazlı. Bu yüzden skorlar ölçüt "
+           "değişirken doğrudan karşılaştırılamaz.")
+
 st.subheader("Son hattın her parçası bir bulgudan doğdu")
 st.table(pd.DataFrame(hikaye.HAT, columns=["Parça", "Hangi bulgudan?", "Aşama"]).set_index("Parça"))
 

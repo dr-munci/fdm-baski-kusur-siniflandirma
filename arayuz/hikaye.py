@@ -144,6 +144,44 @@ ADIM = {adim.kisa: adim for adim in ADIMLAR}
 ILK_TESTLER = ["a02", "a03", "a04"]
 SORUNLAR = ["a05", "a06", "a07", "a08", "a09", "a10", "a11"]
 
+# On halkanın perdeleri. Adları sonucu söylediği için yalnızca sonuç sayfasında gösterilir.
+PERDELER = [
+    ("1. Kolay yol yetmedi", ["a02", "a03", "a04"]),
+    ("2. Sorunu teşhis ettik", ["a05", "a06", "a07"]),
+    ("3. Çözümü kurduk", ["a08", "a09", "a10", "a11"]),
+]
+
+
+def _gun_farki():
+    etki = ham("a05", "gun_etkisi", "efficientnet_b0")
+    return f"{yuzde(etki['gorulmus']['dogruluk'], 0)} ↔ {yuzde(etki['yeni']['dogruluk'], 0)}"
+
+
+# Zincirin kısa hâli: neden yapıldı, ne bulundu ve sonra ne (sunumdaki "geriye bakış" tablosu).
+_ZINCIR = {
+    "a02": ("Herkesin yaptığı gibi başladık",
+            lambda: f"{yuzde(ham('a02', 'modeller', 'mobilenet_v2', 'test')['dogruluk'])} sahte → oturuma göre bölmeliyiz"),
+    "a03": ("Görüntüde standart YSA; transfer mi, sıfırdan mı?", lambda: "Transfer şart, ama skor düşük → model küçük mü?"),
+    "a04": ("Kapasite ya da çözünürlük yetmiyor olabilir", lambda: "Fark yok → model belki yanlış yere bakıyor"),
+    "a05": ("Modelin neye yaslandığını ölçmek",
+            lambda: f"Doğruluk güne bağlı ({_gun_farki()}) → girişi daralt, günü ayır"),
+    "a06": ("Model görmediği şeye yaslanamaz", lambda: "Doğru yere bakıyor ama daha başarılı değil → günü dışarıda bırak"),
+    "a07": ("Dürüst ölçüt; gün bilgisini eğitimde silmek", lambda: "ESA tıkandı → hazır bir temsil kullanalım"),
+    "a08": ("Milyonlarca ağırlık yerine hazır temsil",
+            lambda: f"4 sınıfta {tr(ham('a08', 'ozet', 'obje')['macro_f1_4'])}, ama Layer_shifting = "
+                    f"{tr(ham('a08', 'ozet', 'obje')['sinif_f1']['Layer_shifting'], 2)} → örneğini üretelim"),
+    "a09": ("Layer_shifting yalnız 2 günde var", lambda: "Ana model hazır → kazanç nereden geliyor?"),
+    "a10": ("Dersin konusu; girdi mi, sınıflandırıcı mı?",
+            lambda: "Belirleyici olan girdi; doğrusal modeller önde → güveni yönetelim"),
+    "a11": ("Model yanlışlarına da yüksek güven veriyor", lambda: "Emin değilse susuyor, son 10 kareyi birleştiriyor"),
+}
+
+
+def halka(kisa):
+    """Aşamanın zincirdeki sırası (1–10); zincirde değilse None."""
+    return next((i for i, adim in enumerate(ADIMLAR, 1) if adim.kisa == kisa), None)
+
+
 # Dış veri sayfasındaki sekmelerin gerekçeleri (sunum, bölüm 5).
 DIS_NEDEN = {
     "a12": "Veri setinde kusursuz baskı yok; model her kareye bir kusur adı veriyor. Başka kameralardan kusursuz kare ekleyerek bu eksiği kapatmayı denedik.",
@@ -154,7 +192,7 @@ DIS_NEDEN = {
 # Son hattın parçaları ve onları doğuran bulgular (sunum, "Son hat nereden geldi?").
 HAT = [
     ("Oturum ve gün bazlı değerlendirme", "Rastgele bölme sızdırıyor; oturum bölmesinde de gün izi var", "A02, A05, A07"),
-    ("Nesne kutusu (renk eşiği / SAM)", "Grad-CAM: dikkatin dörtte biri baskı kafasında", "A05, A06"),
+    ("Nesne kutusu (renk eşiği / SAM)", "Doğruluk güne bağlı; dikkatin bir kısmı parçada değil, baskı kafasında", "A05, A06"),
     ("Tam çözünürlükte kırpma", "İnce çatlak 224 piksele küçülünce kayboluyor", "A08"),
     ("Donuk DINOv2 temsili", "Büyük ağ, maske ve DANN kazandırmadı", "A04, A07, A08"),
     ("Sentetik katman kayması", "Layer_shifting bulunamıyor: eğitimde tek gün, tek parça", "A09"),
@@ -177,3 +215,16 @@ def skor(kisa):
         return ADIM[kisa].skor()
     except (KeyError, TypeError, ValueError, AttributeError):
         return None
+
+
+def zincir():
+    """Perde perde zincir satırları: (perde adı, [satır, ...])."""
+    def ozet(kisa):
+        try:
+            return _ZINCIR[kisa][1]()
+        except (KeyError, TypeError, IndexError, ValueError, AttributeError):
+            return "Sonuç bekleniyor"
+
+    return [(ad, [{"Halka": str(halka(k)), "Deney": f"{k.upper()} {ADIM[k].ad}", "Neden yaptık?": _ZINCIR[k][0],
+                   "Ne bulduk → sonra ne?": ozet(k), "Macro-F1": tr(skor(k)) if skor(k) is not None else "–"} for k in kisalar])
+            for ad, kisalar in PERDELER]

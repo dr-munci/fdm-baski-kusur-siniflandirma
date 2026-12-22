@@ -485,6 +485,8 @@ def govde(secim):
     asama, kayit = ortak.ASAMA[secim], ortak.sonuc(secim)
     ust = st.container(horizontal=True, vertical_alignment="center")
     ust.markdown(f"### A{asama.no:02d} · {asama.baslik}")
+    if hikaye.halka(secim):
+        ust.badge(f"Halka {hikaye.halka(secim)}/{len(hikaye.ADIMLAR)}", color="blue", icon=":material/link:")
     if asama.duzey:
         ust.badge(asama.duzey, color=DUZEY_ROZETI.get(asama.duzey, "gray"))
     ust.badge(f"Rapor bölüm {asama.bolum}", color="gray", icon=":material/article:")
@@ -545,10 +547,10 @@ def _buraya_kadar(secim):
     satirlar = []
     for kisa in kisalar[: kisalar.index(secim) + 1]:
         asama, skor = ortak.ASAMA[kisa], hikaye.skor(kisa)
-        satirlar.append({"Aşama": f"A{asama.no:02d}", "Adım": hikaye.ADIM[kisa].ad, "Ne bulduk?": hikaye.bulgu(kisa) or "–",
+        satirlar.append({"Halka": str(hikaye.halka(kisa)), "Aşama": f"A{asama.no:02d}", "Adım": hikaye.ADIM[kisa].ad, "Ne bulduk?": hikaye.bulgu(kisa) or "–",
                          "Ölçüm": asama.duzey, "Macro-F1": tr(skor) if skor is not None else "–"})
     st.markdown("#### Buraya kadar ne öğrendik?")
-    st.table(pd.DataFrame(satirlar).set_index("Aşama"))
+    st.table(pd.DataFrame(satirlar).set_index("Halka"))
     st.caption("Macro-F1, adımın öne çıkan yapılandırmasınındır. Ölçüm türü değişince (rastgele → oturum → gün) skorlar "
                "birbiriyle doğrudan karşılaştırılamaz.")
 
@@ -564,7 +566,7 @@ def adim_sayfasi(kisalar, anahtar):
         st.session_state[f"_{anahtar}_basa_don"] = True
 
     secim = st.segmented_control("Adım", kisalar, key=anahtar, required=True, label_visibility="collapsed",
-                                 format_func=lambda k: f"A{k[1:]} {hikaye.ADIM[k].ad}")
+                                 format_func=lambda k: f"{hikaye.halka(k)}. {hikaye.ADIM[k].ad}")
     st.session_state[sakla] = secim
     govde(secim)
     _buraya_kadar(secim)
