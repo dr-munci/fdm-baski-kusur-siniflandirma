@@ -90,22 +90,6 @@ with sol:
         with st.expander("Model özeti (A16)"):
             st.markdown(str(ortak.rapor("a16", "ozet", "")))
 with sag:
-    st.subheader("Sınırlamalar")
-    tartisma = ortak.yorum("tartisma")
-    if tartisma:
-        st.markdown(tartisma)
-    else:
-        ana = ortak.ham("a09", "ana", varsayilan={})
-        ga = ana.get("macro_f1_ga")
-        st.markdown(
-            "- **Tek yazıcı, tek kamera, 8 çekim günü, 40 baskı.** Güven aralıkları geniştir"
-            + (f" (başlık skoru {tr(ana['macro_f1'])}, %95 GA {ortak.ga_metni(ga)})" if ga else "") + ".\n"
-            "- **Kusursuz baskı sınıfı yok.** Deneysel \"Kusursuz\" sınıfı başka bir kameradan gelir ve kamerayı da öğrenir.\n"
-            "- **Çatlama ile katman kayması** gün bazlı değerlendirmede karışır; iki sınıf yalnızca birkaç günü paylaşır.\n"
-            "- **Platform dışı** sınıfı 3 baskı ve 2 günden ibarettir.\n"
-            "- **Sentetik katman kayması** gerçek kusurun kaba bir taklididir; kazancı bu veri setinde ölçülmüştür.\n"
-            "- **Başka yazıcı ya da kadrajda** sistem çoğunlukla \"eğitim verisine benzemiyor\" der; bu bir güvenlik "
-            "önlemidir, genelleme değildir.")
     st.subheader("Dosya düzeni")
     st.code("""fdm_v2/
   fdm/       çekirdek: veri, eğitim, tahmin

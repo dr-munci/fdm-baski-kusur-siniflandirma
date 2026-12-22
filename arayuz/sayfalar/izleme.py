@@ -286,4 +286,4 @@ with st.expander("Bu baskının özeti"):
                        hedef=kartlar[3])
     if kaynak == "Test baskıları":
         ortak.not_kutusu("Bu sayfadaki model ana test kümesini görmeden eğitildi; raporun başlık metriği ise daha zor olan gün "
-                         "bazlı değerlendirmedir (Deneyler, A14).")
+                         "bazlı değerlendirmedir (Tüm aşamalar, A14).")

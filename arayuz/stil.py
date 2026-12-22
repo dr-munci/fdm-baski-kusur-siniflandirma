@@ -76,6 +76,14 @@ h1 {{ letter-spacing: -0.01em; }}
 
 .fdm-not {{ border-left: 3px solid {SOLUK}; padding: .1rem 0 .1rem .8rem; color: {IKINCIL}; font-size: .9rem; margin: .4rem 0; }}
 .fdm-soru {{ font-size: 1.05rem; border-left: 4px solid {BIRINCIL}; padding: .15rem 0 .15rem .8rem; margin: .2rem 0 1rem 0; max-width: 85ch; }}
+.fdm-adim {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: .8rem; margin: 0 0 .8rem 0; }}
+.fdm-adim > div {{ background: {YUZEY}; border: 1px solid {CIZGI}; border-top: 4px solid {SOLUK}; border-radius: 4px;
+                   padding: .7rem 1rem .8rem 1rem; line-height: 1.45; }}
+.fdm-adim > div.bulgu {{ border-top-color: {BIRINCIL}; }}
+.fdm-adim > div.sonra {{ border-top-color: {KEHRIBAR}; }}
+.fdm-adim b {{ display: block; font-family: {BASLIK_YAZISI}; font-size: 1.1rem; font-weight: 600; margin-bottom: .2rem; }}
+.fdm-neden {{ background: {YUZEY}; border: 1px solid {CIZGI}; border-left: 4px solid {BIRINCIL}; border-radius: 4px; padding: .6rem 1rem;
+              margin-bottom: .8rem; max-width: 110ch; }}
 .fdm-kenar {{ font-family: {BASLIK_YAZISI}; font-size: 1.25rem; font-weight: 600; color: #FFFFFF; line-height: 1.2; }}
 .fdm-kenar small {{ display: block; font-family: {YAZI}; font-size: .78rem; font-weight: 400; color: #9AA8B7; margin-top: .2rem; }}
 </style>

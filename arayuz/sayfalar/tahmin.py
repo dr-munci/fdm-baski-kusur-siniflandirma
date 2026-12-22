@@ -158,4 +158,4 @@ with sag:
             st.caption("Bu modelde dedektör yok.")
     if model_adi != "ana":
         ortak.not_kutusu("Deneysel model: \"Kusursuz\" kareleri başka bir kameradan geldiği için bu sınıf kamerayı da "
-                         "öğrenmiş olabilir (bkz. Dış veri sayfası).")
+                         "öğrenmiş olabilir (bkz. 5. İndirdiğimiz verilerle test).")

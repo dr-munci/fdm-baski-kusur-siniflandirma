@@ -256,6 +256,12 @@ def sayfa_basligi(baslik, alt_metin=None):
     st.html(f'<div class="fdm-ust">{govde}</div>')
 
 
+def sonraki_bolum(sayfa, ad):
+    """Anlatının bir sonraki bölümüne bağlantı (sayfa sonu)."""
+    st.divider()
+    st.page_link(sayfa, label=f"Sonraki bölüm: {ad}", icon=":material/arrow_forward:")
+
+
 def metrik_karti(etiket, deger, alt_metin="", vurgu=False, hedef=None):
     """Büyük sayılı ölçüm kartı. deger None ise "–" (sonuç bekleniyor) gösterilir."""
     bos = deger is None

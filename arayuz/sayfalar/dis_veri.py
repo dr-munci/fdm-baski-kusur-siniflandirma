@@ -8,6 +8,7 @@ import pandas as pd
 import streamlit as st
 
 import dis_gorunum
+import hikaye
 import ortak
 import stil
 from ortak import yuzde
@@ -133,13 +134,14 @@ def duzenle(dosya_adi):
 
 # --- Sayfa -----------------------------------------------------------------------------------
 
-ortak.sayfa_basligi("Dış veri ve web görselleri", "Sistem tek bir yazıcı ve kamerayla eğitildi. Bu sayfa sınırı gösterir: başka "
+ortak.sayfa_basligi("5. İndirdiğimiz verilerle test", "Sistem tek bir yazıcı ve kamerayla eğitildi. Bu sayfa sınırı gösterir: başka "
                     "kameradan gelen görüntüde ne olur, model ne zaman susar, internetteki fotoğraflarda ne kadar işe yarar?")
 
 sekme_kamera, sekme_ood, sekme_web = st.tabs(["Kamera kısa yolu (A12)", "\"Benzemiyor\" dedektörü (A13)", "Web görselleri (A15)"])
 
 with sekme_kamera:
     st.html(f'<div class="fdm-soru">{ortak.ASAMA["a12"].soru}</div>')
+    st.html(f'<div class="fdm-neden"><b>Neden?</b> {hikaye.DIS_NEDEN["a12"]}</div>')
     a12 = ortak.sonuc("a12")
     if a12 is None:
         ortak.eksik_kutusu("a12")
@@ -149,10 +151,11 @@ with sekme_kamera:
         except (KeyError, TypeError, ValueError, AttributeError):
             ortak.rapor_tablolari("a12", ["skz_tablosu", "nimbus_tablosu", "nimbus_ekleme_tablosu"])
         ortak.yorum_goster("a12")
-        st.page_link("sayfalar/deneyler.py", label="Tüm tablolar: Deneyler, A12", icon=":material/science:")
+        st.page_link("sayfalar/deneyler.py", label="Tüm tablolar: Tüm aşamalar, A12", icon=":material/science:")
 
 with sekme_ood:
     st.html(f'<div class="fdm-soru">{ortak.ASAMA["a13"].soru}</div>')
+    st.html(f'<div class="fdm-neden"><b>Neden?</b> {hikaye.DIS_NEDEN["a13"]}</div>')
     a13 = ortak.sonuc("a13")
     if a13 is None:
         ortak.eksik_kutusu("a13")
@@ -162,10 +165,11 @@ with sekme_ood:
         except (KeyError, TypeError, ValueError, AttributeError):
             ortak.rapor_tablolari("a13", ["tablo", "dedektor_karsilastirma"])
         ortak.yorum_goster("a13")
-        st.page_link("sayfalar/deneyler.py", label="Dedektör karşılaştırması: Deneyler, A13", icon=":material/science:")
+        st.page_link("sayfalar/deneyler.py", label="Dedektör karşılaştırması: Tüm aşamalar, A13", icon=":material/science:")
 
 with sekme_web:
     st.html(f'<div class="fdm-soru">{ortak.ASAMA["a15"].soru}</div>')
+    st.html(f'<div class="fdm-neden"><b>Neden?</b> {hikaye.DIS_NEDEN["a15"]}</div>')
     a15 = ortak.sonuc("a15")
     if a15 is None:
         ortak.eksik_kutusu("a15")
@@ -297,3 +301,5 @@ with sekme_web:
                 st.caption(s["dosya"] + (", incelendi" if s.get("inceleme") == "evet" else ""))
                 if st.button("Düzenle", key=f"web_duzenle_{s['dosya']}", icon=":material/edit:", width="stretch"):
                     duzenle(s["dosya"])
+
+ortak.sonraki_bolum("sayfalar/fayda.py", "6. Ne işe yarar, neye dönüşebilir?")

@@ -1,4 +1,4 @@
-"""Özet: projenin tek cümlesi, başlık sayıları ve "yolculuk" grafiği.
+"""4. Ne elde ettik: asıl sorunun cevabı, son hattın parçaları ve "yolculuk" grafiği.
 
 Her sayı ilgili aşamanın sonuç dosyasından okunur; sonucu gelmemiş basamak grafikte "bekleniyor"
 olarak görünür.
@@ -7,6 +7,7 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 
+import hikaye
 import ortak
 import stil
 from ortak import ham, tr, yuzde
@@ -40,7 +41,7 @@ def basamaklar():
     ana = ham("a09", "ana", varsayilan={})
     ekle("a09", "+ sentetik|katman kayması", GUN, ana.get("macro_f1"), ana.get("macro_f1_ga"),
          aciklama="Ana model: eğitime yapay Layer_shifting kareleri eklendi.")
-    pencere = next((p for p in ham("a11", "pencere_tablosu", varsayilan=[]) if p.get("pencere") == 10), {})
+    pencere = hikaye.pencere(10)
     ekle("a11", "+ 10 kare|oylama", GUN, pencere.get("macro_f1"),
          aciklama="Aynı baskının son 10 karesinin (5 dk) olasılık ortalaması.")
     return pd.DataFrame(liste)
@@ -81,15 +82,13 @@ def yolculuk_grafigi(cerceve):
     ortak.grafik(alt.layer(*katmanlar), 400)
 
 
-ortak.sayfa_basligi(
-    "Görmediği bir günün baskısında kusuru tanımak",
-    "FDM yazıcının yanındaki sabit kameradan gelen karelerde beş kusur türü. Rastgele bölmenin verdiği %100'e yakın skor "
-    "sızıntıdır; bu sayfadaki başlık rakamı, çekim günü eğitimde hiç bulunmayan baskılardan ölçülmüştür.")
+ortak.sayfa_basligi("4. Ne elde ettik?", "Asıl soru: " + hikaye.SORU)
+
+st.html('<div class="fdm-neden"><b>Büyük ölçüde evet; Cracking ve Layer_shifting dışında.</b> Bu iki kusur aynı günlerde ve aynı '
+        'parçada çekildiği için türleri güvenle ayrılamıyor; ikisi "katman kusuru" olarak birleşince skor belirgin biçimde yükseliyor.</div>')
 
 ana = ham("a09", "ana", varsayilan={})
-pencereler = ham("a11", "pencere_tablosu", varsayilan=[])
-pencere10 = next((p for p in pencereler if p.get("pencere") == 10), {})
-esik_satiri = next((e for e in ham("a11", "esik_tablosu", varsayilan=[]) if e.get("esik") == 0.7), {})
+pencere10, esik_satiri = hikaye.pencere(10), hikaye.esik(0.7)
 canli = ham("a14", "pencereler", "10", "ozet", varsayilan={})
 
 kartlar = st.columns(5)
@@ -106,6 +105,9 @@ ortak.metrik_karti("Eşik 0,70 ile karar verilen kare", yuzde(esik_satiri["kapsa
 ortak.metrik_karti("Baskı sonunda doğru karar", f"{canli['son_karari_dogru']} / {canli['baski_sayisi']}" if canli else None,
                    f"{canli['son_karari_emin_degilim']} emin değil, {canli['son_karari_yanlis']} yanlış" if canli else "",
                    hedef=kartlar[4])
+
+st.subheader("Son hattın her parçası bir bulgudan doğdu")
+st.table(pd.DataFrame(hikaye.HAT, columns=["Parça", "Hangi bulgudan?", "Aşama"]).set_index("Parça"))
 
 st.subheader("Yolculuk: %100'den dürüst rakama, oradan yukarı")
 cerceve = basamaklar()
@@ -187,3 +189,11 @@ with sag:
         st.caption("Şans düzeyi: 5 sınıfta %20, 4 sınıfta %25.")
     else:
         ortak.eksik_kutusu("a09")
+
+st.divider()
+st.markdown("#### Neye dönüştü?")
+sol, orta, sag = st.columns(3)
+sol.page_link("sayfalar/tahmin.py", label="Tahmin: tek fotoğrafta karar", icon=":material/center_focus_strong:")
+orta.page_link("sayfalar/izleme.py", label="Baskı izleme: kare kare karar ve uyarı", icon=":material/monitoring:")
+sag.page_link("sayfalar/hakkinda.py", label="Arayüzdeki model ve komutlar", icon=":material/build:")
+ortak.sonraki_bolum("sayfalar/dis_veri.py", "5. İndirdiğimiz verilerle test")

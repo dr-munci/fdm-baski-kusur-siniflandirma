@@ -721,9 +721,10 @@ baskılar, eğitimde bulunan günlerde çekilmiştir (oturum bazlı bölme). Mod
 Arayüzdeki "test örnekleri" bu yüzden gerçek kullanıma göre kolay örneklerdir; arayüz bunu
 kullanıcıya açıkça söyler.
 
-Arayüz (`streamlit run arayuz/uygulama.py`): özet ve yolculuk, veri seti, aşama aşama deneyler,
-tek görüntü tahmini (nesne kutusu, olasılıklar, "emin değilim", "benzemiyor"), baskı izleme
-(kare kare oynatma, pencere kararı, uyarı anı) ve dış veri / web görselleri sayfalarından oluşur.
+Arayüz (`streamlit run arayuz/uygulama.py`) projeyi yapıldığı sırayla anlatır: veri seti, ilk
+testler (A02–A04), sorunların tek tek çözümü (A05–A11), elde edilen sonuç, dış verilerle test ve
+kullanım alanları. Ayrıca iki araç sayfası vardır: tek görüntü tahmini (nesne kutusu, olasılıklar,
+"emin değilim", "benzemiyor") ve baskı izleme (kare kare oynatma, pencere kararı, uyarı anı).
 Canlı kullanım için `python araclar/canli_izleme.py --klasor <kamera klasörü>` aynı tahmin yolunu
 kullanır.
 

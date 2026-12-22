@@ -1,6 +1,6 @@
 """Dış veri aşamalarının (A12 Kusursuz sınıfı / kamera kısa yolu, A13 dağılım dışı dedektörü) görünümleri.
 
-Hem Deneyler gezgini hem "Dış veri ve web görselleri" sayfası bu fonksiyonları kullanır.
+Hem "Tüm aşamalar" hem "İndirdiğimiz verilerle test" sayfası bu fonksiyonları kullanır.
 `on_ek` aynı sayfada iki kez çizilirse bileşen anahtarlarını ayırır.
 """
 import altair as alt
