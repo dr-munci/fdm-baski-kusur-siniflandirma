@@ -61,7 +61,9 @@ streamlit run arayuz/uygulama.py""", language="bash")
         "- Örnek birimi **baskı oturumudur**; bir oturum iki kümeye bölünmez.\n"
         "- Başlık metriği **gün bazlı** 5 sınıf macro-F1; yanında 4 sınıf, sınıf bazlı F1, oturum doğruluğu.\n"
         "- Belirsizlik: oturumlar yeniden örneklenerek **%95 bootstrap güven aralığı** (2000 tekrar).\n"
-        "- Hiperparametreler deneylerden önce sabitlendi; test verisine bakılarak ayar seçilmedi.\n"
+        "- Hiperparametreler deneylerden önce sabitlendi ve test sonucuna göre değiştirilmedi. Ancak bazıları aynı veriyle yapılan "
+        "önceki çalışmamızdan biliniyordu ve modeller aynı 8 test gününde karşılaştırıldı; seçim test günlerinden tümüyle "
+        "bağımsız sayılmaz.\n"
         "- Dış veri yalnızca eğitime eklenir ya da ayrı test edilir; test günlerine karışmaz.")
 
 st.divider()

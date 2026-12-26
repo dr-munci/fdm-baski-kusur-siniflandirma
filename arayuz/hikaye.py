@@ -99,7 +99,7 @@ def _a11():
 
 ADIMLAR = [
     Adim("a02", "Rastgele bölme",
-         "Bu veri setiyle yapılan çalışmalardaki gibi başladık: kareleri rastgele bölüp ESA eğitmek. Amaç görevin ne kadar zor olduğunu görmek.",
+         "En alışılmış yolla başladık: kareleri rastgele bölüp ESA eğitmek. Amaç görevin ne kadar zor olduğunu görmek.",
          _a02, "Skor fazla iyi. Aynı baskının kareleri iki kümeye düşmemeli: oturuma göre bölüp yeniden ölçelim.",
          lambda: ham("a02", "modeller", "mobilenet_v2", "test", "macro_f1")),
     Adim("a03", "Temel ESA",
@@ -159,7 +159,7 @@ def _gun_farki():
 
 # Zincirin kısa hâli: neden yapıldı, ne bulundu ve sonra ne (sunumdaki "geriye bakış" tablosu).
 _ZINCIR = {
-    "a02": ("Herkesin yaptığı gibi başladık",
+    "a02": ("En alışılmış yolla başladık",
             lambda: f"{yuzde(ham('a02', 'modeller', 'mobilenet_v2', 'test')['dogruluk'])} sahte → oturuma göre bölmeliyiz"),
     "a03": ("Görüntüde standart YSA; transfer mi, sıfırdan mı?", lambda: "Transfer şart, ama skor düşük → model küçük mü?"),
     "a04": ("Kapasite ya da çözünürlük yetmiyor olabilir", lambda: "Fark yok → model belki yanlış yere bakıyor"),
